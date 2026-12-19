@@ -26,6 +26,10 @@ IDS = ["scenario1", "scenario2", "scenario3", "scenario4"]
 LABEL = {"scenario1": "BAU", "scenario2": "S1", "scenario3": "S2", "scenario4": "S3"}
 AGGS = ["land", "water", "groundwater", "energy", "carbon"]
 GCAL = 1e6            # kcal per gigacalorie
+YEAR = {"scenario1": 2023, "scenario2": 2035, "scenario3": 2035, "scenario4": 2035}    # marketing years 2023/24 and 2035/36
+TARGET_YEAR = 2050    # marketing year 2050/51, for which the nexus inequality is evaluated
+GROUP = {"demand": ["Population", "Use per person", "Sourcing"], "efficiency": ["Land per ton", "Water per hectare", "Nitrogen rate"],
+         "mix": ["Water source mix", "Generation mix"]}
 
 
 def crop_class(name):
@@ -242,6 +246,30 @@ def main():
                                    "closed_by_mix": lnh[3] - lnh[2], "remaining_s3": -lnh[3],
                                    "share_closed_pct": 100 * (lnh[3] - lnh[0]) / (-lnh[0])}
 
+    # ---- pace of the budget and time to close the gap (Eq. 11 of the article), and the nexus inequality (Eq. 12)
+    # The outlook is the step of the session that takes place in time: its two marketing years lie T years apart.
+    T = YEAR["scenario2"] - YEAR["scenario1"]
+    rho, rho_link = M.pace(tm["scenario1"]["groundwater"], tm["scenario2"]["groundwater"], T)
+    rho_lever = M.by_lever(rho_link)
+    lb = A["headroom"]["log_budget"]
+    A["pace"] = {"resource": "groundwater", "step": "BAU_to_S1", "years": T, "pace_per_year": rho,
+                 "pace_by_lever_per_year": rho_lever,
+                 "pace_by_class_per_year": {c: sum(rho_lever[k] for k in GROUP[c]) for c in GROUP},
+                 "residual_of_the_link_paces": sum(rho_lever.values()) - rho,          # zero: the paces of the links add up to the pace
+                 "pace_from_headroom_per_year": lb["closed_by_outlook"] / T,           # the same pace from the headroom of the two scenarios
+                 "time_to_close_years": {LABEL[s]: M.time_to_close(A["headroom"][LABEL[s]]["headroom"], rho) for s in IDS},
+                 "budget_closed_by_step_years": {k: lb[k] / rho for k in ("closed_by_outlook", "closed_by_efficiency", "closed_by_mix")},
+                 "remaining_s3_years": lb["remaining_s3"] / rho}
+    # the gap closes within T* years if and only if the paces of the links add up to at least -ln h / T*
+    A["nexus_inequality"] = {"resource": "groundwater", "target_year": TARGET_YEAR, "pace_of_outlook_per_year": rho, "scenarios": {}}
+    for sid in IDS:
+        h = A["headroom"][LABEL[sid]]["headroom"]
+        t_star = TARGET_YEAR - YEAR[sid]
+        need = M.required_pace(h, t_star)
+        A["nexus_inequality"]["scenarios"][LABEL[sid]] = {
+            "year": YEAR[sid], "years_to_target": t_star, "budget": -math.log(h), "required_pace_per_year": need,
+            "required_pace_over_pace_of_outlook": need / rho, "holds_at_pace_of_outlook": rho >= need}
+
     # ---- nourishment profile by crop (business as usual): resources per gigacalorie of dietary energy in the harvest
     a = acc["scenario1"]
     r0 = A["scenarios"]["scenario1"]
@@ -297,6 +325,25 @@ def main():
                                   "land_m2_per_gcal", "water_m3_per_gcal", "energy_mj_per_gcal", "carbon_kg_per_gcal"],
           [[c, x["production_t"], x["use_t"], x["land_ha"], x["irrigation_m3"], x["dietary_energy_gcal"], x["energy_gj"], x["carbon_t"],
             x["per_gcal"]["land_m2"], x["per_gcal"]["water_m3"], x["per_gcal"]["energy_mj"], x["per_gcal"]["carbon_kg"]] for c, x in A["crops_bau"].items()])
+    # headroom, budget, pace and nexus inequality of groundwater; a quantity of a step stands in the column of the scenario it leads to
+    hd, pc, nq = A["headroom"], A["pace"], A["nexus_inequality"]["scenarios"]
+    labs = [LABEL[s] for s in IDS]
+    steps = ("closed_by_outlook", "closed_by_efficiency", "closed_by_mix")
+    table("table_pace.csv", ["quantity"] + labs,
+          [["marketing_year"] + ["%d/%02d" % (YEAR[s], (YEAR[s] + 1) % 100) for s in IDS],
+           ["groundwater_m3"] + [A["scenarios"][s]["groundwater_m3"] for s in IDS],
+           ["groundwater_available_m3"] + [A["scenarios"][s]["groundwater_available_m3"] for s in IDS],
+           ["headroom"] + [hd[k]["headroom"] for k in labs],
+           ["budget"] + [-hd[k]["ln_h"] for k in labs],
+           ["budget_closed_by_step", ""] + [lb[k] for k in steps],
+           ["pace_of_outlook_percent_per_year", "", 100 * pc["pace_per_year"], "", ""]] +
+          [["pace_of_outlook_percent_per_year_" + k.lower().replace(" ", "_"), "", 100 * pc["pace_by_lever_per_year"][k], "", ""] for k in M.LEVERS] +
+          [["budget_closed_by_step_years_at_pace_of_outlook", ""] + [pc["budget_closed_by_step_years"][k] for k in steps],
+           ["time_to_close_years_at_pace_of_outlook"] + [pc["time_to_close_years"][k] for k in labs],
+           ["years_to_%d/%02d" % (TARGET_YEAR, (TARGET_YEAR + 1) % 100)] + [nq[k]["years_to_target"] for k in labs],
+           ["required_pace_percent_per_year"] + [100 * nq[k]["required_pace_per_year"] for k in labs],
+           ["required_pace_over_pace_of_outlook"] + [nq[k]["required_pace_over_pace_of_outlook"] for k in labs],
+           ["nexus_inequality_holds_at_pace_of_outlook"] + [nq[k]["holds_at_pace_of_outlook"] for k in labs]])
 
     # ---- summary on screen
     for sid in IDS:
@@ -322,6 +369,16 @@ def main():
     print("prediction S2->S3 source mix:", {k: round(v, 4) for k, v in A["prediction"]["S2_to_S3_source_mix"].items()})
     print("generation mix:", {k: round(v, 4) for k, v in A["prediction"]["generation_mix"].items()})
     print("log budget:", {k: round(v, 4) for k, v in A["headroom"]["log_budget"].items()})
+    print("pace (Eq. 11): %.4f%% per year over %d years, residual of the link paces %.1e | by lever (%% per year): %s" % (
+        100 * pc["pace_per_year"], pc["years"], pc["residual_of_the_link_paces"],
+        {k: round(100 * v, 4) for k, v in pc["pace_by_lever_per_year"].items() if v}))
+    print("    time to close (years):", {k: round(v, 1) for k, v in pc["time_to_close_years"].items()},
+          "| steps (years):", {k: round(v, 1) for k, v in pc["budget_closed_by_step_years"].items()},
+          "| remaining after S3: %.1f" % pc["remaining_s3_years"])
+    print("nexus inequality (Eq. 12), gap closed by %d/%02d:" % (TARGET_YEAR, (TARGET_YEAR + 1) % 100),
+          {k: "%d years, %.3f%% per year required, %.2f times the pace of the outlook, holds: %s" % (
+              v["years_to_target"], 100 * v["required_pace_per_year"], v["required_pace_over_pace_of_outlook"], v["holds_at_pace_of_outlook"])
+           for k, v in nq.items()})
     print("context:", {k: (round(v, 4) if isinstance(v, float) else v) for k, v in A["context"].items() if not isinstance(v, dict)})
     for c, x in A["crops_bau"].items():
         print("  %-9s per Gcal: land %.1f m2  water %.2f m3  energy %.1f MJ  carbon %.2f kg | shares %s" % (

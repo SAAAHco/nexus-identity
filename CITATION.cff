@@ -11,12 +11,24 @@ authors:
     given-names: Rabi
     orcid: "https://orcid.org/0000-0002-4358-729X"
     affiliation: "Texas A&M University"
-version: "1.1"
+version: "1.2"
 doi: 10.5281/zenodo.25414523
 date-released: "2026-12-19"
 license: CC-BY-4.0
+abstract: >-
+  This record contains the dataset of the United States demonstration reported in the article "From scenarios to
+  levers: A resource productivity identity for the water-energy-food nexus", its official sources, the entries and the
+  reported results of the session of WEF Nexus Tool 2.0+ (https://wefnexustool.org/), the scripts of the analysis and
+  its results. The demonstration is an outlook from the marketing year 2023/24 to 2035/36 for five grain and oilseed
+  crops of the United States. The scripts rebuild the dataset from the source files, recalculate the results of the
+  tool independently from the recorded entries, and compute the instruments of the nexus identity: the attribution of
+  scenario differences to demand, efficiency and mix links, the elasticities, the headroom of groundwater with the
+  pace of its budget and the nexus inequality, and the resource intensity of dietary energy. The source code of the
+  tool is not part of this record.
 keywords:
   - water-energy-food nexus
+  - nexus identity
+  - nexus inequality
   - resource productivity
   - decomposition analysis
   - Kaya identity

@@ -8,6 +8,12 @@ Contact: Dr. Zainab Ashkanani (Ashkanani@saaah.co, ashkanani@tamu.edu)
 
 The dataset of the United States demonstration with its sources, the entries and the reported results of the session of WEF Nexus Tool 2.0+, the scripts of the analysis and the results reported in the article. The demonstration is an outlook from the marketing year 2023/24 to 2035/36 for five grain and oilseed crops of the United States (corn, sorghum, wheat, rice and soybeans), which was compiled from official statistics and entered in the tool as a single session. The tool is freely accessible at https://wefnexustool.org/. The source code of the tool is not part of this repository.
 
+## Nexus identity and nexus inequality
+
+The article writes the land, water, energy and carbon totals of the tool, together with the dietary energy of the harvest, as sums of products of ratio links that start from population, which is the nexus identity. For a limited resource, the headroom h is the ratio of the available supply S to the requirement G, and the budget −ln h is the distance that the links have to cover when h is below one. The pace at which a step of T years closes this budget, ρ = ln(G⁰/G¹)/T, is the sum of the paces of the links (Eq. 11 of the article), and the gap closes within T* years if and only if this pace is at least (−ln h)/T*, which is the nexus inequality (Eq. 12 of the article).
+
+The functions `pace`, `time_to_close` and `required_pace` of `code/nexus_model.py` implement the two equations, and `code/analysis.py` evaluates them for the groundwater of the demonstration. The outlook closes the budget at 0.40% per year, a pace at which the gap of 2023/24 would close only after 146 years, whereas the nexus inequality requires 2.16% per year, which is 5.4 times the pace of the outlook, to close the gap by 2050/51. These values are the entries `pace` and `nexus_inequality` of `results/analysis.json` and the rows of `results/table_pace.csv`.
+
 ## Files
 
 | Path | Content |
@@ -24,9 +30,9 @@ The dataset of the United States demonstration with its sources, the entries and
 | `tool_runs/screenshots/` | Screens of the tool in the recorded state: region data editor (food, water and fertilizer pages) and report pages (food, water and nexus) |
 | `results/us_case.json` | Everything the tool reported for each scenario: food balance by crop, totals of the food, water and energy modules and the nexus summary |
 | `results/verification.txt` | Result of the independent recalculation of the session (written by `code/verify_run.py`) |
-| `results/analysis.json`, `results/table_*.csv` | Scenario totals, closure of the identity, attribution by the logarithmic mean Divisia index and by the Shapley value, elasticities, exchange rates, headroom and resource intensity of dietary energy (written by `code/analysis.py`) |
+| `results/analysis.json`, `results/table_*.csv` | Scenario totals, closure of the identity, attribution by the logarithmic mean Divisia index and by the Shapley value, elasticities, exchange rates, headroom of groundwater with the pace of its budget and the nexus inequality (`table_pace.csv`), and resource intensity of dietary energy (written by `code/analysis.py`) |
 | `results/analysis_extra.json` | Paths of every total and their concentration, totals by crop, attribution of the intensity changes, lever plane of the groundwater headroom, responses to alternative coefficients and changes of the links in the outlook (written by `code/analysis_extra.py`) |
-| `code/nexus_model.py` | The accounting equations of the article written out independently of the tool, the nexus identity as a chain of links, and the instruments built on it |
+| `code/nexus_model.py` | The accounting equations of the article written out independently of the tool, the nexus identity as a chain of links, and the instruments built on it, including the pace of a budget and the nexus inequality |
 | `code/figstyle.py`, `code/schematics.py`, `code/figures.py`, `code/si_plots.py`, `code/paperdata.py` | Scripts that draw the figures of the article and of its supplementary material from the result files |
 
 ## Scenarios

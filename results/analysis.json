@@ -2097,6 +2097,81 @@
    "share_closed_pct": 59.64868867763026
   }
  },
+ "pace": {
+  "resource": "groundwater",
+  "step": "BAU_to_S1",
+  "years": 12,
+  "pace_per_year": 0.003998501750843931,
+  "pace_by_lever_per_year": {
+   "Population": -0.00483814703676498,
+   "Use per person": -0.004334454182035784,
+   "Sourcing": 0.004454433184574523,
+   "Land per ton": 0.008716669785070246,
+   "Water per hectare": 0.0,
+   "Nitrogen rate": 0.0,
+   "Water source mix": 0.0,
+   "Generation mix": 0.0,
+   "Other links": 0.0
+  },
+  "pace_by_class_per_year": {
+   "demand": -0.004718168034226241,
+   "efficiency": 0.008716669785070246,
+   "mix": 0.0
+  },
+  "residual_of_the_link_paces": 7.45931094670027e-17,
+  "pace_from_headroom_per_year": 0.00399850175084393,
+  "time_to_close_years": {
+   "BAU": 145.62269807208912,
+   "S1": 133.62269807208912,
+   "S2": 92.97975611044059,
+   "S3": 58.7606682551032
+  },
+  "budget_closed_by_step_years": {
+   "closed_by_outlook": 11.999999999999998,
+   "closed_by_efficiency": 40.64294196164853,
+   "closed_by_mix": 34.219087855337385
+  },
+  "remaining_s3_years": 58.7606682551032
+ },
+ "nexus_inequality": {
+  "resource": "groundwater",
+  "target_year": 2050,
+  "pace_of_outlook_per_year": 0.003998501750843931,
+  "scenarios": {
+   "BAU": {
+    "year": 2023,
+    "years_to_target": 27,
+    "budget": 0.5822726132038655,
+    "required_pace_per_year": 0.021565652340883906,
+    "required_pace_over_pace_of_outlook": 5.393433261929227,
+    "holds_at_pace_of_outlook": false
+   },
+   "S1": {
+    "year": 2035,
+    "years_to_target": 15,
+    "budget": 0.5342905921937383,
+    "required_pace_per_year": 0.03561937281291589,
+    "required_pace_over_pace_of_outlook": 8.908179871472608,
+    "holds_at_pace_of_outlook": false
+   },
+   "S2": {
+    "year": 2035,
+    "years_to_target": 15,
+    "budget": 0.3717797176006384,
+    "required_pace_per_year": 0.024785314506709226,
+    "required_pace_over_pace_of_outlook": 6.198650407362706,
+    "holds_at_pace_of_outlook": false
+   },
+   "S3": {
+    "year": 2035,
+    "years_to_target": 15,
+    "budget": 0.23495463489878954,
+    "required_pace_per_year": 0.01566364232658597,
+    "required_pace_over_pace_of_outlook": 3.9173778836735464,
+    "holds_at_pace_of_outlook": false
+   }
+  }
+ },
  "mix_shift": {
   "groundwater_m3": -2861210721.8849983,
   "surface_water_m3": 2861210721.885,

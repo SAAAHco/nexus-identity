@@ -4,7 +4,7 @@ Part 1 (function account) writes the accounting equations of the tool out again,
 for the configuration used in the demonstration: food account -> water account -> energy account.
 Part 2 expresses the same account as a chain of links (the nexus identity) and provides the instruments built on it:
 exact attribution of a change to the links (logarithmic mean Divisia index), the Shapley value as an independent check,
-elasticities, headroom and the nourishment profile.
+elasticities, headroom with the pace of its budget and the nexus inequality, and the nourishment profile.
 
 No file of the tool is imported or used here.
 """
@@ -281,3 +281,30 @@ def elasticities(tm):
         for k in t:
             out[k] = out.get(k, 0.0) + v / tot
     return out
+
+
+def pace(tm0, tm1, years):
+    """Pace at which the budget of a limited resource is closed between two scenarios that lie `years` apart (Eq. 11).
+
+    The budget of a resource with headroom h is -ln h. Returns (rho, {link: rho_x}), both per year: rho = ln(V0 / V1) / years
+    is the budget closed per year, and rho_x = -dV_x / (years * L(V1, V0)) is the pace contributed by link x, in which dV_x
+    is the contribution of the link to the change of the requirement according to the logarithmic mean Divisia index and L
+    is the logarithmic mean. The paces of the links add up to rho without a residual.
+    """
+    v0, v1 = total(tm0), total(tm1)
+    lm = logmean(v1, v0)
+    return math.log(v0 / v1) / years, {k: -v / (years * lm) for k, v in lmdi(tm0, tm1).items()}
+
+
+def time_to_close(headroom, rho):
+    """Years in which the gap of a resource with headroom h < 1 closes if the pace rho > 0 is maintained (Eq. 11)."""
+    return -math.log(headroom) / rho
+
+
+def required_pace(headroom, years):
+    """Right-hand side of the nexus inequality (Eq. 12): the pace that closes the gap of a resource within `years`.
+
+    The gap of a resource with headroom h < 1 closes within `years` if and only if the paces of the links add up to at least
+    -ln h / years.
+    """
+    return -math.log(headroom) / years

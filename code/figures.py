@@ -8,7 +8,8 @@ for the classes of links (demand, efficiency, mix).
     Figure_2  scenarios of the session: totals relative to business as usual, and their composition
     Figure_3  attribution of the differences between business as usual and scenario S3
     Figure_4  flow shares: paths of the carbon total, elasticities, and prediction of the results of the tool
-    Figure_5  groundwater headroom in the plane of its two factors, budget, and attribution of the intensity changes
+    Figure_5  groundwater headroom in the plane of its two factors, budget with its pace and the nexus inequality, and
+              attribution of the intensity changes
     Graphical_Abstract  13 cm by 5 cm (schematics.py)
 
 Usage: python -I figures.py [name ...]
@@ -36,7 +37,6 @@ BLK = A["attribution"]["BAU_to_S3"]
 GROUP = {"demand": ["Population", "Use per person", "Sourcing"], "efficiency": ["Land per ton", "Water per hectare", "Nitrogen rate"],
          "mix": ["Water source mix", "Generation mix"]}
 ICON = {"land": "land", "water": "water", "groundwater": "groundwater", "energy": "energy", "carbon": "carbon", "food": "food"}
-OUTLOOK_YEARS = 12          # from the marketing year 2023/24 (BAU) to the marketing year 2035/36 (S1)
 
 
 def label(ax0, x, y, letter, title, size=8.4):
@@ -386,7 +386,7 @@ def figure_5():
               handlelength=1.5, labelspacing=0.35, borderaxespad=0.2)
 
     label(ax0, 104.0, H - 3.4, "b", "Distance to the supply covered by the steps")
-    bx = S.axes_mm(fig, 128.0, 99.0, 58.0, 27.5)
+    bx = S.axes_mm(fig, 128.0, 99.0, 58.0, 33.0)
     bx.patch.set_alpha(0)
     lb, hd = A["headroom"]["log_budget"], A["headroom"]
     gap = [hd[lab]["gap_m3"] / 1e9 for lab in LAB]
@@ -402,17 +402,27 @@ def figure_5():
             leftx += w
     # Eq. (11) of the article: the parts of the budget in years at the pace of the outlook, which closes its own part in the
     # years between the two scenario years.
-    pace, leftx = lb["closed_by_outlook"] / OUTLOOK_YEARS, 0.0
+    pc, nq = A["pace"], A["nexus_inequality"]
+    pace, leftx = pc["pace_per_year"], 0.0
     for v in meas[0][1]:
         w = 100 * v / sum(meas[0][1])
         bx.plot([leftx + 0.9, leftx + 0.9, leftx + w - 0.9, leftx + w - 0.9], [1.37, 1.43, 1.43, 1.37], color=S.INK2, lw=0.55,
                 solid_capstyle="butt", solid_joinstyle="miter", zorder=2)
         bx.text(leftx + w / 2, 1.49, "%.0f" % (v / pace), ha="center", va="bottom", fontsize=6.7)
         leftx += w
-    bx.set_yticks([1.62, 1, 0])
-    bx.set_yticklabels(["Years at the pace\nof the outlook"] + [m_[0] for m_ in meas], fontsize=7.0)
+    # Eq. (12) of the article, the nexus inequality: on the same scale of years, the years that remain until the target year
+    # reach only a part of the budget, so that closing the gap by then requires a multiple of the pace of the outlook.
+    target, bau = nq["target_year"], nq["scenarios"]["BAU"]
+    w = 100 * bau["years_to_target"] / pc["time_to_close_years"]["BAU"]
+    bx.plot([0.9, 0.9, w, w], [2.01, 2.08, 2.08, 2.01], color=S.INK, lw=0.9, solid_capstyle="butt", solid_joinstyle="miter", zorder=2)
+    bx.text((0.9 + w) / 2, 2.14, "%d" % bau["years_to_target"], ha="center", va="bottom", fontsize=6.7, fontweight="bold")
+    bx.text(w + 2.4, 2.20, "nexus inequality requires\n%.1f \u00d7 the pace of the outlook" % bau["required_pace_over_pace_of_outlook"],
+            ha="left", va="center", fontsize=6.7, linespacing=1.2)
+    bx.set_yticks([2.25, 1.62, 1, 0])
+    bx.set_yticklabels(["Years to %d/%02d" % (target, (target + 1) % 100), "Years at the pace\nof the outlook"] + [m_[0] for m_ in meas],
+                       fontsize=7.0)
     bx.set_xlim(0, 100)
-    bx.set_ylim(-0.5, 2.0)
+    bx.set_ylim(-0.5, 2.5)
     bx.set_xticks([0, 25, 50, 75, 100])
     bx.set_xlabel("Share of the distance of BAU to the supply (%)", fontsize=7.0)
     bx.tick_params(axis="y", length=0)

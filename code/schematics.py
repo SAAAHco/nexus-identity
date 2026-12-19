@@ -196,7 +196,7 @@ def instruments(ax):
     S.head(ax, 62.6, yc, "r", size=1.9, color=LINE)
     items = [("attribution", "Attribution", "Which links produced\nthe difference between\ntwo scenarios?", "Fig. 3"),
              ("shares", "Flow shares and\nelasticities", "What does a change of\none link do to every total?", "Fig. 4"),
-             ("headroom", "Headroom and\nbudget", "How far is a resource\nfrom its supply, and what\ncloses the gap?", "Fig. 5a, b"),
+             ("headroom", "Headroom and\nnexus inequality", "How far is a resource\nfrom its supply, and what\npace closes the gap?", "Fig. 5a, b"),
              ("intensity", "Intensity of\ndietary energy", "What does a unit of\nnourishment require, and\nwhy does it change?", "Fig. 5c")]
     w = 30.2
     for i, (kind, title, question, where) in enumerate(items):
