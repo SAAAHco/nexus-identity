@@ -11,7 +11,8 @@ authors:
     given-names: Rabi
     orcid: "https://orcid.org/0000-0002-4358-729X"
     affiliation: "Texas A&M University"
-version: "1.0"
+version: "1.1"
+doi: 10.5281/zenodo.25414523
 date-released: "2026-12-19"
 license: CC-BY-4.0
 keywords:
