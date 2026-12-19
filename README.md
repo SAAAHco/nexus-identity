@@ -2,7 +2,7 @@
 
 Zainab Ashkanani, Rabi Mohtar
 
-Corresponding author: Rabi Mohtar, Texas A&M University (mohtar@tamu.edu)
+Contact: Dr. Zainab Ashkanani (Ashkanani@saaah.co, ashkanani@tamu.edu)
 
 ## What this repository contains
 
