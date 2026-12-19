@@ -1,0 +1,565 @@
+{
+ "meta": {
+  "title": "United States case dataset of the nexus identity demonstration",
+  "base_year": "2023/24",
+  "outlook_year": "2035/36",
+  "crops": [
+   "corn",
+   "sorghum",
+   "wheat",
+   "rice",
+   "soybeans"
+  ],
+  "units": "metric tons, hectares, cubic meters, kJ, GJ, USD; nutrients of fertilizer as N, P2O5 and K2O"
+ },
+ "population_million": {
+  "2023": 335.244204,
+  "2035": 355.2861896027037
+ },
+ "crops": {
+  "corn": {
+   "balance_2023": {
+    "production_t": 389679390.69752,
+    "imports_t": 711232.8361600001,
+    "exports_t": 58219487.87424,
+    "domestic_use_t": 321985265.39872,
+    "stock_change_t": 10160469.088,
+    "balance_residual_t": 25401.17272001505,
+    "harvested_ha": 35005308.05376,
+    "yield_t_ha": 11.132008611352976,
+    "farm_price_usd_t": 179.12558802521303,
+    "variable_cost_usd_t": 104.77331102093575,
+    "published_yield": 177.3,
+    "published_yield_unit": "Bushels per acre"
+   },
+   "balance_2035": {
+    "production_t": 421151443.6976,
+    "imports_t": 635029.318,
+    "exports_t": 87634045.884,
+    "domestic_use_t": 334025421.268,
+    "stock_change_t": 127005.8636,
+    "balance_residual_t": 1.5643308870494366e-08,
+    "harvested_ha": 33548439.741695996,
+    "yield_t_ha": 12.553532949377908,
+    "farm_price_usd_t": 173.22034885954668,
+    "variable_cost_usd_t": 97.436446233495,
+    "published_yield": 200.0,
+    "published_yield_unit": "Bushels per acre"
+   },
+   "irrigated_share_2022_census": 0.1364879407684286,
+   "applied_depth_af_acre": 1.0124584812352535,
+   "applied_depth_m3_per_irrigated_ha": 3085.9734508050524,
+   "water_m3_per_harvested_ha": 421.1981615664232,
+   "survey_irrigated_acres_2023": 11641724.0,
+   "survey_applied_af_2023": 11786762.2,
+   "survey_published_depth_af_acre": 1.0,
+   "survey_gw_share_volume": 0.8595216982748549,
+   "fertilizer": {
+    "survey_year": 2021,
+    "lb_per_planted_acre": {
+     "N": 142.5,
+     "P2O5": 48.0,
+     "K2O": 50.050000000000004
+    },
+    "kg_ha": {
+     "N": 159.72128975771,
+     "P2O5": 53.80085549733389,
+     "K2O": 56.09860036753253
+    }
+   },
+   "farm_energy": {
+    "kg_c_ha": 43.99715370803497,
+    "diesel_gal_ha": 15.877504821110241,
+    "kj_ha": 2326372.0063890726
+   },
+   "nutrition": {
+    "energy": 365.0,
+    "protein": 9.42,
+    "fats": 4.74,
+    "carbs": 74.3,
+    "fiber": 7.3,
+    "sugar": 0.64,
+    "water": 10.4,
+    "edible": 100.0,
+    "fdc_id": 170288,
+    "description": "Corn grain, yellow"
+   }
+  },
+  "sorghum": {
+   "balance_2023": {
+    "production_t": 8077572.92496,
+    "imports_t": 0.0,
+    "exports_t": 6070880.28008,
+    "domestic_use_t": 1828884.43584,
+    "stock_change_t": 177808.20904000002,
+    "balance_residual_t": 5.529727786779404e-10,
+    "harvested_ha": 2468582.417664,
+    "yield_t_ha": 3.2721503917230943,
+    "farm_price_usd_t": 194.08552724490113,
+    "variable_cost_usd_t": 148.0147577876458,
+    "published_yield": 52.0,
+    "published_yield_unit": "Bushels per acre"
+   },
+   "balance_2035": {
+    "production_t": 10008062.05168,
+    "imports_t": 0.0,
+    "exports_t": 5715263.862,
+    "domestic_use_t": 4318199.3624,
+    "stock_change_t": -25401.17272,
+    "balance_residual_t": 7.821654435247183e-10,
+    "harvested_ha": 2306708.160768,
+    "yield_t_ha": 4.338677177241137,
+    "farm_price_usd_t": 167.31510969388032,
+    "variable_cost_usd_t": 117.89495248002947,
+    "published_yield": 69.2,
+    "published_yield_unit": "Bushels per acre"
+   },
+   "irrigated_share_2022_census": 0.07145473923665079,
+   "applied_depth_af_acre": 1.1036677364037806,
+   "applied_depth_m3_per_irrigated_ha": 3363.9792605587236,
+   "water_m3_per_harvested_ha": 240.37226086072494,
+   "survey_irrigated_acres_2023": 430947.0,
+   "survey_applied_af_2023": 475622.3,
+   "survey_published_depth_af_acre": 1.1,
+   "survey_gw_share_volume": 0.8765503786978079,
+   "fertilizer": {
+    "survey_year": 2024,
+    "lb_per_planted_acre": {
+     "N": 60.48,
+     "P2O5": 12.25,
+     "K2O": 1.17
+    },
+    "kg_ha": {
+     "N": 67.7890779266407,
+     "P2O5": 13.730426663382087,
+     "K2O": 1.3113958527475136
+    }
+   },
+   "farm_energy": {
+    "kg_c_ha": 43.99715370803497,
+    "diesel_gal_ha": 15.877504821110241,
+    "kj_ha": 2326372.0063890726
+   },
+   "nutrition": {
+    "energy": 329.0,
+    "protein": 10.6,
+    "fats": 3.46,
+    "carbs": 72.1,
+    "fiber": 6.7,
+    "sugar": 2.53,
+    "water": 12.4,
+    "edible": 100.0,
+    "fdc_id": 169716,
+    "description": "Sorghum grain"
+   }
+  },
+  "wheat": {
+   "balance_2023": {
+    "production_t": 49096838.128800005,
+    "imports_t": 3755744.8236000002,
+    "exports_t": 19241388.3354,
+    "domestic_use_t": 30154820.757600002,
+    "stock_change_t": 3429158.3172000004,
+    "balance_residual_t": 27215.54220000375,
+    "harvested_ha": 15013837.327103999,
+    "yield_t_ha": 3.2701059069134217,
+    "farm_price_usd_t": 255.73622413445798,
+    "variable_cost_usd_t": 127.70476142580966,
+    "published_yield": 48.7,
+    "published_yield_unit": "Bushels per acre"
+   },
+   "balance_2035": {
+    "production_t": 53015876.2056,
+    "imports_t": 3265865.0640000002,
+    "exports_t": 24902221.113,
+    "domestic_use_t": 31325089.0722,
+    "stock_change_t": 54431.0844,
+    "balance_residual_t": 1.913576852530241e-09,
+    "harvested_ha": 14487745.992191998,
+    "yield_t_ha": 3.659359864134303,
+    "farm_price_usd_t": 220.46226218487757,
+    "variable_cost_usd_t": 121.54849568098484,
+    "published_yield": 54.4,
+    "published_yield_unit": "Bushels per acre"
+   },
+   "irrigated_share_2022_census": 0.0567610002301946,
+   "applied_depth_af_acre": 1.286673057680062,
+   "applied_depth_m3_per_irrigated_ha": 3921.779479808829,
+   "water_m3_per_harvested_ha": 222.6041259562014,
+   "survey_irrigated_acres_2023": 2143635.0,
+   "survey_applied_af_2023": 2758157.4,
+   "survey_published_depth_af_acre": 1.3,
+   "survey_gw_share_volume": 0.5895166674601447,
+   "fertilizer": {
+    "survey_year": 2022,
+    "class_planted_acres": {
+     "winter": 30076388.888888888,
+     "other_spring": 10894531.25,
+     "durum": 1638169.4744782504
+    },
+    "lb_per_planted_acre": {
+     "N": 63.35267954547322,
+     "P2O5": 21.819288054169984,
+     "K2O": 7.815233862577826
+    },
+    "kg_ha": {
+     "N": 71.00892411656054,
+     "P2O5": 24.45617424285631,
+     "K2O": 8.759713910800421
+    }
+   },
+   "farm_energy": {
+    "kg_c_ha": 41.17098613075152,
+    "diesel_gal_ha": 14.857609542625703,
+    "kj_ha": 2176936.950185518
+   },
+   "nutrition": {
+    "energy": 327.0,
+    "protein": 12.6,
+    "fats": 1.54,
+    "carbs": 71.2,
+    "fiber": 12.2,
+    "sugar": 0.41,
+    "water": 13.1,
+    "edible": 100.0,
+    "fdc_id": 168890,
+    "description": "Wheat, hard red winter"
+   }
+  },
+  "rice": {
+   "balance_2023": {
+    "production_t": 9901921.4371,
+    "imports_t": 2023021.9702,
+    "exports_t": 4449741.1497,
+    "domestic_use_t": 7062433.2009000005,
+    "stock_change_t": 412769.0567,
+    "balance_residual_t": 5.238689482212067e-10,
+    "harvested_ha": 1154972.82295296,
+    "yield_t_ha": 8.573293882174134,
+    "farm_price_usd_t": 388.01358144538455,
+    "variable_cost_usd_t": 245.28108159897852,
+    "published_yield": 7649.0,
+    "published_yield_unit": "Pounds per acre"
+   },
+   "balance_2035": {
+    "production_t": 9244212.5006,
+    "imports_t": 3025461.1079,
+    "exports_t": 4105010.9485000004,
+    "domestic_use_t": 8146518.9652,
+    "stock_change_t": 22679.6185,
+    "balance_residual_t": -4535.923700000294,
+    "harvested_ha": 1037613.98670336,
+    "yield_t_ha": 8.909105523885732,
+    "farm_price_usd_t": 341.71650638656024,
+    "variable_cost_usd_t": 252.67744546638164,
+    "published_yield": 7948.0,
+    "published_yield_unit": "Pounds per acre"
+   },
+   "irrigated_share_2022_census": 1.0,
+   "applied_depth_af_acre": 2.4463943384118503,
+   "applied_depth_m3_per_irrigated_ha": 7456.60994347932,
+   "water_m3_per_harvested_ha": 7456.60994347932,
+   "survey_irrigated_acres_2023": 2268904.0,
+   "survey_applied_af_2023": 5550633.9,
+   "survey_published_depth_af_acre": 2.5,
+   "survey_gw_share_volume": 0.5835632046893817,
+   "fertilizer": {
+    "survey_year": 2021,
+    "lb_per_planted_acre": {
+     "N": 165.6,
+     "P2O5": 62.16,
+     "K2O": 40.47
+    },
+    "kg_ha": {
+     "N": 185.61295146580193,
+     "P2O5": 69.67210786904738,
+     "K2O": 45.36084629118964
+    }
+   },
+   "farm_energy": {
+    "kg_c_ha": 38.8908,
+    "diesel_gal_ha": 14.034745715472619,
+    "kj_ha": 2056370.9422310481
+   },
+   "nutrition": {
+    "energy": 365.0,
+    "protein": 7.13,
+    "fats": 0.66,
+    "carbs": 80.0,
+    "fiber": 1.3,
+    "sugar": 0.12,
+    "water": 11.6,
+    "edible": 70.0,
+    "fdc_id": 169756,
+    "description": "Rice, white, long-grain, regular, raw, unenriched"
+   }
+  },
+  "soybeans": {
+   "balance_2023": {
+    "production_t": 113271086.6364,
+    "imports_t": 571526.3862000001,
+    "exports_t": 46130344.029,
+    "domestic_use_t": 65589456.70200001,
+    "stock_change_t": 2122812.2916,
+    "balance_residual_t": -1.1175870895385742e-08,
+    "harvested_ha": 33305628.356351998,
+    "yield_t_ha": 3.4009593040690107,
+    "farm_price_usd_t": 455.62200851541365,
+    "variable_cost_usd_t": 187.45648718069756,
+    "published_yield": 50.6,
+    "published_yield_unit": "Bushels per acre"
+   },
+   "balance_2035": {
+    "production_t": 128593436.89500001,
+    "imports_t": 544310.844,
+    "exports_t": 50076597.648,
+    "domestic_use_t": 78897856.83780001,
+    "stock_change_t": 163293.2532,
+    "balance_residual_t": -5.4424162954092026e-09,
+    "harvested_ha": 33265159.792127997,
+    "yield_t_ha": 3.865709279575771,
+    "farm_price_usd_t": 387.6461443417431,
+    "variable_cost_usd_t": 180.90036755915105,
+    "published_yield": 57.5,
+    "published_yield_unit": "Bushels per acre"
+   },
+   "irrigated_share_2022_census": 0.10532948548140553,
+   "applied_depth_af_acre": 0.7504058641150045,
+   "applied_depth_m3_per_irrigated_ha": 2287.237073822534,
+   "water_m3_per_harvested_ha": 240.91350415972306,
+   "survey_irrigated_acres_2023": 8190426.0,
+   "survey_applied_af_2023": 6146143.7,
+   "survey_published_depth_af_acre": 0.7,
+   "survey_gw_share_volume": 0.927143567109686,
+   "fertilizer": {
+    "survey_year": 2023,
+    "lb_per_planted_acre": {
+     "N": 6.6,
+     "P2O5": 25.080000000000002,
+     "K2O": 40.480000000000004
+    },
+    "kg_ha": {
+     "N": 7.39761763088341,
+     "P2O5": 28.11094699735696,
+     "K2O": 45.372054802751585
+    }
+   },
+   "farm_energy": {
+    "kg_c_ha": 41.17098613075152,
+    "diesel_gal_ha": 14.857609542625703,
+    "kj_ha": 2176936.950185518
+   },
+   "nutrition": {
+    "energy": 446.0,
+    "protein": 36.5,
+    "fats": 19.9,
+    "carbs": 30.2,
+    "fiber": 9.3,
+    "sugar": 7.33,
+    "water": 8.54,
+    "edible": 100.0,
+    "fdc_id": 174270,
+    "description": "Soybeans, mature seeds, raw"
+   }
+  }
+ },
+ "tillage": {
+  "share": {
+   "conventional_till": 0.2663845401313815,
+   "reduced_till": 0.3520328728409274,
+   "no_till": 0.3815825870276911
+  },
+  "diesel_kg_co2_per_gallon": 10.160469088
+ },
+ "irrigation": {
+  "survey_total_irrigated_acres": 53135170.0,
+  "survey_total_applied_af": 81005833.0,
+  "basket_survey_acres": 24675636.0,
+  "basket_survey_applied_af": 26717319.5,
+  "basket_gw_share_account": 0.7823232671050097,
+  "basket_gw_share_survey_volumes": 0.7901753703246603,
+  "e_gw_kj_m3": 2495.2212147540367,
+  "e_sw_kj_m3": 1145.2196522567444,
+  "carrier_share_energy": {
+   "diesel": 0.1892861052920305,
+   "electricity": 0.471475835696185,
+   "gasoline": 0.001066197580176397,
+   "lp_gas": 0.03029295271320969,
+   "natural_gas": 0.3078789087183983
+  },
+  "tool_carrier_share": {
+   "electricity": 0.471475835696185,
+   "gas": 0.3078789087183983,
+   "oil": 0.2206452555854166
+  },
+  "national": {
+   "pumping_energy_pj_by_carrier": {
+    "electricity": 94.28900978702936,
+    "natural_gas": 43.84010441888018,
+    "lp_gas": 3.12582567135468,
+    "diesel": 23.068514448184114,
+    "gasoline": 0.24402100613636007
+   },
+   "wells_pj": 130.29998898807847,
+   "surface_pj": 34.26748634350621,
+   "e_gw_kj_m3": 2406.3218142662295,
+   "e_sw_kj_m3": 750.0686063232844,
+   "gw_km3": 54.14902870246864,
+   "sw_km3": 45.68580267807756
+  },
+  "check_2018": null,
+  "sensitivity_commercial_electricity_price": {
+   "national_total_pj": 140.79246060389698,
+   "e_gw_kj_m3": 2205.958935439675,
+   "e_sw_kj_m3": 997.1581633275559,
+   "tool_carrier_share": {
+    "electricity": 0.4011886329488855,
+    "gas": 0.34882301069188537,
+    "oil": 0.24998835635922914
+   }
+  }
+ },
+ "generation_twh": {
+  "2023": {
+   "coal": 675.115,
+   "oil": 16.233,
+   "gas": 1817.841,
+   "nuclear": 774.873,
+   "hydro": 245.002,
+   "solar": 238.936,
+   "wind": 421.141,
+   "bio": 47.2,
+   "geothermal": 16.367
+  },
+  "2035": {
+   "coal": 122.7503814697266,
+   "oil": 8.264183044433594,
+   "gas": 1808.707641601562,
+   "nuclear": 801.718017578125,
+   "hydro": 279.1694030761719,
+   "solar": 876.0453491210938,
+   "wind": 1140.374633789062,
+   "bio": 55.26715660095215,
+   "geothermal": 38.37298583984375
+  }
+ },
+ "generation_percent": {
+  "2023": {
+   "coal": 15.87,
+   "oil": 0.38,
+   "gas": 42.76,
+   "nuclear": 18.22,
+   "hydro": 5.76,
+   "solar": 5.62,
+   "wind": 9.9,
+   "bio": 1.11,
+   "geothermal": 0.38
+  },
+  "2035": {
+   "coal": 2.39,
+   "oil": 0.16,
+   "gas": 35.25,
+   "nuclear": 15.63,
+   "hydro": 5.44,
+   "solar": 17.07,
+   "wind": 22.23,
+   "bio": 1.08,
+   "geothermal": 0.75
+  }
+ },
+ "generation_2023_transcription_check": {
+  "coal": true,
+  "petroleum_liquids": true,
+  "petroleum_coke": true,
+  "natural_gas": true,
+  "other_gas": true,
+  "nuclear": true,
+  "hydro_conventional": true,
+  "wind": true,
+  "solar_utility_scale": true,
+  "solar_small_scale": true,
+  "wood": true,
+  "landfill_gas": true,
+  "biogenic_municipal_solid_waste": true,
+  "other_waste_biomass": true,
+  "geothermal": true
+ },
+ "groundwater": {
+  "depletion_km3_yr": 23.9,
+  "irrigation_groundwater_applied_km3": 54.14902870246864,
+  "depletion_free_share": 0.5586255086619789,
+  "basket_draw_bau_m3": 27616838097.667778,
+  "basket_availability_m3": 15427470229.94518
+ },
+ "levers": {
+  "applied_depth_factor": 0.85,
+  "nitrogen_rate_factor": 0.9,
+  "groundwater_share_shift_points": 10.0
+ },
+ "sources_used": {
+  "data/case/transcribed_inputs.json": {
+   "bytes": 4116,
+   "sha256": "6da78979e29e35fd4276d46904b436986e2699aa3b14a73d1da2577d63e9d522"
+  },
+  "data/sources/USDA_ERS_Baseline_Database_2034/unzipped/Projections2025.csv": {
+   "bytes": 239435,
+   "sha256": "1bc8e71af1931d4103a67af21ad0b95e88376444640eba9c9f8370fb1dcddd54"
+  },
+  "data/sources/USDA_ERS_Baseline_Database_2035/unzipped/Projections2026.csv": {
+   "bytes": 239500,
+   "sha256": "7bf257c33236186f7ec5ef6c177024bf489d40b744d0a2403d30af9eae88a4c4"
+  },
+  "data/sources/USDA_ERS_Baseline_Database_2034/unzipped/U.S. Macroeoconomic Assumptions to 2034.xlsx": {
+   "bytes": 19155,
+   "sha256": "fcdb95e41a428faa67342cf7df8d8453434d716625494271380032bc4e102fe5"
+  },
+  "data/sources/USDA_ERS_Baseline_Database_2035/unzipped/U.S. Macroeoconomic Assumptions to 2035.xlsx": {
+   "bytes": 18965,
+   "sha256": "d92da9b003cd7c4a49176dab3998744477de9190dce5f804b6d3a84e2c28880d"
+  },
+  "data/case/iwms_2023_selected_tables.csv": {
+   "bytes": 6059553,
+   "sha256": "0814a0c2a4e3ce3a1cbe1da6924df33753f3e7d23531ff1a1a7e690c35b906f8"
+  },
+  "data/sources/EIA_SEDS_prices/pr_all.csv": {
+   "bytes": 2060495,
+   "sha256": "c80d9bca62b347514f43ca577f722d38988874e3db34bfce178bb45aef23ab78"
+  },
+  "data/sources/USDA_FoodData_Central/corn.json": {
+   "bytes": 52380,
+   "sha256": "ddf466b130f4f7e056c43947d974ef456967a01786cdc107494207c933ccaf5e"
+  },
+  "data/sources/USDA_FoodData_Central/sorghum.json": {
+   "bytes": 67048,
+   "sha256": "932a07973faaa25af69abc2b2d98e99dce061bab1206cd79b2a63fbe8c573d8b"
+  },
+  "data/sources/USDA_FoodData_Central/wheat_hrw.json": {
+   "bytes": 59184,
+   "sha256": "61d24edd54007e9ec157c0f78a4756b2362a1a48f268dbe1b0458f89c7b1e45d"
+  },
+  "data/sources/USDA_FoodData_Central/rice_white.json": {
+   "bytes": 59294,
+   "sha256": "ececb62e9960b8911f4bba8856f76a2f900976de44bc232659953ad76b7ada2a"
+  },
+  "data/sources/USDA_FoodData_Central/soybeans.json": {
+   "bytes": 61627,
+   "sha256": "585c1c3ff77224d0e060d9b67159e3bfa0505d1e01958fd9c8131fa28cf5cc9d"
+  },
+  "data/sources/EIA_Electric_Power_Annual/epa_03_01_a.xlsx": {
+   "bytes": 18211,
+   "sha256": "65bcbd0a41a465c76a119560642f5e02e41ef5558202e1c7e63ece4fb1c9c355"
+  },
+  "data/sources/EIA_Electric_Power_Annual/epa_03_01_b.xlsx": {
+   "bytes": 17071,
+   "sha256": "74e239a29bc826afeae6e84ccc31a741c0c353f6e34772341041ade5477b6744"
+  },
+  "data/sources/EIA_AEO2026_tables_8_16/aeotab8.xlsx": {
+   "bytes": 28739,
+   "sha256": "be1418a11ad0e5882f0210b7932695b3dc0be0b6b27f0dcc88ce8198052ca976"
+  },
+  "data/sources/EIA_AEO2026_tables_8_16/aeotab16.xlsx": {
+   "bytes": 21984,
+   "sha256": "6367977ca296f3a3f90c8b5b0d23d4a00acbc099cbed9ed6750846bb5ac87e62"
+  }
+ }
+}

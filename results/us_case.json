@@ -1,0 +1,1236 @@
+{
+ "case": "us_case",
+ "water_intensity_kJ_m3": {
+  "groundwater": 2495.2,
+  "surface": 1145.2,
+  "treated": 1800,
+  "desal": 14400
+ },
+ "scenarios": {
+  "scenario1": {
+   "crops": {
+    "Corn 2023": {
+     "selfSufficiency": 121.0239821967506,
+     "exportPercent": 0,
+     "production": 389679391,
+     "import": 711233,
+     "export": 68405358,
+     "areaHarvested": 35005307,
+     "consumption": 321985266,
+     "currentYield": 11.132008955099295,
+     "requiredProduction": 389679391.00000006,
+     "requiredImport": 711232.9999999404,
+     "requiredExport": 68405358,
+     "requiredLand": 35005307
+    },
+    "Rice 2023": {
+     "selfSufficiency": 140.20552124175904,
+     "exportPercent": 0,
+     "production": 9901921,
+     "import": 2023022,
+     "export": 4862510,
+     "areaHarvested": 1154973,
+     "consumption": 7062433,
+     "currentYield": 8.573292189514387,
+     "requiredProduction": 9901921,
+     "requiredImport": 2023022,
+     "requiredExport": 4862510,
+     "requiredLand": 1154973
+    },
+    "Sorghum 2023": {
+     "selfSufficiency": 441.66653452786807,
+     "exportPercent": 0,
+     "production": 8077573,
+     "import": 0,
+     "export": 6248688,
+     "areaHarvested": 2468583,
+     "consumption": 1828885,
+     "currentYield": 3.2721496502244407,
+     "requiredProduction": 8077573,
+     "requiredImport": 0,
+     "requiredExport": 6248688,
+     "requiredLand": 2468583
+    },
+    "Soybeans 2023": {
+     "selfSufficiency": 172.69709520540778,
+     "exportPercent": 0,
+     "production": 113271087,
+     "import": 571526,
+     "export": 48253156,
+     "areaHarvested": 33305631,
+     "consumption": 65589457,
+     "currentYield": 3.400959045033556,
+     "requiredProduction": 113271087,
+     "requiredImport": 571526,
+     "requiredExport": 48253156,
+     "requiredLand": 33305631.000000004
+    },
+    "Wheat 2023": {
+     "selfSufficiency": 162.8158827406072,
+     "exportPercent": 0,
+     "production": 49096838,
+     "import": 3755745,
+     "export": 22697762,
+     "areaHarvested": 15013837,
+     "consumption": 30154821,
+     "currentYield": 3.2701059695799284,
+     "requiredProduction": 49096838,
+     "requiredImport": 3755745,
+     "requiredExport": 22697762,
+     "requiredLand": 15013836.999999998
+    }
+   },
+   "food": {
+    "consumption_t": 426620862,
+    "production_t": 570026810.0,
+    "import_t": 7061525.99999994,
+    "export_t": 150467474,
+    "land_ha": 86948331.0,
+    "import_reliance": 0.01655222852182025,
+    "irrigation_m3": 35315531506.049995,
+    "water_mix_pct": {
+     "groundWater": 78.2,
+     "surfaceWater": 21.8,
+     "treatedWastewater": 0.0
+    },
+    "pump_mix_pct": {
+     "groundwater": {
+      "diesel": 0.0,
+      "gasoline": 0.0,
+      "wind": 0.0,
+      "solar": 100.0,
+      "hydropower": 0.0
+     },
+     "surface": {
+      "diesel": 0.0,
+      "gasoline": 0.0,
+      "wind": 0.0,
+      "solar": 100.0,
+      "hydropower": 0.0
+     },
+     "wastewater": {
+      "diesel": 0.0,
+      "gasoline": 0.0,
+      "wind": 0.0,
+      "solar": 100.0,
+      "hydropower": 0.0
+     }
+    },
+    "farm_fuel_pct": {
+     "diesel": 100.0,
+     "gasoline": 0.0
+    },
+    "pumping_energy_GJ": 107559271.20126747,
+    "pumping_carbon_t": 0.0,
+    "pumping_cost_usd": 1195103969.4298272,
+    "farm_energy_GJ": 194741699.119579,
+    "farm_energy_by_operation_GJ": {
+     "harvest": 0.0,
+     "tillage": 194741699.119579,
+     "planting": 0.0,
+     "spraying": 0.0
+    },
+    "farm_carbon_t": 13902526.431823619,
+    "fertilizer_energy_GJ": 563748593.1773813,
+    "fertilizer_carbon_t": 43537335.76355037,
+    "production_cost_usd": 71954478739.30002,
+    "import_cost_usd": 2133248835.9299893,
+    "export_revenue_usd": 43142790728.159996,
+    "net_food_cost_usd": 30944936847.070015,
+    "nutrition": {
+     "energy": 1.590443011755e+17,
+     "protein": 5861701914923000.0,
+     "fats": 2887469565626000.0,
+     "carbs": 2.85786889769e+16,
+     "fiber": 3347043551629999.5,
+     "sugar": 704425090082000.0
+    }
+   },
+   "water": {
+    "ag_source": "food",
+    "demand_m3": {
+     "agriculture": 35315531506.049995,
+     "municipal": 0,
+     "industrial": 0
+    },
+    "demand_total_m3": 35315531506.049995,
+    "mix_pct": {
+     "agriculture": {
+      "groundwater": 78.2,
+      "surface": 21.8,
+      "treated": 0,
+      "desal": 0
+     },
+     "municipal": {
+      "groundwater": 60,
+      "surface": 20,
+      "treated": 0,
+      "desal": 20
+     },
+     "industrial": {
+      "groundwater": 40,
+      "surface": 40,
+      "treated": 20,
+      "desal": 0
+     }
+    },
+    "sources": {
+     "groundwater": {
+      "required": 27616745637.7311,
+      "available": 15427470230,
+      "gap": -12189275407.731098,
+      "utilization": 179.01020210058834,
+      "energyKJm3": 2495.2,
+      "flagText": "Over-drawn"
+     },
+     "surface": {
+      "required": 7698785868.318899,
+      "available": null,
+      "gap": null,
+      "utilization": null,
+      "energyKJm3": 1145.2,
+      "flagText": "Not assessed"
+     },
+     "treated": {
+      "required": 0,
+      "available": null,
+      "gap": null,
+      "utilization": null,
+      "energyKJm3": 1800,
+      "flagText": "No demand"
+     },
+     "desal": {
+      "required": 0,
+      "available": null,
+      "gap": null,
+      "utilization": null,
+      "energyKJm3": 14400,
+      "flagText": "No demand"
+     }
+    },
+    "energy_by_source_GJ": {
+     "groundwater": 68909303.71526663,
+     "surface": 8816649.576398803,
+     "treated": 0.0,
+     "desal": 0.0
+    },
+    "sectors": {
+     "agriculture": {
+      "demand": 35315531506.049995,
+      "met": 23126256098.318897,
+      "short": 12189275407.731098,
+      "metPct": 65.48466103180998,
+      "flagText": "Short"
+     },
+     "municipal": {
+      "demand": 0,
+      "met": 0,
+      "short": 0,
+      "metPct": null,
+      "flagText": "Not entered"
+     },
+     "industrial": {
+      "demand": 0,
+      "met": 0,
+      "short": 0,
+      "metPct": null,
+      "flagText": "Not entered"
+     }
+    },
+    "short_total_m3": 12189275407.731098,
+    "verdict": "Not sustainable",
+    "energy_for_water_GJ": 77725953.29166543,
+    "energy_for_agriculture_GJ": 77725953.29166543,
+    "water_for_energy_m3": null,
+    "total_with_energy_m3": 35315531506.049995
+   },
+   "energy": {
+    "demand_GJ": {
+     "residential": 0,
+     "commercial": 0,
+     "industrial": 77725953.29166543,
+     "transportation": 0
+    },
+    "final_GJ": 77725953.29166543,
+    "electricity_GJ": 36647786.97702025,
+    "gen_mix_pct": {
+     "coal": 15.87,
+     "oil": 0.38,
+     "gas": 42.76,
+     "nuclear": 18.22,
+     "hydro": 5.76,
+     "solar": 5.62,
+     "wind": 9.9,
+     "bio": 1.11,
+     "geothermal": 0.38,
+     "imported": 0
+    },
+    "elec_factor_per_MWh": {
+     "water": 1.3418045,
+     "land": 5.0119162,
+     "carbon": 0.37786389999999986,
+     "cost": 71.52239999999998
+    },
+    "totals": {
+     "water": 15829925.47624245,
+     "land": 5102.101034563245,
+     "carbon": 6459751.488222716,
+     "cost": 1202905714.6398127
+    }
+   },
+   "nexus": {
+    "water_m3": {
+     "irrigation": 35315531506.049995,
+     "municipal": 0,
+     "industrial": 0,
+     "water_for_energy": 15829925.47624245,
+     "total": 35331361431.52624
+    },
+    "energy_GJ": {
+     "sectors": 77725953.29166543,
+     "energy_for_water": 77725953.29166543,
+     "on_farm": 194741699.119579,
+     "total": 350193605.7029098,
+     "water_plus_farm": 272467652.4112444
+    },
+    "land_ha": {
+     "food": 86948331.0,
+     "energy": 5102.101034563245,
+     "total": 86953433.10103457
+    },
+    "cost_usd": {
+     "energy": 1202905714.6398127,
+     "net_food": 30944936847.070015,
+     "pumping": 1195103969.4298272,
+     "total": 33342946531.139656
+    },
+    "carbon_t": {
+     "energy": 6459751.488222716,
+     "farm": 13902526.431823619,
+     "fertilizer": 43537335.76355037,
+     "pumping": 0.0,
+     "total": 63899613.68359671
+    }
+   }
+  },
+  "scenario2": {
+   "crops": {
+    "Corn 2035": {
+     "selfSufficiency": 126.08365038180732,
+     "exportPercent": 0,
+     "production": 421151444,
+     "import": 635029,
+     "export": 87761052,
+     "areaHarvested": 33548440,
+     "consumption": 334025421,
+     "currentYield": 12.553532861736642,
+     "requiredProduction": 421151444,
+     "requiredImport": 635029,
+     "requiredExport": 87761052,
+     "requiredLand": 33548440
+    },
+    "Rice 2035": {
+     "selfSufficiency": 113.47439317332962,
+     "exportPercent": 0,
+     "production": 9244213,
+     "import": 3025461,
+     "export": 4123155,
+     "areaHarvested": 1037614,
+     "consumption": 8146519,
+     "currentYield": 8.909105891015349,
+     "requiredProduction": 9244213,
+     "requiredImport": 3025461,
+     "requiredExport": 4123155,
+     "requiredLand": 1037614
+    },
+    "Sorghum 2035": {
+     "selfSufficiency": 231.76472413615028,
+     "exportPercent": 0,
+     "production": 10008062,
+     "import": 0,
+     "export": 5689863,
+     "areaHarvested": 2306708,
+     "consumption": 4318199,
+     "currentYield": 4.338677457224755,
+     "requiredProduction": 10008062,
+     "requiredImport": 0,
+     "requiredExport": 5689863,
+     "requiredLand": 2306708
+    },
+    "Soybeans 2035": {
+     "selfSufficiency": 162.98723677627896,
+     "exportPercent": 0,
+     "production": 128593437,
+     "import": 544311,
+     "export": 50239891,
+     "areaHarvested": 33265162,
+     "consumption": 78897857,
+     "currentYield": 3.8657090261577562,
+     "requiredProduction": 128593436.99999999,
+     "requiredImport": 544311.0000000149,
+     "requiredExport": 50239891,
+     "requiredLand": 33265161.999999996
+    },
+    "Wheat 2035": {
+     "selfSufficiency": 169.2441352680594,
+     "exportPercent": 0,
+     "production": 53015876,
+     "import": 3265865,
+     "export": 24956652,
+     "areaHarvested": 14487745,
+     "consumption": 31325089,
+     "currentYield": 3.659360100553951,
+     "requiredProduction": 53015876,
+     "requiredImport": 3265865,
+     "requiredExport": 24956652,
+     "requiredLand": 14487745
+    }
+   },
+   "food": {
+    "consumption_t": 456713085,
+    "production_t": 622013032.0,
+    "import_t": 7470666.000000015,
+    "export_t": 172770613,
+    "land_ha": 84645669.0,
+    "import_reliance": 0.016357459957601204,
+    "irrigation_m3": 33661031472.92,
+    "water_mix_pct": {
+     "groundWater": 78.2,
+     "surfaceWater": 21.8,
+     "treatedWastewater": 0.0
+    },
+    "pump_mix_pct": {
+     "groundwater": {
+      "diesel": 0.0,
+      "gasoline": 0.0,
+      "wind": 0.0,
+      "solar": 100.0,
+      "hydropower": 0.0
+     },
+     "surface": {
+      "diesel": 0.0,
+      "gasoline": 0.0,
+      "wind": 0.0,
+      "solar": 100.0,
+      "hydropower": 0.0
+     },
+     "wastewater": {
+      "diesel": 0.0,
+      "gasoline": 0.0,
+      "wind": 0.0,
+      "solar": 100.0,
+      "hydropower": 0.0
+     }
+    },
+    "farm_fuel_pct": {
+     "diesel": 100.0,
+     "gasoline": 0.0
+    },
+    "pumping_energy_GJ": 102520218.68876459,
+    "pumping_carbon_t": 0.0,
+    "pumping_cost_usd": 1139114452.277106,
+    "farm_energy_GJ": 189501201.807709,
+    "farm_energy_by_operation_GJ": {
+     "harvest": 0.0,
+     "tillage": 189501201.807709,
+     "planting": 0.0,
+     "spraying": 0.0
+    },
+    "farm_carbon_t": 13528409.574861014,
+    "fertilizer_energy_GJ": 541377699.3450634,
+    "fertilizer_carbon_t": 41815035.72556191,
+    "production_cost_usd": 74259307354.48,
+    "import_cost_usd": 2074855013.350006,
+    "export_revenue_usd": 42540399077.27,
+    "net_food_cost_usd": 33793763290.560005,
+    "nutrition": {
+     "energy": 1.708531500655e+17,
+     "protein": 6507419553449000.0,
+     "fats": 3220293147218000.0,
+     "carbs": 3.01986976104e+16,
+     "fiber": 3590646994789999.5,
+     "sugar": 816550198806000.0
+    }
+   },
+   "water": {
+    "ag_source": "food",
+    "demand_m3": {
+     "agriculture": 33661031472.92,
+     "municipal": 0,
+     "industrial": 0
+    },
+    "demand_total_m3": 33661031472.92,
+    "mix_pct": {
+     "agriculture": {
+      "groundwater": 78.2,
+      "surface": 21.8,
+      "treated": 0,
+      "desal": 0
+     },
+     "municipal": {
+      "groundwater": 60,
+      "surface": 20,
+      "treated": 0,
+      "desal": 20
+     },
+     "industrial": {
+      "groundwater": 40,
+      "surface": 40,
+      "treated": 20,
+      "desal": 0
+     }
+    },
+    "sources": {
+     "groundwater": {
+      "required": 26322926611.823437,
+      "available": 15427470230,
+      "gap": -10895456381.823437,
+      "utilization": 170.6237394685508,
+      "energyKJm3": 2495.2,
+      "flagText": "Over-drawn"
+     },
+     "surface": {
+      "required": 7338104861.0965605,
+      "available": null,
+      "gap": null,
+      "utilization": null,
+      "energyKJm3": 1145.2,
+      "flagText": "Not assessed"
+     },
+     "treated": {
+      "required": 0,
+      "available": null,
+      "gap": null,
+      "utilization": null,
+      "energyKJm3": 1800,
+      "flagText": "No demand"
+     },
+     "desal": {
+      "required": 0,
+      "available": null,
+      "gap": null,
+      "utilization": null,
+      "energyKJm3": 14400,
+      "flagText": "No demand"
+     }
+    },
+    "energy_by_source_GJ": {
+     "groundwater": 65680966.481821835,
+     "surface": 8403597.68692778,
+     "treated": 0.0,
+     "desal": 0.0
+    },
+    "sectors": {
+     "agriculture": {
+      "demand": 33661031472.92,
+      "met": 22765575091.09656,
+      "short": 10895456381.823437,
+      "metPct": 67.63184042476912,
+      "flagText": "Short"
+     },
+     "municipal": {
+      "demand": 0,
+      "met": 0,
+      "short": 0,
+      "metPct": null,
+      "flagText": "Not entered"
+     },
+     "industrial": {
+      "demand": 0,
+      "met": 0,
+      "short": 0,
+      "metPct": null,
+      "flagText": "Not entered"
+     }
+    },
+    "short_total_m3": 10895456381.823437,
+    "verdict": "Not sustainable",
+    "energy_for_water_GJ": 74084564.16874963,
+    "energy_for_agriculture_GJ": 74084564.16874963,
+    "water_for_energy_m3": null,
+    "total_with_energy_m3": 33661031472.92
+   },
+   "energy": {
+    "demand_GJ": {
+     "residential": 0,
+     "commercial": 0,
+     "industrial": 74084564.16874963,
+     "transportation": 0
+    },
+    "final_GJ": 74084564.16874963,
+    "electricity_GJ": 34930872.00556545,
+    "gen_mix_pct": {
+     "coal": 15.87,
+     "oil": 0.38,
+     "gas": 42.76,
+     "nuclear": 18.22,
+     "hydro": 5.76,
+     "solar": 5.62,
+     "wind": 9.9,
+     "bio": 1.11,
+     "geothermal": 0.38,
+     "imported": 0
+    },
+    "elec_factor_per_MWh": {
+     "water": 1.3418045,
+     "land": 5.0119162,
+     "carbon": 0.37786389999999986,
+     "cost": 71.52239999999998
+    },
+    "totals": {
+     "water": 15088308.088425372,
+     "land": 4863.072313467222,
+     "carbon": 6157118.097318064,
+     "cost": 1146550692.9298072
+    }
+   },
+   "nexus": {
+    "water_m3": {
+     "irrigation": 33661031472.92,
+     "municipal": 0,
+     "industrial": 0,
+     "water_for_energy": 15088308.088425372,
+     "total": 33676119781.008423
+    },
+    "energy_GJ": {
+     "sectors": 74084564.16874963,
+     "energy_for_water": 74084564.16874963,
+     "on_farm": 189501201.807709,
+     "total": 337670330.14520824,
+     "water_plus_farm": 263585765.97645864
+    },
+    "land_ha": {
+     "food": 84645669.0,
+     "energy": 4863.072313467222,
+     "total": 84650532.07231347
+    },
+    "cost_usd": {
+     "energy": 1146550692.9298072,
+     "net_food": 33793763290.560005,
+     "pumping": 1139114452.277106,
+     "total": 36079428435.76692
+    },
+    "carbon_t": {
+     "energy": 6157118.097318064,
+     "farm": 13528409.574861014,
+     "fertilizer": 41815035.72556191,
+     "pumping": 0.0,
+     "total": 61500563.39774099
+    }
+   }
+  },
+  "scenario3": {
+   "crops": {
+    "Corn 2035 E": {
+     "selfSufficiency": 126.08365038180732,
+     "exportPercent": 0,
+     "production": 421151444,
+     "import": 635029,
+     "export": 87761052,
+     "areaHarvested": 33548440,
+     "consumption": 334025421,
+     "currentYield": 12.553532861736642,
+     "requiredProduction": 421151444,
+     "requiredImport": 635029,
+     "requiredExport": 87761052,
+     "requiredLand": 33548440
+    },
+    "Rice 2035 E": {
+     "selfSufficiency": 113.47439317332962,
+     "exportPercent": 0,
+     "production": 9244213,
+     "import": 3025461,
+     "export": 4123155,
+     "areaHarvested": 1037614,
+     "consumption": 8146519,
+     "currentYield": 8.909105891015349,
+     "requiredProduction": 9244213,
+     "requiredImport": 3025461,
+     "requiredExport": 4123155,
+     "requiredLand": 1037614
+    },
+    "Sorghum 2035 E": {
+     "selfSufficiency": 231.76472413615028,
+     "exportPercent": 0,
+     "production": 10008062,
+     "import": 0,
+     "export": 5689863,
+     "areaHarvested": 2306708,
+     "consumption": 4318199,
+     "currentYield": 4.338677457224755,
+     "requiredProduction": 10008062,
+     "requiredImport": 0,
+     "requiredExport": 5689863,
+     "requiredLand": 2306708
+    },
+    "Soybeans 2035 E": {
+     "selfSufficiency": 162.98723677627896,
+     "exportPercent": 0,
+     "production": 128593437,
+     "import": 544311,
+     "export": 50239891,
+     "areaHarvested": 33265162,
+     "consumption": 78897857,
+     "currentYield": 3.8657090261577562,
+     "requiredProduction": 128593436.99999999,
+     "requiredImport": 544311.0000000149,
+     "requiredExport": 50239891,
+     "requiredLand": 33265161.999999996
+    },
+    "Wheat 2035 E": {
+     "selfSufficiency": 169.2441352680594,
+     "exportPercent": 0,
+     "production": 53015876,
+     "import": 3265865,
+     "export": 24956652,
+     "areaHarvested": 14487745,
+     "consumption": 31325089,
+     "currentYield": 3.659360100553951,
+     "requiredProduction": 53015876,
+     "requiredImport": 3265865,
+     "requiredExport": 24956652,
+     "requiredLand": 14487745
+    }
+   },
+   "food": {
+    "consumption_t": 456713085,
+    "production_t": 622013032.0,
+    "import_t": 7470666.000000015,
+    "export_t": 172770613,
+    "land_ha": 84645669.0,
+    "import_reliance": 0.016357459957601204,
+    "irrigation_m3": 28612107218.850002,
+    "water_mix_pct": {
+     "groundWater": 78.2,
+     "surfaceWater": 21.8,
+     "treatedWastewater": 0.0
+    },
+    "pump_mix_pct": {
+     "groundwater": {
+      "diesel": 0.0,
+      "gasoline": 0.0,
+      "wind": 0.0,
+      "solar": 100.0,
+      "hydropower": 0.0
+     },
+     "surface": {
+      "diesel": 0.0,
+      "gasoline": 0.0,
+      "wind": 0.0,
+      "solar": 100.0,
+      "hydropower": 0.0
+     },
+     "wastewater": {
+      "diesel": 0.0,
+      "gasoline": 0.0,
+      "wind": 0.0,
+      "solar": 100.0,
+      "hydropower": 0.0
+     }
+    },
+    "farm_fuel_pct": {
+     "diesel": 100.0,
+     "gasoline": 0.0
+    },
+    "pumping_energy_GJ": 87142887.81027734,
+    "pumping_carbon_t": 0.0,
+    "pumping_cost_usd": 968255083.6065289,
+    "farm_energy_GJ": 189501201.807709,
+    "farm_energy_by_operation_GJ": {
+     "harvest": 0.0,
+     "tillage": 189501201.807709,
+     "planting": 0.0,
+     "spraying": 0.0
+    },
+    "farm_carbon_t": 13528409.574861014,
+    "fertilizer_energy_GJ": 495197051.0317669,
+    "fertilizer_carbon_t": 38351836.214918554,
+    "production_cost_usd": 74259307354.48,
+    "import_cost_usd": 2074855013.350006,
+    "export_revenue_usd": 42540399077.27,
+    "net_food_cost_usd": 33793763290.560005,
+    "nutrition": {
+     "energy": 1.708531500655e+17,
+     "protein": 6507419553449000.0,
+     "fats": 3220293147218000.0,
+     "carbs": 3.01986976104e+16,
+     "fiber": 3590646994789999.5,
+     "sugar": 816550198806000.0
+    }
+   },
+   "water": {
+    "ag_source": "food",
+    "demand_m3": {
+     "agriculture": 28612107218.850002,
+     "municipal": 0,
+     "industrial": 0
+    },
+    "demand_total_m3": 28612107218.850002,
+    "mix_pct": {
+     "agriculture": {
+      "groundwater": 78.2,
+      "surface": 21.8,
+      "treated": 0,
+      "desal": 0
+     },
+     "municipal": {
+      "groundwater": 60,
+      "surface": 20,
+      "treated": 0,
+      "desal": 20
+     },
+     "industrial": {
+      "groundwater": 40,
+      "surface": 40,
+      "treated": 20,
+      "desal": 0
+     }
+    },
+    "sources": {
+     "groundwater": {
+      "required": 22374667845.1407,
+      "available": 15427470230,
+      "gap": -6947197615.140701,
+      "utilization": 145.0313467572363,
+      "energyKJm3": 2495.2,
+      "flagText": "Over-drawn"
+     },
+     "surface": {
+      "required": 6237439373.709301,
+      "available": null,
+      "gap": null,
+      "utilization": null,
+      "energyKJm3": 1145.2,
+      "flagText": "Not assessed"
+     },
+     "treated": {
+      "required": 0,
+      "available": null,
+      "gap": null,
+      "utilization": null,
+      "energyKJm3": 1800,
+      "flagText": "No demand"
+     },
+     "desal": {
+      "required": 0,
+      "available": null,
+      "gap": null,
+      "utilization": null,
+      "energyKJm3": 14400,
+      "flagText": "No demand"
+     }
+    },
+    "energy_by_source_GJ": {
+     "groundwater": 55829271.20719507,
+     "surface": 7143115.570771892,
+     "treated": 0.0,
+     "desal": 0.0
+    },
+    "sectors": {
+     "agriculture": {
+      "demand": 28612107218.850002,
+      "met": 21664909603.7093,
+      "short": 6947197615.140701,
+      "metPct": 75.71937794723556,
+      "flagText": "Short"
+     },
+     "municipal": {
+      "demand": 0,
+      "met": 0,
+      "short": 0,
+      "metPct": null,
+      "flagText": "Not entered"
+     },
+     "industrial": {
+      "demand": 0,
+      "met": 0,
+      "short": 0,
+      "metPct": null,
+      "flagText": "Not entered"
+     }
+    },
+    "short_total_m3": 6947197615.140701,
+    "verdict": "Not sustainable",
+    "energy_for_water_GJ": 62972386.77796696,
+    "energy_for_agriculture_GJ": 62972386.77796696,
+    "water_for_energy_m3": null,
+    "total_with_energy_m3": 28612107218.850002
+   },
+   "energy": {
+    "demand_GJ": {
+     "residential": 0,
+     "commercial": 0,
+     "industrial": 62972386.77796696,
+     "transportation": 0
+    },
+    "final_GJ": 62972386.77796696,
+    "electricity_GJ": 29691480.36581142,
+    "gen_mix_pct": {
+     "coal": 15.87,
+     "oil": 0.38,
+     "gas": 42.76,
+     "nuclear": 18.22,
+     "hydro": 5.76,
+     "solar": 5.62,
+     "wind": 9.9,
+     "bio": 1.11,
+     "geothermal": 0.38,
+     "imported": 0
+    },
+    "elec_factor_per_MWh": {
+     "water": 1.3418045,
+     "land": 5.0119162,
+     "carbon": 0.37786389999999986,
+     "cost": 71.52239999999998
+    },
+    "totals": {
+     "water": 12825165.180228474,
+     "land": 4133.644762427561,
+     "carbon": 5233592.538639579,
+     "cost": 974575939.0750079
+    }
+   },
+   "nexus": {
+    "water_m3": {
+     "irrigation": 28612107218.850002,
+     "municipal": 0,
+     "industrial": 0,
+     "water_for_energy": 12825165.180228474,
+     "total": 28624932384.03023
+    },
+    "energy_GJ": {
+     "sectors": 62972386.77796696,
+     "energy_for_water": 62972386.77796696,
+     "on_farm": 189501201.807709,
+     "total": 315445975.36364293,
+     "water_plus_farm": 252473588.58567595
+    },
+    "land_ha": {
+     "food": 84645669.0,
+     "energy": 4133.644762427561,
+     "total": 84649802.64476243
+    },
+    "cost_usd": {
+     "energy": 974575939.0750079,
+     "net_food": 33793763290.560005,
+     "pumping": 968255083.6065289,
+     "total": 35736594313.24154
+    },
+    "carbon_t": {
+     "energy": 5233592.538639579,
+     "farm": 13528409.574861014,
+     "fertilizer": 38351836.214918554,
+     "pumping": 0.0,
+     "total": 57113838.32841915
+    }
+   }
+  },
+  "scenario4": {
+   "crops": {
+    "Corn 2035 E": {
+     "selfSufficiency": 126.08365038180732,
+     "exportPercent": 0,
+     "production": 421151444,
+     "import": 635029,
+     "export": 87761052,
+     "areaHarvested": 33548440,
+     "consumption": 334025421,
+     "currentYield": 12.553532861736642,
+     "requiredProduction": 421151444,
+     "requiredImport": 635029,
+     "requiredExport": 87761052,
+     "requiredLand": 33548440
+    },
+    "Rice 2035 E": {
+     "selfSufficiency": 113.47439317332962,
+     "exportPercent": 0,
+     "production": 9244213,
+     "import": 3025461,
+     "export": 4123155,
+     "areaHarvested": 1037614,
+     "consumption": 8146519,
+     "currentYield": 8.909105891015349,
+     "requiredProduction": 9244213,
+     "requiredImport": 3025461,
+     "requiredExport": 4123155,
+     "requiredLand": 1037614
+    },
+    "Sorghum 2035 E": {
+     "selfSufficiency": 231.76472413615028,
+     "exportPercent": 0,
+     "production": 10008062,
+     "import": 0,
+     "export": 5689863,
+     "areaHarvested": 2306708,
+     "consumption": 4318199,
+     "currentYield": 4.338677457224755,
+     "requiredProduction": 10008062,
+     "requiredImport": 0,
+     "requiredExport": 5689863,
+     "requiredLand": 2306708
+    },
+    "Soybeans 2035 E": {
+     "selfSufficiency": 162.98723677627896,
+     "exportPercent": 0,
+     "production": 128593437,
+     "import": 544311,
+     "export": 50239891,
+     "areaHarvested": 33265162,
+     "consumption": 78897857,
+     "currentYield": 3.8657090261577562,
+     "requiredProduction": 128593436.99999999,
+     "requiredImport": 544311.0000000149,
+     "requiredExport": 50239891,
+     "requiredLand": 33265161.999999996
+    },
+    "Wheat 2035 E": {
+     "selfSufficiency": 169.2441352680594,
+     "exportPercent": 0,
+     "production": 53015876,
+     "import": 3265865,
+     "export": 24956652,
+     "areaHarvested": 14487745,
+     "consumption": 31325089,
+     "currentYield": 3.659360100553951,
+     "requiredProduction": 53015876,
+     "requiredImport": 3265865,
+     "requiredExport": 24956652,
+     "requiredLand": 14487745
+    }
+   },
+   "food": {
+    "consumption_t": 456713085,
+    "production_t": 622013032.0,
+    "import_t": 7470666.000000015,
+    "export_t": 172770613,
+    "land_ha": 84645669.0,
+    "import_reliance": 0.016357459957601204,
+    "irrigation_m3": 28612107218.850002,
+    "water_mix_pct": {
+     "groundWater": 68.2,
+     "surfaceWater": 31.8,
+     "treatedWastewater": 0.0
+    },
+    "pump_mix_pct": {
+     "groundwater": {
+      "diesel": 0.0,
+      "gasoline": 0.0,
+      "wind": 0.0,
+      "solar": 100.0,
+      "hydropower": 0.0
+     },
+     "surface": {
+      "diesel": 0.0,
+      "gasoline": 0.0,
+      "wind": 0.0,
+      "solar": 100.0,
+      "hydropower": 0.0
+     },
+     "wastewater": {
+      "diesel": 0.0,
+      "gasoline": 0.0,
+      "wind": 0.0,
+      "solar": 100.0,
+      "hydropower": 0.0
+     }
+    },
+    "farm_fuel_pct": {
+     "diesel": 100.0,
+     "gasoline": 0.0
+    },
+    "pumping_energy_GJ": 77882865.42996874,
+    "pumping_carbon_t": 0.0,
+    "pumping_cost_usd": 865365863.7362344,
+    "farm_energy_GJ": 189501201.807709,
+    "farm_energy_by_operation_GJ": {
+     "harvest": 0.0,
+     "tillage": 189501201.807709,
+     "planting": 0.0,
+     "spraying": 0.0
+    },
+    "farm_carbon_t": 13528409.574861014,
+    "fertilizer_energy_GJ": 495197051.0317669,
+    "fertilizer_carbon_t": 38351836.214918554,
+    "production_cost_usd": 74259307354.48,
+    "import_cost_usd": 2074855013.350006,
+    "export_revenue_usd": 42540399077.27,
+    "net_food_cost_usd": 33793763290.560005,
+    "nutrition": {
+     "energy": 1.708531500655e+17,
+     "protein": 6507419553449000.0,
+     "fats": 3220293147218000.0,
+     "carbs": 3.01986976104e+16,
+     "fiber": 3590646994789999.5,
+     "sugar": 816550198806000.0
+    }
+   },
+   "water": {
+    "ag_source": "food",
+    "demand_m3": {
+     "agriculture": 28612107218.850002,
+     "municipal": 0,
+     "industrial": 0
+    },
+    "demand_total_m3": 28612107218.850002,
+    "mix_pct": {
+     "agriculture": {
+      "groundwater": 68.2,
+      "surface": 31.8,
+      "treated": 0,
+      "desal": 0
+     },
+     "municipal": {
+      "groundwater": 60,
+      "surface": 20,
+      "treated": 0,
+      "desal": 20
+     },
+     "industrial": {
+      "groundwater": 40,
+      "surface": 40,
+      "treated": 20,
+      "desal": 0
+     }
+    },
+    "sources": {
+     "groundwater": {
+      "required": 19513457123.255703,
+      "available": 15427470230,
+      "gap": -4085986893.255703,
+      "utilization": 126.48513873201428,
+      "energyKJm3": 2495.2,
+      "flagText": "Over-drawn"
+     },
+     "surface": {
+      "required": 9098650095.594301,
+      "available": null,
+      "gap": null,
+      "utilization": null,
+      "energyKJm3": 1145.2,
+      "flagText": "Not assessed"
+     },
+     "treated": {
+      "required": 0,
+      "available": null,
+      "gap": null,
+      "utilization": null,
+      "energyKJm3": 1800,
+      "flagText": "No demand"
+     },
+     "desal": {
+      "required": 0,
+      "available": null,
+      "gap": null,
+      "utilization": null,
+      "energyKJm3": 14400,
+      "flagText": "No demand"
+     }
+    },
+    "energy_by_source_GJ": {
+     "groundwater": 48689978.213947624,
+     "surface": 10419774.089474594,
+     "treated": 0.0,
+     "desal": 0.0
+    },
+    "sectors": {
+     "agriculture": {
+      "demand": 28612107218.850002,
+      "met": 24526120325.5943,
+      "short": 4085986893.255703,
+      "metPct": 85.71937794723556,
+      "flagText": "Short"
+     },
+     "municipal": {
+      "demand": 0,
+      "met": 0,
+      "short": 0,
+      "metPct": null,
+      "flagText": "Not entered"
+     },
+     "industrial": {
+      "demand": 0,
+      "met": 0,
+      "short": 0,
+      "metPct": null,
+      "flagText": "Not entered"
+     }
+    },
+    "short_total_m3": 4085986893.255703,
+    "verdict": "Not sustainable",
+    "energy_for_water_GJ": 59109752.30342222,
+    "energy_for_agriculture_GJ": 59109752.30342222,
+    "water_for_energy_m3": null,
+    "total_with_energy_m3": 28612107218.850002
+   },
+   "energy": {
+    "demand_GJ": {
+     "residential": 0,
+     "commercial": 0,
+     "industrial": 59109752.30342222,
+     "transportation": 0
+    },
+    "final_GJ": 59109752.30342221,
+    "electricity_GJ": 27870248.211063575,
+    "gen_mix_pct": {
+     "coal": 2.39,
+     "oil": 0.16,
+     "gas": 35.25,
+     "nuclear": 15.63,
+     "hydro": 5.44,
+     "solar": 17.07,
+     "wind": 22.23,
+     "bio": 1.08,
+     "geothermal": 0.75,
+     "imported": 0
+    },
+    "elec_factor_per_MWh": {
+     "water": 0.8795763000000001,
+     "land": 5.7759123,
+     "carbon": 0.21082629999999997,
+     "cost": 62.2006
+    },
+    "totals": {
+     "water": 8460039.712373702,
+     "land": 4471.558595731531,
+     "carbon": 3619410.6591444574,
+     "cost": 842629959.5660179
+    }
+   },
+   "nexus": {
+    "water_m3": {
+     "irrigation": 28612107218.850002,
+     "municipal": 0,
+     "industrial": 0,
+     "water_for_energy": 8460039.712373702,
+     "total": 28620567258.562374
+    },
+    "energy_GJ": {
+     "sectors": 59109752.30342221,
+     "energy_for_water": 59109752.30342222,
+     "on_farm": 189501201.807709,
+     "total": 307720706.41455346,
+     "water_plus_farm": 248610954.11113122
+    },
+    "land_ha": {
+     "food": 84645669.0,
+     "energy": 4471.558595731531,
+     "total": 84650140.55859573
+    },
+    "cost_usd": {
+     "energy": 842629959.5660179,
+     "net_food": 33793763290.560005,
+     "pumping": 865365863.7362344,
+     "total": 35501759113.86226
+    },
+    "carbon_t": {
+     "energy": 3619410.6591444574,
+     "farm": 13528409.574861014,
+     "fertilizer": 38351836.214918554,
+     "pumping": 0.0,
+     "total": 55499656.44892403
+    }
+   }
+  }
+ },
+ "report_check_all_equal": true
+}

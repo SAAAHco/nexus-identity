@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use these data or scripts, please cite this repository together with the article."
+title: "Data and analysis for 'From scenarios to levers: A resource productivity identity for the water-energy-food nexus'"
+type: dataset
+authors:
+  - family-names: Ashkanani
+    given-names: Zainab
+    orcid: "https://orcid.org/0000-0002-3628-9622"
+    affiliation: "Texas A&M University"
+  - family-names: Mohtar
+    given-names: Rabi
+    orcid: "https://orcid.org/0000-0002-4358-729X"
+    affiliation: "Texas A&M University"
+version: "1.0"
+date-released: "2026-12-19"
+license: CC-BY-4.0
+keywords:
+  - water-energy-food nexus
+  - resource productivity
+  - decomposition analysis
+  - Kaya identity
+  - scenario analysis
+  - groundwater
+  - United States

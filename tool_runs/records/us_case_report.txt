@@ -1,0 +1,233 @@
+##### Food > Crops and food balance > Business as Usual
+Crop	Production (t)	Import (t)	Export (t)	Consumption (t)	Self-Suff. %	Yield (t/ha)	Area Harvested (ha)
+Corn_2023	389,679,391	711,233	68,405,358	321,985,266	121%	11.13	35,005,307
+Rice_2023	9,901,921	2,023,022	4,862,510	7,062,433	140%	8.57	1,154,973
+Sorghum_2023	8,077,573	0	6,248,688	1,828,885	442%	3.27	2,468,583
+Soybeans_2023	113,271,087	571,526	48,253,156	65,589,457	173%	3.40	33,305,631
+Wheat_2023	49,096,838	3,755,745	22,697,762	30,154,821	163%	3.27	15,013,837
+TOTAL	570,026,810	7,061,526	150,467,474	426,620,862	-	-	86,948,331
+Import Reliance	1.7%
+
+##### Food > Crops and food balance > Scenario 1
+Crop	Self-Suff. %	Export %	Consumption (t)	Req. Production (t)	Req. Import (t)	Req. Export (t)	Req. Land (ha)
+Corn_2035	126%	0%	334,025,421	421,151,444	635,029	87,761,052	33,548,440
+Rice_2035	113%	0%	8,146,519	9,244,213	3,025,461	4,123,155	1,037,614
+Sorghum_2035	232%	0%	4,318,199	10,008,062	0	5,689,863	2,306,708
+Soybeans_2035	163%	0%	78,897,857	128,593,437	544,311	50,239,891	33,265,162
+Wheat_2035	169%	0%	31,325,089	53,015,876	3,265,865	24,956,652	14,487,745
+TOTAL	-	-	456,713,085	622,013,032	7,470,666	172,770,613	84,645,669
+Import Reliance	1.6%
+
+##### Food > Crops and food balance > Scenario 2
+Crop	Self-Suff. %	Export %	Consumption (t)	Req. Production (t)	Req. Import (t)	Req. Export (t)	Req. Land (ha)
+Corn_2035_E	126%	0%	334,025,421	421,151,444	635,029	87,761,052	33,548,440
+Rice_2035_E	113%	0%	8,146,519	9,244,213	3,025,461	4,123,155	1,037,614
+Sorghum_2035_E	232%	0%	4,318,199	10,008,062	0	5,689,863	2,306,708
+Soybeans_2035_E	163%	0%	78,897,857	128,593,437	544,311	50,239,891	33,265,162
+Wheat_2035_E	169%	0%	31,325,089	53,015,876	3,265,865	24,956,652	14,487,745
+TOTAL	-	-	456,713,085	622,013,032	7,470,666	172,770,613	84,645,669
+Import Reliance	1.6%
+
+##### Food > Crops and food balance > Scenario 3
+Crop	Self-Suff. %	Export %	Consumption (t)	Req. Production (t)	Req. Import (t)	Req. Export (t)	Req. Land (ha)
+Corn_2035_E	126%	0%	334,025,421	421,151,444	635,029	87,761,052	33,548,440
+Rice_2035_E	113%	0%	8,146,519	9,244,213	3,025,461	4,123,155	1,037,614
+Sorghum_2035_E	232%	0%	4,318,199	10,008,062	0	5,689,863	2,306,708
+Soybeans_2035_E	163%	0%	78,897,857	128,593,437	544,311	50,239,891	33,265,162
+Wheat_2035_E	169%	0%	31,325,089	53,015,876	3,265,865	24,956,652	14,487,745
+TOTAL	-	-	456,713,085	622,013,032	7,470,666	172,770,613	84,645,669
+Import Reliance	1.6%
+
+##### Food > Water for food
+Parameter	Business as Usual	Scenario 1	Scenario 2	Scenario 3
+Ground Water (%)	78.2%	78.2%	78.2%	68.2%
+Surface Water (%)	21.8%	21.8%	21.8%	31.8%
+Treated Wastewater (%)	0.0%	0.0%	0.0%	0.0%
+Irrigation Results
+Total Irrigation (m3)	35,315,531,506	33,661,031,473	28,612,107,219	28,612,107,219
+
+Crop	Business as Usual	Scenario 1	Scenario 2	Scenario 3
+Corn_2023	14,744,235,308	0	0	0
+Rice_2023	8,612,183,222	0	0	0
+Sorghum_2023	593,373,296	0	0	0
+Soybeans_2023	8,023,659,564	0	0	0
+Wheat_2023	3,342,080,116	0	0	0
+
+##### Food > Energy and emissions
+Metric	Business as Usual	Scenario 1	Scenario 2	Scenario 3
+Energy for Agricultural Operations
+Harvesting (GJ)	0	0	0	0
+Tillage (GJ)	194,741,699	189,501,202	189,501,202	189,501,202
+Planting (GJ)	0	0	0	0
+Spraying (GJ)	0	0	0	0
+Total Energy for Food (GJ)	194,741,699	189,501,202	189,501,202	189,501,202
+Energy for Water Pumping (Food tab's own figure, irrigation only. The GJ is superseded by the Water tab all-sector figure and is NOT counted in the Nexus Summary; the USD below IS counted, because the Water tab publishes no cost.)
+Energy for Water (GJ)	107,559,271	102,520,219	87,142,888	77,882,865
+Financial Cost of E4W (USD)	1,195,103,969	1,139,114,452	968,255,084	865,365,864
+Carbon Emissions - Agriculture
+CO2 Harvesting (tons)	0	0	0	0
+CO2 Tillage (tons)	13,902,526	13,528,410	13,528,410	13,528,410
+CO2 Planting (tons)	0	0	0	0
+CO2 Spraying (tons)	0	0	0	0
+Total CO2 excl. Fertilizer (tons)	13,902,526	13,528,410	13,528,410	13,528,410
+Carbon Emissions - Water pumping (Food tab, irrigation only; counted in the Nexus Summary) and Fertilizer
+CO2 Water Pumping (tons)	0	0	0	0
+CO2 Fertilizer (tons)	43,537,336	41,815,036	38,351,836	38,351,836
+
+Water Source	Fuel	Business as Usual	Scenario 1	Scenario 2	Scenario 3
+Ground Water	Diesel	0.0%	0.0%	0.0%	0.0%
+Gasoline	0.0%	0.0%	0.0%	0.0%
+Wind	0.0%	0.0%	0.0%	0.0%
+Solar	100.0%	100.0%	100.0%	100.0%
+Hydropower	0.0%	0.0%	0.0%	0.0%
+Surface Water	Diesel	0.0%	0.0%	0.0%	0.0%
+Gasoline	0.0%	0.0%	0.0%	0.0%
+Wind	0.0%	0.0%	0.0%	0.0%
+Solar	100.0%	100.0%	100.0%	100.0%
+Hydropower	0.0%	0.0%	0.0%	0.0%
+Wastewater	Diesel	0.0%	0.0%	0.0%	0.0%
+Gasoline	0.0%	0.0%	0.0%	0.0%
+Wind	0.0%	0.0%	0.0%	0.0%
+Solar	100.0%	100.0%	100.0%	100.0%
+Hydropower	0.0%	0.0%	0.0%	0.0%
+Food (Ag. Ops)	Diesel	100.0%	100.0%	100.0%	100.0%
+Gasoline	0.0%	0.0%	0.0%	0.0%
+
+##### Food > Cost and nutrition
+Component	Business as Usual	Scenario 1	Scenario 2	Scenario 3
+Local Production Cost (USD)	71,954,478,739	74,259,307,354	74,259,307,354	74,259,307,354
+Import Cost (USD)	2,133,248,836	2,074,855,013	2,074,855,013	2,074,855,013
+Export Revenue (USD)	43,142,790,728	42,540,399,077	42,540,399,077	42,540,399,077
+Net Scenario Cost (USD)	30,944,936,847	33,793,763,291	33,793,763,291	33,793,763,291
+Cost of Energy for Water (USD, Food tab's own figure)	1,195,103,969	1,139,114,452	968,255,084	865,365,864
+Grand Total	32,140,040,816	34,932,877,743	34,762,018,374	34,659,129,154
+
+Nutrient	Business as Usual	Scenario 1	Scenario 2	Scenario 3
+Energy (kcal)	159,044,301,175,500,000	170,853,150,065,500,000	170,853,150,065,500,000	170,853,150,065,500,000
+Protein (g)	5,861,701,914,923,000	6,507,419,553,449,000	6,507,419,553,449,000	6,507,419,553,449,000
+Fats (g)	2,887,469,565,626,000	3,220,293,147,218,000	3,220,293,147,218,000	3,220,293,147,218,000
+Carbohydrates (g)	28,578,688,976,900,000	30,198,697,610,400,000	30,198,697,610,400,000	30,198,697,610,400,000
+Fiber (g)	3,347,043,551,630,000	3,590,646,994,790,000	3,590,646,994,790,000	3,590,646,994,790,000
+Sugar (g)	704,425,090,082,000	816,550,198,806,000	816,550,198,806,000	816,550,198,806,000
+
+##### Food > Scenario comparison
+Metric	Business as Usual	Scenario 1	Scenario 2	Scenario 3
+Water Consumption	Baseline	-4.7%	-19.0%	-19.0%
+Total Energy	Baseline	-3.4%	-8.5%	-11.6%
+Land Use	Baseline	-2.6%	-2.6%	-2.6%
+Cost	Baseline	+8.7%	+8.2%	+7.8%
+Carbon Emissions	Baseline	-2.7%	-2.7%	-2.7%
+Nutrition Output	Baseline	+7.4%	+7.4%	+7.4%
+Import Reliance	Baseline	-0.0%	-0.0%	-0.0%
+
+##### Water > Supply and demand
+Item	Business as Usual	Scenario 1	Scenario 2	Scenario 3
+Agriculture
+Demand (m3)	35,315,531,506	33,661,031,473	28,612,107,219	28,612,107,219
+Met (m3)	23,126,256,098	22,765,575,091	21,664,909,604	24,526,120,326
+Short (m3)	12,189,275,408	10,895,456,382	6,947,197,615	4,085,986,893
+Flag	Short	Short	Short	Short
+Municipal
+Demand (m3)	0	0	0	0
+Met (m3)	0	0	0	0
+Short (m3)	0	0	0	0
+Flag	Not entered	Not entered	Not entered	Not entered
+Industrial
+Demand (m3)	0	0	0	0
+Met (m3)	0	0	0	0
+Short (m3)	0	0	0	0
+Flag	Not entered	Not entered	Not entered	Not entered
+By source
+Groundwater - required (m3)	27,616,745,638	26,322,926,612	22,374,667,845	19,513,457,123
+Groundwater - available (m3)	15,427,470,230	15,427,470,230	15,427,470,230	15,427,470,230
+Groundwater - flag	Over-drawn	Over-drawn	Over-drawn	Over-drawn
+Surface water - required (m3)	7,698,785,868	7,338,104,861	6,237,439,374	9,098,650,096
+Surface water - available (m3)	-	-	-	-
+Surface water - flag	Not assessed	Not assessed	Not assessed	Not assessed
+Treated wastewater - required (m3)	0	0	0	0
+Treated wastewater - available (m3)	-	-	-	-
+Treated wastewater - flag	No demand	No demand	No demand	No demand
+Desalination - required (m3)	0	0	0	0
+Desalination - available (m3)	-	-	-	-
+Desalination - flag	No demand	No demand	No demand	No demand
+Totals
+Demand of the three sectors (m3)	35,315,531,506	33,661,031,473	28,612,107,219	28,612,107,219
+Water consumed by the energy sector, Energy tab (m3)	-	-	-	-
+Total water demand, sectors and energy (m3)	35,315,531,506	33,661,031,473	28,612,107,219	28,612,107,219
+Total shortfall (m3)	12,189,275,408	10,895,456,382	6,947,197,615	4,085,986,893
+Overall water verdict	Not sustainable	Not sustainable	Not sustainable	Not sustainable
+
+##### Water > Energy for water
+Item	Business as Usual	Scenario 1	Scenario 2	Scenario 3
+Groundwater - energy per m3 (kJ/m3)	2,495	2,495	2,495	2,495
+Groundwater - energy for water (GJ)	68,909,304	65,680,966	55,829,271	48,689,978
+Surface water - energy per m3 (kJ/m3)	1,145	1,145	1,145	1,145
+Surface water - energy for water (GJ)	8,816,650	8,403,598	7,143,116	10,419,774
+Treated wastewater - energy per m3 (kJ/m3)	1,800	1,800	1,800	1,800
+Treated wastewater - energy for water (GJ)	0	0	0	0
+Desalination - energy per m3 (kJ/m3)	14,400	14,400	14,400	14,400
+Desalination - energy for water (GJ)	0	0	0	0
+Total energy for water, all sectors (GJ)	77,725,953	74,084,564	62,972,387	59,109,752
+of which agriculture - irrigation water (GJ)	77,725,953	74,084,564	62,972,387	59,109,752
+
+##### Energy > Demand and generation
+Sector	Business as Usual	Scenario 1	Scenario 2	Scenario 3
+Residential	0	0	0	0
+Commercial	0	0	0	0
+Industrial	77,725,953	74,084,564	62,972,387	59,109,752
+Transportation	0	0	0	0
+Total energy demand (GJ)	77,725,953	74,084,564	62,972,387	59,109,752
+of which electricity (GJ)	36,647,787	34,930,872	29,691,480	27,870,248
+
+Source	Business as Usual	Scenario 1	Scenario 2	Scenario 3
+Coal	15.9	15.9	15.9	2.4
+Oil	0.4	0.4	0.4	0.2
+Natural gas	42.8	42.8	42.8	35.3
+Nuclear	18.2	18.2	18.2	15.6
+Hydro	5.8	5.8	5.8	5.4
+Solar PV	5.6	5.6	5.6	17.1
+Wind	9.9	9.9	9.9	22.2
+Bioenergy	1.1	1.1	1.1	1.1
+Geothermal	0.4	0.4	0.4	0.8
+Imported electricity	0.0	0.0	0.0	0.0
+
+##### Energy > Water, land, carbon and cost
+Metric	Business as Usual	Scenario 1	Scenario 2	Scenario 3
+Water consumed (m3)	15,829,925	15,088,308	12,825,165	8,460,040
+Land (ha)	5,102	4,863	4,134	4,472
+Carbon (tCO2)	6,459,751	6,157,118	5,233,593	3,619,411
+Cost (USD)	1,202,905,715	1,146,550,693	974,575,939	842,629,960
+
+##### Nexus > Five sustainability metrics
+Contributor	Business as Usual	Scenario 1	Scenario 2	Scenario 3
+Water (m3)
+Agriculture irrigation (Food tab, or typed in Water)	35,315,531,506	33,661,031,473	28,612,107,219	28,612,107,219
+Municipal (Water tab)	0	0	0	0
+Industrial (Water tab)	0	0	0	0
+Water for energy (Energy tab)	15,829,925	15,088,308	12,825,165	8,460,040
+Total water	35,331,361,432	33,676,119,781	28,624,932,384	28,620,567,259
+Change vs BAU	Baseline	-4.7%	-19.0%	-19.0%
+Energy (GJ)
+Sectors (Energy tab)	77,725,953	74,084,564	62,972,387	59,109,752
+Energy for water (Water tab)	77,725,953	74,084,564	62,972,387	59,109,752
+Energy for food, on-farm (Food tab)	194,741,699	189,501,202	189,501,202	189,501,202
+Total energy	350,193,606	337,670,330	315,445,975	307,720,706
+Change vs BAU	Baseline	-3.6%	-9.9%	-12.1%
+Land (ha)
+Land for food (Food tab)	86,948,331	84,645,669	84,645,669	84,645,669
+Land for energy (Energy tab)	5,102	4,863	4,134	4,472
+Total land	86,953,433	84,650,532	84,649,803	84,650,141
+Change vs BAU	Baseline	-2.6%	-2.6%	-2.6%
+Cost (USD)
+Energy (Energy tab)	1,202,905,715	1,146,550,693	974,575,939	842,629,960
+Net food scenario cost (Food tab)	30,944,936,847	33,793,763,291	33,793,763,291	33,793,763,291
+Pumping energy for irrigation water (Food tab)	1,195,103,969	1,139,114,452	968,255,084	865,365,864
+Total cost	33,342,946,531	36,079,428,436	35,736,594,313	35,501,759,114
+Change vs BAU	Baseline	+8.2%	+7.2%	+6.5%
+Carbon (tCO2)
+Energy (Energy tab)	6,459,751	6,157,118	5,233,593	3,619,411
+Farm operations (Food tab)	13,902,526	13,528,410	13,528,410	13,528,410
+Fertilisers (Food tab)	43,537,336	41,815,036	38,351,836	38,351,836
+Pumping energy for irrigation water (Food tab)	0	0	0	0
+Total carbon	63,899,614	61,500,563	57,113,838	55,499,656
+Change vs BAU	Baseline	-3.8%	-10.6%	-13.1%

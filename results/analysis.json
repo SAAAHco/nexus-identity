@@ -1,0 +1,2118 @@
+{
+ "scenarios": {
+  "scenario1": {
+   "label": "BAU",
+   "population": 335244204.0,
+   "use_t": 426620862,
+   "production_t": 570026810.0,
+   "import_t": 7061525.99999994,
+   "export_t": 150467474,
+   "land_food_ha": 86948331.0,
+   "land_energy_ha": 5102.101034563245,
+   "irrigation_m3": 35315531506.049995,
+   "groundwater_m3": 27616745637.7311,
+   "surface_water_m3": 7698785868.318899,
+   "water_for_energy_m3": 15829925.47624245,
+   "groundwater_available_m3": 15427470230,
+   "groundwater_utilization_pct": 179.01020210058834,
+   "groundwater_flag": "Over-drawn",
+   "verdict": "Not sustainable",
+   "shortfall_m3": 12189275407.731098,
+   "energy_for_water_gj": 77725953.29166543,
+   "energy_by_source_gj": {
+    "groundwater": 68909303.71526663,
+    "surface": 8816649.576398803,
+    "treated": 0.0,
+    "desal": 0.0
+   },
+   "field_energy_gj": 194741699.119579,
+   "fertilizer_energy_gj": 563748593.1773813,
+   "carbon_pumping_t": 6459751.488222716,
+   "carbon_field_t": 13902526.431823619,
+   "carbon_fertilizer_t": 43537335.76355037,
+   "energy_tab_cost_usd": 1202905714.6398127,
+   "net_food_cost_usd": 30944936847.070015,
+   "electricity_gj": 36647786.97702025,
+   "elec_factor_per_mwh": {
+    "water": 1.3418045,
+    "land": 5.0119162,
+    "carbon": 0.37786389999999986,
+    "cost": 71.52239999999998
+   },
+   "nutrition_energy_tool": 1.590443011755e+17,
+   "dietary_energy_kcal": 2139940108755000.2,
+   "report_page_energy_total_gj": 350193605.7029098,
+   "land_ha": 86953433.10103457,
+   "water_m3": 35331361431.52624,
+   "energy_gj": 272467652.4112444,
+   "carbon_t": 63899613.68359671,
+   "headroom_groundwater": 0.5586273789234013,
+   "per_gcal": {
+    "land_m2": 406.33582568637104,
+    "water_m3": 16.5104440479326,
+    "groundwater_m3": 12.905382503344121,
+    "energy_mj": 127.32489628869278,
+    "carbon_kg": 29.860468254306884
+   },
+   "per_person": {
+    "use_t": 1.2725674505620983,
+    "dietary_energy_gcal": 6.3832277582194985
+   },
+   "chain": {
+    "population_million": 335.244204,
+    "use_per_person_t": 1.2725674505620983,
+    "sourcing": 1.33614377723516,
+    "land_per_ton_ha": 0.15253375714030012,
+    "water_per_hectare_m3": 406.1668705987007,
+    "groundwater_share": 0.782,
+    "energy_per_m3_mj": 2.2009,
+    "carbon_per_gj_kg": 83.10932468055553,
+    "field_energy_per_ha_gj": 2.2397405088727806,
+    "fertilizer_carbon_per_ha_kg": 500.7265264648998,
+    "dietary_energy_per_ton_gcal": 3.754104317926731
+   }
+  },
+  "scenario2": {
+   "label": "S1",
+   "population": 355286189.6027037,
+   "use_t": 456713085,
+   "production_t": 622013032.0,
+   "import_t": 7470666.000000015,
+   "export_t": 172770613,
+   "land_food_ha": 84645669.0,
+   "land_energy_ha": 4863.072313467222,
+   "irrigation_m3": 33661031472.92,
+   "groundwater_m3": 26322926611.823437,
+   "surface_water_m3": 7338104861.0965605,
+   "water_for_energy_m3": 15088308.088425372,
+   "groundwater_available_m3": 15427470230,
+   "groundwater_utilization_pct": 170.6237394685508,
+   "groundwater_flag": "Over-drawn",
+   "verdict": "Not sustainable",
+   "shortfall_m3": 10895456381.823437,
+   "energy_for_water_gj": 74084564.16874963,
+   "energy_by_source_gj": {
+    "groundwater": 65680966.481821835,
+    "surface": 8403597.68692778,
+    "treated": 0.0,
+    "desal": 0.0
+   },
+   "field_energy_gj": 189501201.807709,
+   "fertilizer_energy_gj": 541377699.3450634,
+   "carbon_pumping_t": 6157118.097318064,
+   "carbon_field_t": 13528409.574861014,
+   "carbon_fertilizer_t": 41815035.72556191,
+   "energy_tab_cost_usd": 1146550692.9298072,
+   "net_food_cost_usd": 33793763290.560005,
+   "electricity_gj": 34930872.00556545,
+   "elec_factor_per_mwh": {
+    "water": 1.3418045,
+    "land": 5.0119162,
+    "carbon": 0.37786389999999986,
+    "cost": 71.52239999999998
+   },
+   "nutrition_energy_tool": 1.708531500655e+17,
+   "dietary_energy_kcal": 2340636902335000.0,
+   "report_page_energy_total_gj": 337670330.14520824,
+   "land_ha": 84650532.07231347,
+   "water_m3": 33676119781.008423,
+   "energy_gj": 263585765.97645864,
+   "carbon_t": 61500563.39774099,
+   "headroom_groundwater": 0.5860849159177636,
+   "per_gcal": {
+    "land_m2": 361.65597486678433,
+    "water_m3": 14.387588159194365,
+    "groundwater_m3": 11.246052980521627,
+    "energy_mj": 112.61283871646545,
+    "carbon_kg": 26.275140469839016
+   },
+   "per_person": {
+    "use_t": 1.2854794201562303,
+    "dietary_energy_gcal": 6.5880323267065375
+   },
+   "chain": {
+    "population_million": 355.2861896027037,
+    "use_per_person_t": 1.2854794201562303,
+    "sourcing": 1.3619338977336286,
+    "land_per_ton_ha": 0.13608343337732512,
+    "water_per_hectare_m3": 397.6698615604302,
+    "groundwater_share": 0.7819999999999999,
+    "energy_per_m3_mj": 2.2009000000000003,
+    "carbon_per_gj_kg": 83.10932468055555,
+    "field_energy_per_ha_gj": 2.238758391852382,
+    "fertilizer_carbon_per_ha_kg": 494.00088887668795,
+    "dietary_energy_per_ton_gcal": 3.7630029949838737
+   }
+  },
+  "scenario3": {
+   "label": "S2",
+   "population": 355286189.6027037,
+   "use_t": 456713085,
+   "production_t": 622013032.0,
+   "import_t": 7470666.000000015,
+   "export_t": 172770613,
+   "land_food_ha": 84645669.0,
+   "land_energy_ha": 4133.644762427561,
+   "irrigation_m3": 28612107218.850002,
+   "groundwater_m3": 22374667845.1407,
+   "surface_water_m3": 6237439373.709301,
+   "water_for_energy_m3": 12825165.180228474,
+   "groundwater_available_m3": 15427470230,
+   "groundwater_utilization_pct": 145.0313467572363,
+   "groundwater_flag": "Over-drawn",
+   "verdict": "Not sustainable",
+   "shortfall_m3": 6947197615.140701,
+   "energy_for_water_gj": 62972386.77796696,
+   "energy_by_source_gj": {
+    "groundwater": 55829271.20719507,
+    "surface": 7143115.570771892,
+    "treated": 0.0,
+    "desal": 0.0
+   },
+   "field_energy_gj": 189501201.807709,
+   "fertilizer_energy_gj": 495197051.0317669,
+   "carbon_pumping_t": 5233592.538639579,
+   "carbon_field_t": 13528409.574861014,
+   "carbon_fertilizer_t": 38351836.214918554,
+   "energy_tab_cost_usd": 974575939.0750079,
+   "net_food_cost_usd": 33793763290.560005,
+   "electricity_gj": 29691480.36581142,
+   "elec_factor_per_mwh": {
+    "water": 1.3418045,
+    "land": 5.0119162,
+    "carbon": 0.37786389999999986,
+    "cost": 71.52239999999998
+   },
+   "nutrition_energy_tool": 1.708531500655e+17,
+   "dietary_energy_kcal": 2340636902335000.0,
+   "report_page_energy_total_gj": 315445975.36364293,
+   "land_ha": 84649802.64476243,
+   "water_m3": 28624932384.03023,
+   "energy_gj": 252473588.58567595,
+   "carbon_t": 57113838.32841915,
+   "headroom_groundwater": 0.6895061118572322,
+   "per_gcal": {
+    "land_m2": 361.6528585032411,
+    "water_m3": 12.2295484427654,
+    "groundwater_m3": 9.55922203175551,
+    "energy_mj": 107.86533713700335,
+    "carbon_kg": 24.400981746225934
+   },
+   "per_person": {
+    "use_t": 1.2854794201562303,
+    "dietary_energy_gcal": 6.5880323267065375
+   },
+   "chain": {
+    "population_million": 355.2861896027037,
+    "use_per_person_t": 1.2854794201562303,
+    "sourcing": 1.3619338977336286,
+    "land_per_ton_ha": 0.13608343337732512,
+    "water_per_hectare_m3": 338.02210505123423,
+    "groundwater_share": 0.782,
+    "energy_per_m3_mj": 2.2009,
+    "carbon_per_gj_kg": 83.10932468055555,
+    "field_energy_per_ha_gj": 2.238758391852382,
+    "fertilizer_carbon_per_ha_kg": 453.08681079617384,
+    "dietary_energy_per_ton_gcal": 3.7630029949838737
+   }
+  },
+  "scenario4": {
+   "label": "S3",
+   "population": 355286189.6027037,
+   "use_t": 456713085,
+   "production_t": 622013032.0,
+   "import_t": 7470666.000000015,
+   "export_t": 172770613,
+   "land_food_ha": 84645669.0,
+   "land_energy_ha": 4471.558595731531,
+   "irrigation_m3": 28612107218.850002,
+   "groundwater_m3": 19513457123.255703,
+   "surface_water_m3": 9098650095.594301,
+   "water_for_energy_m3": 8460039.712373702,
+   "groundwater_available_m3": 15427470230,
+   "groundwater_utilization_pct": 126.48513873201428,
+   "groundwater_flag": "Over-drawn",
+   "verdict": "Not sustainable",
+   "shortfall_m3": 4085986893.255703,
+   "energy_for_water_gj": 59109752.30342222,
+   "energy_by_source_gj": {
+    "groundwater": 48689978.213947624,
+    "surface": 10419774.089474594,
+    "treated": 0.0,
+    "desal": 0.0
+   },
+   "field_energy_gj": 189501201.807709,
+   "fertilizer_energy_gj": 495197051.0317669,
+   "carbon_pumping_t": 3619410.6591444574,
+   "carbon_field_t": 13528409.574861014,
+   "carbon_fertilizer_t": 38351836.214918554,
+   "energy_tab_cost_usd": 842629959.5660179,
+   "net_food_cost_usd": 33793763290.560005,
+   "electricity_gj": 27870248.211063575,
+   "elec_factor_per_mwh": {
+    "water": 0.8795763000000001,
+    "land": 5.7759123,
+    "carbon": 0.21082629999999997,
+    "cost": 62.2006
+   },
+   "nutrition_energy_tool": 1.708531500655e+17,
+   "dietary_energy_kcal": 2340636902335000.0,
+   "report_page_energy_total_gj": 307720706.41455346,
+   "land_ha": 84650140.55859573,
+   "water_m3": 28620567258.562374,
+   "energy_gj": 248610954.11113122,
+   "carbon_t": 55499656.44892403,
+   "headroom_groundwater": 0.7906067147688497,
+   "per_gcal": {
+    "land_m2": 361.65430218650937,
+    "water_m3": 12.227683512129,
+    "groundwater_m3": 8.33681512232386,
+    "energy_mj": 106.21508780927063,
+    "carbon_kg": 23.71134813501318
+   },
+   "per_person": {
+    "use_t": 1.2854794201562303,
+    "dietary_energy_gcal": 6.5880323267065375
+   },
+   "chain": {
+    "population_million": 355.2861896027037,
+    "use_per_person_t": 1.2854794201562303,
+    "sourcing": 1.3619338977336286,
+    "land_per_ton_ha": 0.13608343337732512,
+    "water_per_hectare_m3": 338.02210505123423,
+    "groundwater_share": 0.682,
+    "energy_per_m3_mj": 2.0659,
+    "carbon_per_gj_kg": 61.23203901388888,
+    "field_energy_per_ha_gj": 2.238758391852382,
+    "fertilizer_carbon_per_ha_kg": 453.08681079617384,
+    "dietary_energy_per_ton_gcal": 3.7630029949838737
+   }
+  }
+ },
+ "closure": {
+  "scenario1": {
+   "land": 0.0,
+   "water": 0.0,
+   "groundwater": 2.220446049250313e-16,
+   "energy": 2.220446049250313e-16,
+   "carbon": 0.0
+  },
+  "scenario2": {
+   "land": 0.0,
+   "water": 0.0,
+   "groundwater": 2.220446049250313e-16,
+   "energy": 0.0,
+   "carbon": 2.220446049250313e-16
+  },
+  "scenario3": {
+   "land": 0.0,
+   "water": 1.1102230246251565e-16,
+   "groundwater": 0.0,
+   "energy": 2.220446049250313e-16,
+   "carbon": 2.220446049250313e-16
+  },
+  "scenario4": {
+   "land": 0.0,
+   "water": 0.0,
+   "groundwater": 2.220446049250313e-16,
+   "energy": 0.0,
+   "carbon": 2.220446049250313e-16
+  }
+ },
+ "attribution": {
+  "BAU_to_S3": {
+   "land": {
+    "value_0": 86953433.10103457,
+    "value_1": 84650140.55859573,
+    "change": -2303292.542438835,
+    "change_pct": -2.648880510287098,
+    "lmdi": {
+     "Population": 4981523.375949139,
+     "Use per person": 5194763.130596667,
+     "Sourcing": -1722325.8893477463,
+     "Land per ton": -10756851.396143539,
+     "Water per hectare": -774.6136093871442,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -303.4150126354282,
+     "Generation mix": 676.2651286115878,
+     "Other links": 0.0
+    },
+    "lmdi_pct": {
+     "Population": 5.728955371044308,
+     "Use per person": 5.974189799453542,
+     "Sourcing": -1.980745127505787,
+     "Land per ton": -12.37081850885029,
+     "Water per hectare": -0.0008908372927462111,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -0.0003489396586364549,
+     "Generation mix": 0.000777732522447744,
+     "Other links": 0.0
+    },
+    "shapley": {
+     "Population": 5007217.475341387,
+     "Use per person": 5404345.490754324,
+     "Sourcing": -1870764.2380836806,
+     "Land per ton": -10843689.33341347,
+     "Water per hectare": -781.9962093185453,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -304.93188294331907,
+     "Generation mix": 684.9910548673502
+    },
+    "shapley_pct": {
+     "Population": 5.758504634915687,
+     "Use per person": 6.215218074799652,
+     "Sourcing": -2.151455292064164,
+     "Land per ton": -12.470685683926668,
+     "Water per hectare": -0.0008993275842368565,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -0.00035068412145269396,
+     "Generation mix": 0.0007877676940845251
+    },
+    "lmdi_residual": -5.587935447692871e-08,
+    "shapley_residual": 4.656612873077393e-10,
+    "largest_difference_pct_points": 0.2410282753461103,
+    "chain_evaluations": 256
+   },
+   "water": {
+    "value_0": 35331361431.52624,
+    "value_1": 28620567258.562374,
+    "change": -6710794172.963863,
+    "change_pct": -18.99387371746114,
+    "lmdi": {
+     "Population": 1849605953.294877,
+     "Use per person": 1657122882.5273573,
+     "Sourcing": -1704077511.1235266,
+     "Land per ton": -3331850454.4967375,
+     "Water per hectare": -5176690108.5946,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -760589.1415301487,
+     "Generation mix": -4144345.4297499657,
+     "Other links": 0.0
+    },
+    "lmdi_pct": {
+     "Population": 5.2350259892461155,
+     "Use per person": 4.690232177265334,
+     "Sourcing": -4.823130052392986,
+     "Land per ton": -9.430291728084164,
+     "Water per hectare": -14.6518274384282,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -0.0021527309186887816,
+     "Generation mix": -0.011729934148679476,
+     "Other links": 0.0
+    },
+    "shapley": {
+     "Population": 1863695275.6813114,
+     "Use per person": 1717972406.5550466,
+     "Sourcing": -1736486273.8218422,
+     "Land per ton": -3355060829.896059,
+     "Water per hectare": -5196015592.02436,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -754868.9006150288,
+     "Generation mix": -4144290.557347717
+    },
+    "shapley_pct": {
+     "Population": 5.274903655476838,
+     "Use per person": 4.862457422945771,
+     "Sourcing": -4.914858084897833,
+     "Land per ton": -9.495985136033655,
+     "Water per hectare": -14.706525255457452,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -0.0021365406540531946,
+     "Generation mix": -0.01172977884076032
+    },
+    "lmdi_residual": -4.57763671875e-05,
+    "shapley_residual": -1.9073486328125e-06,
+    "largest_difference_pct_points": 0.17222524568043698,
+    "chain_evaluations": 256
+   },
+   "groundwater": {
+    "value_0": 27616745637.731102,
+    "value_1": 19513457123.2557,
+    "change": -8103288514.475403,
+    "change_pct": -29.3419384773721,
+    "lmdi": {
+     "Population": 1354548050.4805572,
+     "Use per person": 1213622806.7598686,
+     "Sourcing": -1248682393.4493177,
+     "Land per ton": -2439751536.577936,
+     "Water per hectare": -3791118667.822355,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -3191906773.8662267,
+     "Generation mix": 0.0,
+     "Other links": 0.0
+    },
+    "lmdi_pct": {
+     "Population": 4.904806917690981,
+     "Use per person": 4.394517814227063,
+     "Sourcing": -4.521468278084575,
+     "Land per ton": -8.83431946899873,
+     "Water per hectare": -13.727608305313051,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -11.55786715689381,
+     "Generation mix": 0.0,
+     "Other links": 0.0
+    },
+    "shapley": {
+     "Population": 1367867787.8729336,
+     "Use per person": 1264630094.7761974,
+     "Sourcing": -1269235355.059618,
+     "Land per ton": -2457150197.122928,
+     "Water per hectare": -3804148418.5586653,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -3205252426.3833227,
+     "Generation mix": 0.0
+    },
+    "shapley_pct": {
+     "Population": 4.953037572986507,
+     "Use per person": 4.579214768333925,
+     "Sourcing": -4.595890376473388,
+     "Land per ton": -8.897319870180038,
+     "Water per hectare": -13.774788921404575,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -11.60619165063453,
+     "Generation mix": 0.0
+    },
+    "lmdi_residual": -6.67572021484375e-06,
+    "shapley_residual": 0.0,
+    "largest_difference_pct_points": 0.1846969541068612,
+    "chain_evaluations": 256
+   },
+   "energy": {
+    "value_0": 272467652.41124445,
+    "value_1": 248610954.11113122,
+    "change": -23856698.30011323,
+    "change_pct": -8.755791041244605,
+    "lmdi": {
+     "Population": 15091257.631898284,
+     "Use per person": 15000621.902975317,
+     "Sourcing": -7369321.672296162,
+     "Land per ton": -31218529.09203573,
+     "Water per hectare": -11018861.353612052,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -4341865.717042697,
+     "Generation mix": 0.0,
+     "Other links": 0.0
+    },
+    "lmdi_pct": {
+     "Population": 5.538733680253738,
+     "Use per person": 5.5054689135480865,
+     "Sourcing": -2.70465928967355,
+     "Land per ton": -11.457701057634749,
+     "Water per hectare": -4.044098907190979,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -1.5935343805470805,
+     "Generation mix": 0.0,
+     "Other links": 0.0
+    },
+    "shapley": {
+     "Population": 15192916.795152651,
+     "Use per person": 15632627.446662713,
+     "Sourcing": -7786822.582051482,
+     "Land per ton": -31484459.80912664,
+     "Water per hectare": -11083869.375132978,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -4327090.775617484,
+     "Generation mix": 0.0
+    },
+    "shapley_pct": {
+     "Population": 5.576044224222801,
+     "Use per person": 5.737425088196477,
+     "Sourcing": -2.8578888220824736,
+     "Land per ton": -11.55530189749134,
+     "Water per hectare": -4.067957894100298,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -1.5881117399897666,
+     "Generation mix": 0.0
+    },
+    "lmdi_residual": 1.9371509552001953e-07,
+    "shapley_residual": 7.450580596923828e-09,
+    "largest_difference_pct_points": 0.2319561746483905,
+    "chain_evaluations": 256
+   },
+   "carbon": {
+    "value_0": 63899613.68359671,
+    "value_1": 55499656.448924035,
+    "change": -8399957.234672673,
+    "change_pct": -13.145552453987646,
+    "lmdi": {
+     "Population": 3452021.12701547,
+     "Use per person": 1517675.526822752,
+     "Sourcing": -53914.6017931311,
+     "Land per ton": -7169598.636894637,
+     "Water per hectare": -789076.5269031633,
+     "Nitrogen rate": -3539098.092039418,
+     "Water source mix": -314879.34228031745,
+     "Generation mix": -1503086.6886001714,
+     "Other links": 0.0
+    },
+    "lmdi_pct": {
+     "Population": 5.402256646039189,
+     "Use per person": 2.3750934306702165,
+     "Sourcing": -0.08437390883158219,
+     "Land per ton": -11.220096998387804,
+     "Water per hectare": -1.2348690100230175,
+     "Nitrogen rate": -5.538528150676315,
+     "Water source mix": -0.4927719028779485,
+     "Generation mix": -2.352262559900295,
+     "Other links": 0.0
+    },
+    "shapley": {
+     "Population": 3476256.019028225,
+     "Use per person": 1642079.2485620745,
+     "Sourcing": -129459.59750905956,
+     "Land per ton": -7223116.268816948,
+     "Water per hectare": -802175.802165167,
+     "Nitrogen rate": -3551955.322561547,
+     "Water source mix": -313943.54907488637,
+     "Generation mix": -1497641.9621353648
+    },
+    "shapley_pct": {
+     "Population": 5.440183153909417,
+     "Use per person": 2.569779618219512,
+     "Sourcing": -0.2025984040374447,
+     "Land per ton": -11.303849667359025,
+     "Water per hectare": -1.2553687822546082,
+     "Nitrogen rate": -5.558649133857516,
+     "Water source mix": -0.49130742891404516,
+     "Generation mix": -2.343741809693938
+    },
+    "lmdi_residual": 5.774199962615967e-08,
+    "shapley_residual": 0.0,
+    "largest_difference_pct_points": 0.19468618754929556,
+    "chain_evaluations": 256
+   }
+  },
+  "BAU_to_S1": {
+   "land": {
+    "value_0": 86953433.10103457,
+    "value_1": 84650532.07231347,
+    "change": -2302901.028721094,
+    "change_pct": -2.6484302535188737,
+    "lmdi": {
+     "Population": 4981535.8326633535,
+     "Use per person": 5194774.283470119,
+     "Sourcing": -1722337.267463952,
+     "Land per ton": -10756873.877390673,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0,
+     "Other links": 0.0
+    },
+    "lmdi_pct": {
+     "Population": 5.728969696774495,
+     "Use per person": 5.974202625713593,
+     "Sourcing": -1.9807582128042047,
+     "Land per ton": -12.370844363202824,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0,
+     "Other links": 0.0
+    },
+    "shapley": {
+     "Population": 5007227.951291113,
+     "Use per person": 5404354.643698554,
+     "Sourcing": -1870774.7117463867,
+     "Land per ton": -10843708.911964383,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0
+    },
+    "shapley_pct": {
+     "Population": 5.7585166826858005,
+     "Use per person": 6.215228601059402,
+     "Sourcing": -2.151467337204111,
+     "Land per ton": -12.470708200059976,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0
+    },
+    "lmdi_residual": -5.8673322200775146e-08,
+    "shapley_residual": -8.847564458847046e-09,
+    "largest_difference_pct_points": 0.24102597534580913,
+    "chain_evaluations": 256
+   },
+   "water": {
+    "value_0": 35331361431.52624,
+    "value_1": 33676119781.008423,
+    "change": -1655241650.5178146,
+    "change_pct": -4.684907638574153,
+    "lmdi": {
+     "Population": 2002825804.6636121,
+     "Use per person": 1794314356.0840085,
+     "Sourcing": -1843981520.0780187,
+     "Land per ton": -3608400291.187457,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0,
+     "Other links": 0.0
+    },
+    "lmdi_pct": {
+     "Population": 5.668691280253036,
+     "Use per person": 5.078531603039045,
+     "Sourcing": -5.21910689360708,
+     "Land per ton": -10.21302362825927,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0,
+     "Other links": 0.0
+    },
+    "shapley": {
+     "Population": 2012067962.8297591,
+     "Use per person": 1848197666.7854736,
+     "Sourcing": -1883995544.624454,
+     "Land per ton": -3631511735.5085883,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0
+    },
+    "shapley_pct": {
+     "Population": 5.694849791535028,
+     "Use per person": 5.231040050260626,
+     "Sourcing": -5.332360453405459,
+     "Land per ton": -10.278437026964333,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0
+    },
+    "lmdi_residual": -4.0531158447265625e-05,
+    "shapley_residual": 5.0067901611328125e-06,
+    "largest_difference_pct_points": 0.15250844722158075,
+    "chain_evaluations": 256
+   },
+   "groundwater": {
+    "value_0": 27616745637.731102,
+    "value_1": 26322926611.82344,
+    "change": -1293819025.9076614,
+    "change_pct": -4.684907638574163,
+    "lmdi": {
+     "Population": 1565508051.8556757,
+     "Use per person": 1402525154.9431458,
+     "Sourcing": -1441347475.3688598,
+     "Land per ton": -2820504757.3376236,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0,
+     "Other links": 0.0
+    },
+    "lmdi_pct": {
+     "Population": 5.668691280252862,
+     "Use per person": 5.07853160303928,
+     "Sourcing": -5.219106893607455,
+     "Land per ton": -10.213023628258853,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0,
+     "Other links": 0.0
+    },
+    "shapley": {
+     "Population": 1572732181.3790896,
+     "Use per person": 1444643024.8883178,
+     "Sourcing": -1472624422.9039512,
+     "Land per ton": -2838569809.2711134,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0
+    },
+    "shapley_pct": {
+     "Population": 5.694849791535032,
+     "Use per person": 5.231040050260624,
+     "Sourcing": -5.332360453405461,
+     "Land per ton": -10.278437026964342,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0
+    },
+    "lmdi_residual": -4.76837158203125e-07,
+    "shapley_residual": 4.291534423828125e-06,
+    "largest_difference_pct_points": 0.1525084472213444,
+    "chain_evaluations": 256
+   },
+   "energy": {
+    "value_0": 272467652.41124445,
+    "value_1": 263585765.97645864,
+    "change": -8881886.434785813,
+    "change_pct": -3.259794825618451,
+    "lmdi": {
+     "Population": 15560316.962834513,
+     "Use per person": 15420632.018360322,
+     "Sourcing": -7797738.414021187,
+     "Land per ton": -32065097.001959316,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0,
+     "Other links": 0.0
+    },
+    "lmdi_pct": {
+     "Population": 5.710885980457163,
+     "Use per person": 5.6596193646816655,
+     "Sourcing": -2.8618951075527317,
+     "Land per ton": -11.768405063204494,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0,
+     "Other links": 0.0
+    },
+    "shapley": {
+     "Population": 15639165.672327513,
+     "Use per person": 16024572.611737993,
+     "Sourcing": -8230093.01863841,
+     "Land per ton": -32315531.70021292,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0
+    },
+    "shapley_pct": {
+     "Population": 5.739824721917008,
+     "Use per person": 5.881275252282636,
+     "Sourcing": -3.020576184293781,
+     "Land per ton": -11.860318615524317,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0
+    },
+    "lmdi_residual": 1.4528632164001465e-07,
+    "shapley_residual": -9.313225746154785e-09,
+    "largest_difference_pct_points": 0.22165588760097024,
+    "chain_evaluations": 256
+   },
+   "carbon": {
+    "value_0": 63899613.68359671,
+    "value_1": 61500563.397741,
+    "change": -2399050.2858557105,
+    "change_pct": -3.75440499176532,
+    "lmdi": {
+     "Population": 3640056.753364018,
+     "Use per person": 1603065.0731156825,
+     "Sourcing": -104842.05574202978,
+     "Land per ton": -7537330.056593358,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0,
+     "Other links": 0.0
+    },
+    "lmdi_pct": {
+     "Population": 5.696523881017509,
+     "Use per person": 2.5087242014534996,
+     "Sourcing": -0.16407306664037496,
+     "Land per ton": -11.795580007595916,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0,
+     "Other links": 0.0
+    },
+    "shapley": {
+     "Population": 3655897.7284879196,
+     "Use per person": 1719047.4752407807,
+     "Sourcing": -187485.64961479104,
+     "Land per ton": -7586509.839969621,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0
+    },
+    "shapley_pct": {
+     "Population": 5.721314289301256,
+     "Use per person": 2.6902314053927796,
+     "Sourcing": -0.2934065463104973,
+     "Land per ton": -11.872544140148861,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0
+    },
+    "lmdi_residual": 2.3748725652694702e-08,
+    "shapley_residual": -1.3969838619232178e-09,
+    "largest_difference_pct_points": 0.18150720393928052,
+    "chain_evaluations": 256
+   }
+  },
+  "S1_to_S2": {
+   "land": {
+    "value_0": 84650532.07231347,
+    "value_1": 84649802.64476243,
+    "change": -729.4275510460138,
+    "change_pct": -0.0008616928130149186,
+    "lmdi": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": -729.4275510396593,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0,
+     "Other links": 0.0
+    },
+    "lmdi_pct": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": -0.0008616928130074118,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0,
+     "Other links": 0.0
+    },
+    "shapley": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": -729.4275510460134,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0
+    },
+    "shapley_pct": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": -0.000861692813014918,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0
+    },
+    "lmdi_residual": 6.354525794449728e-09,
+    "shapley_residual": 4.547473508864641e-13,
+    "largest_difference_pct_points": 7.506238757803459e-15,
+    "chain_evaluations": 256
+   },
+   "water": {
+    "value_0": 33676119781.008423,
+    "value_1": 28624932384.030228,
+    "change": -5051187396.978195,
+    "change_pct": -14.99931533034516,
+    "lmdi": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": -5051187396.978204,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0,
+     "Other links": 0.0
+    },
+    "lmdi_pct": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": -14.999315330345185,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0,
+     "Other links": 0.0
+    },
+    "shapley": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": -5051187396.9781885,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0
+    },
+    "shapley_pct": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": -14.999315330345139,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0
+    },
+    "lmdi_residual": -8.58306884765625e-06,
+    "shapley_residual": 6.67572021484375e-06,
+    "largest_difference_pct_points": 4.531041331877303e-14,
+    "chain_evaluations": 256
+   },
+   "groundwater": {
+    "value_0": 26322926611.82344,
+    "value_1": 22374667845.1407,
+    "change": -3948258766.6827393,
+    "change_pct": -14.99931533034516,
+    "lmdi": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": -3948258766.682725,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0,
+     "Other links": 0.0
+    },
+    "lmdi_pct": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": -14.999315330345107,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0,
+     "Other links": 0.0
+    },
+    "shapley": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": -3948258766.682741,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0
+    },
+    "shapley_pct": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": -14.999315330345167,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0
+    },
+    "lmdi_residual": 1.430511474609375e-05,
+    "shapley_residual": -1.9073486328125e-06,
+    "largest_difference_pct_points": 6.1590656760879e-14,
+    "chain_evaluations": 256
+   },
+   "energy": {
+    "value_0": 263585765.97645864,
+    "value_1": 252473588.58567598,
+    "change": -11112177.390782654,
+    "change_pct": -4.215772938124096,
+    "lmdi": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": -11112177.390782658,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0,
+     "Other links": 0.0
+    },
+    "lmdi_pct": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": -4.215772938124098,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0,
+     "Other links": 0.0
+    },
+    "shapley": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": -11112177.390782617,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0
+    },
+    "shapley_pct": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": -4.215772938124082,
+     "Nitrogen rate": 0.0,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0
+    },
+    "lmdi_residual": -3.725290298461914e-09,
+    "shapley_residual": 3.725290298461914e-08,
+    "largest_difference_pct_points": 1.5546436330230707e-14,
+    "chain_evaluations": 256
+   },
+   "carbon": {
+    "value_0": 61500563.397741,
+    "value_1": 57113838.32841916,
+    "change": -4386725.069321841,
+    "change_pct": -7.132820948243495,
+    "lmdi": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": -923525.5586784864,
+     "Nitrogen rate": -3463199.510643322,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0,
+     "Other links": 0.0
+    },
+    "lmdi_pct": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": -1.5016538185281223,
+     "Nitrogen rate": -5.631167129715319,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0,
+     "Other links": 0.0
+    },
+    "shapley": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": -923525.5586784851,
+     "Nitrogen rate": -3463199.510643352,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0
+    },
+    "shapley_pct": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": -1.5016538185281203,
+     "Nitrogen rate": -5.631167129715368,
+     "Water source mix": 0.0,
+     "Generation mix": 0.0
+    },
+    "lmdi_residual": 3.259629011154175e-08,
+    "shapley_residual": 3.725290298461914e-09,
+    "largest_difference_pct_points": 4.8458616866573284e-14,
+    "chain_evaluations": 256
+   }
+  },
+  "S2_to_S3": {
+   "land": {
+    "value_0": 84649802.64476243,
+    "value_1": 84650140.55859573,
+    "change": 337.9138333052397,
+    "change_pct": 0.000399190338013325,
+    "lmdi": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -270.5766767670968,
+     "Generation mix": 608.4905100710654,
+     "Other links": 0.0
+    },
+    "lmdi_pct": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -0.0003196424188991754,
+     "Generation mix": 0.0007188327569109988,
+     "Other links": 0.0
+    },
+    "shapley": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -272.87694644182886,
+     "Generation mix": 610.7907797470691
+    },
+    "shapley_pct": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -0.0003223598141001841,
+     "Generation mix": 0.0007215501521135098
+    },
+    "lmdi_residual": -1.271075689146528e-09,
+    "shapley_residual": 5.684341886080801e-13,
+    "largest_difference_pct_points": 2.7173952025109038e-06,
+    "chain_evaluations": 256
+   },
+   "water": {
+    "value_0": 28624932384.030228,
+    "value_1": 28620567258.562374,
+    "change": -4365125.467853546,
+    "change_pct": -0.01524938263361222,
+    "lmdi": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -672659.5698733613,
+     "Generation mix": -3692465.8979814225,
+     "Other links": 0.0
+    },
+    "lmdi_pct": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -0.002349907978293204,
+     "Generation mix": -0.01289947465532334,
+     "Other links": 0.0
+    },
+    "shapley": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -669756.8304958344,
+     "Generation mix": -3695368.637357711
+    },
+    "shapley_pct": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -0.0023397673800951576,
+     "Generation mix": -0.012909615253517059
+    },
+    "lmdi_residual": -1.237727701663971e-06,
+    "shapley_residual": 9.313225746154785e-10,
+    "largest_difference_pct_points": 1.0140598198046212e-05,
+    "chain_evaluations": 256
+   },
+   "groundwater": {
+    "value_0": 22374667845.1407,
+    "value_1": 19513457123.2557,
+    "change": -2861210721.885002,
+    "change_pct": -12.78772378516625,
+    "lmdi": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -2861210721.88502,
+     "Generation mix": 0.0,
+     "Other links": 0.0
+    },
+    "lmdi_pct": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -12.787723785166326,
+     "Generation mix": 0.0,
+     "Other links": 0.0
+    },
+    "shapley": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -2861210721.8849974,
+     "Generation mix": 0.0
+    },
+    "shapley_pct": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -12.787723785166229,
+     "Generation mix": 0.0
+    },
+    "lmdi_residual": -1.7642974853515625e-05,
+    "shapley_residual": 4.76837158203125e-06,
+    "largest_difference_pct_points": 1.0016392909454582e-13,
+    "chain_evaluations": 256
+   },
+   "energy": {
+    "value_0": 252473588.58567598,
+    "value_1": 248610954.11113122,
+    "change": -3862634.4745447636,
+    "change_pct": -1.5299162562637687,
+    "lmdi": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -3862634.474544721,
+     "Generation mix": 0.0,
+     "Other links": 0.0
+    },
+    "lmdi_pct": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -1.5299162562637518,
+     "Generation mix": 0.0,
+     "Other links": 0.0
+    },
+    "shapley": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -3862634.474544757,
+     "Generation mix": 0.0
+    },
+    "shapley_pct": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -1.529916256263766,
+     "Generation mix": 0.0
+    },
+    "lmdi_residual": 4.237517714500427e-08,
+    "shapley_residual": 6.51925802230835e-09,
+    "largest_difference_pct_points": 1.4201849517629188e-14,
+    "chain_evaluations": 256
+   },
+   "carbon": {
+    "value_0": 57113838.32841916,
+    "value_1": 55499656.448924035,
+    "change": -1614181.8794951215,
+    "change_pct": -2.8262535433412186,
+    "lmdi": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -278684.9676328854,
+     "Generation mix": -1335496.911862237,
+     "Other links": 0.0
+    },
+    "lmdi_pct": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -0.48794648685731057,
+     "Generation mix": -2.3383070564839095,
+     "Other links": 0.0
+    },
+    "shapley": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -278768.96375447954,
+     "Generation mix": -1335412.9157406432
+    },
+    "shapley_pct": {
+     "Population": 0.0,
+     "Use per person": 0.0,
+     "Sourcing": 0.0,
+     "Land per ton": 0.0,
+     "Water per hectare": 0.0,
+     "Nitrogen rate": 0.0,
+     "Water source mix": -0.48809355475548116,
+     "Generation mix": -2.3381599885857396
+    },
+    "lmdi_residual": -6.984919309616089e-10,
+    "shapley_residual": -1.1641532182693481e-09,
+    "largest_difference_pct_points": 0.00014706789817059627,
+    "chain_evaluations": 256
+   }
+  }
+ },
+ "elasticity": {
+  "BAU": {
+   "land": {
+    "population": 0.9999999999999999,
+    "use per person": 0.9999999999999999,
+    "sourcing": 0.9999999999999999,
+    "land per ton": 0.9999999999999999,
+    "water per hectare": 5.867624603889896e-05,
+    "source share": 5.867624603889896e-05,
+    "energy per cubic meter": 5.867624603889896e-05,
+    "carrier share": 5.867624603889896e-05,
+    "land per unit of energy": 5.867624603889896e-05
+   },
+   "water": {
+    "population": 1.0,
+    "use per person": 1.0,
+    "sourcing": 1.0,
+    "land per ton": 1.0,
+    "water per hectare": 1.0,
+    "source share": 0.00044804176331901497,
+    "energy per cubic meter": 0.00044804176331901497,
+    "carrier share": 0.00044804176331901497,
+    "water per unit of energy": 0.00044804176331901497
+   },
+   "groundwater": {
+    "population": 1.0,
+    "use per person": 1.0,
+    "sourcing": 1.0,
+    "land per ton": 1.0,
+    "water per hectare": 1.0,
+    "source share": 1.0
+   },
+   "energy": {
+    "population": 1.0,
+    "use per person": 1.0,
+    "sourcing": 1.0,
+    "land per ton": 1.0,
+    "water per hectare": 0.2852667192006745,
+    "source share": 0.2852667192006745,
+    "energy per cubic meter": 0.2852667192006745,
+    "carrier share": 0.2852667192006745,
+    "field energy per hectare": 0.7147332807993256
+   },
+   "carbon": {
+    "population": 0.9999999999999999,
+    "use per person": 0.9999999999999999,
+    "sourcing": 0.9999999999999999,
+    "land per ton": 0.9999999999999999,
+    "water per hectare": 0.10109218375260633,
+    "source share": 0.10109218375260633,
+    "energy per cubic meter": 0.10109218375260633,
+    "carrier share": 0.10109218375260633,
+    "carbon per unit of energy": 0.10109218375260633,
+    "field energy per hectare": 0.21756823915498025,
+    "carbon per unit of field energy": 0.21756823915498025,
+    "nutrient rate": 0.6813395770924134,
+    "carbon per kilogram of nutrient": 0.6813395770924134
+   },
+   "carbon_branch_share": {
+    "pumping": 0.10109218375260633,
+    "field operations": 0.21756823915498025,
+    "fertilizer N": 0.5654989976180074,
+    "fertilizer P": 0.08317417204402584,
+    "fertilizer K": 0.03266640743038023
+   }
+  },
+  "S1": {
+   "land": {
+    "population": 0.9999999999999999,
+    "use per person": 0.9999999999999999,
+    "sourcing": 0.9999999999999999,
+    "land per ton": 0.9999999999999999,
+    "water per hectare": 5.744880976427767e-05,
+    "source share": 5.744880976427767e-05,
+    "energy per cubic meter": 5.744880976427767e-05,
+    "carrier share": 5.744880976427767e-05,
+    "land per unit of energy": 5.744880976427767e-05
+   },
+   "water": {
+    "population": 1.0,
+    "use per person": 1.0,
+    "sourcing": 1.0,
+    "land per ton": 1.0,
+    "water per hectare": 1.0,
+    "source share": 0.00044804176331901476,
+    "energy per cubic meter": 0.00044804176331901476,
+    "carrier share": 0.00044804176331901476,
+    "water per unit of energy": 0.00044804176331901476
+   },
+   "groundwater": {
+    "population": 1.0,
+    "use per person": 1.0,
+    "sourcing": 1.0,
+    "land per ton": 1.0,
+    "water per hectare": 1.0,
+    "source share": 1.0
+   },
+   "energy": {
+    "population": 0.9999999999999999,
+    "use per person": 0.9999999999999999,
+    "sourcing": 0.9999999999999999,
+    "land per ton": 0.9999999999999999,
+    "water per hectare": 0.2810643582907518,
+    "source share": 0.2810643582907518,
+    "energy per cubic meter": 0.2810643582907518,
+    "carrier share": 0.2810643582907518,
+    "field energy per hectare": 0.7189356417092482
+   },
+   "carbon": {
+    "population": 1.0000000000000002,
+    "use per person": 1.0000000000000002,
+    "sourcing": 1.0000000000000002,
+    "land per ton": 1.0000000000000002,
+    "water per hectare": 0.10011482427401995,
+    "source share": 0.10011482427401995,
+    "energy per cubic meter": 0.10011482427401995,
+    "carrier share": 0.10011482427401995,
+    "carbon per unit of energy": 0.10011482427401995,
+    "field energy per hectare": 0.21997212427744905,
+    "carbon per unit of field energy": 0.21997212427744905,
+    "nutrient rate": 0.679913051448531,
+    "carbon per kilogram of nutrient": 0.679913051448531
+   },
+   "carbon_branch_share": {
+    "pumping": 0.10011482427401995,
+    "field operations": 0.21997212427744905,
+    "fertilizer N": 0.5631129495761736,
+    "fertilizer P": 0.08372794070662191,
+    "fertilizer K": 0.03307216116573543
+   }
+  },
+  "S2": {
+   "land": {
+    "population": 1.0,
+    "use per person": 1.0,
+    "sourcing": 1.0,
+    "land per ton": 1.0,
+    "water per hectare": 4.8832302418643895e-05,
+    "source share": 4.8832302418643895e-05,
+    "energy per cubic meter": 4.8832302418643895e-05,
+    "carrier share": 4.8832302418643895e-05,
+    "land per unit of energy": 4.8832302418643895e-05
+   },
+   "water": {
+    "population": 1.0000000000000002,
+    "use per person": 1.0000000000000002,
+    "sourcing": 1.0000000000000002,
+    "land per ton": 1.0000000000000002,
+    "water per hectare": 1.0000000000000002,
+    "source share": 0.00044804176331901486,
+    "energy per cubic meter": 0.00044804176331901486,
+    "carrier share": 0.00044804176331901486,
+    "water per unit of energy": 0.00044804176331901486
+   },
+   "groundwater": {
+    "population": 1.0,
+    "use per person": 1.0,
+    "sourcing": 1.0,
+    "land per ton": 1.0,
+    "water per hectare": 1.0,
+    "source share": 1.0
+   },
+   "energy": {
+    "population": 0.9999999999999999,
+    "use per person": 0.9999999999999999,
+    "sourcing": 0.9999999999999999,
+    "land per ton": 0.9999999999999999,
+    "water per hectare": 0.2494216806230309,
+    "source share": 0.2494216806230309,
+    "energy per cubic meter": 0.2494216806230309,
+    "carrier share": 0.2494216806230309,
+    "field energy per hectare": 0.7505783193769692
+   },
+   "carbon": {
+    "population": 1.0000000000000002,
+    "use per person": 1.0000000000000002,
+    "sourcing": 1.0000000000000002,
+    "land per ton": 1.0000000000000002,
+    "water per hectare": 0.09163440405712334,
+    "source share": 0.09163440405712334,
+    "energy per cubic meter": 0.09163440405712334,
+    "carrier share": 0.09163440405712334,
+    "carbon per unit of energy": 0.09163440405712334,
+    "field energy per hectare": 0.23686745578311874,
+    "carbon per unit of field energy": 0.23686745578311874,
+    "nutrient rate": 0.671498140159758,
+    "carbon per kilogram of nutrient": 0.671498140159758
+   },
+   "carbon_branch_share": {
+    "pumping": 0.09163440405712334,
+    "field operations": 0.23686745578311874,
+    "fertilizer N": 0.545727008673937,
+    "fertilizer P": 0.09015880697739173,
+    "fertilizer K": 0.03561232450842912
+   }
+  },
+  "S3": {
+   "land": {
+    "population": 1.0,
+    "use per person": 1.0,
+    "sourcing": 1.0,
+    "land per ton": 1.0,
+    "water per hectare": 5.282399493047823e-05,
+    "source share": 5.282399493047823e-05,
+    "energy per cubic meter": 5.282399493047823e-05,
+    "carrier share": 5.282399493047823e-05,
+    "land per unit of energy": 5.282399493047823e-05
+   },
+   "water": {
+    "population": 0.9999999999999997,
+    "use per person": 0.9999999999999997,
+    "sourcing": 0.9999999999999997,
+    "land per ton": 0.9999999999999997,
+    "water per hectare": 0.9999999999999997,
+    "source share": 0.0002955930130924544,
+    "energy per cubic meter": 0.0002955930130924544,
+    "carrier share": 0.0002955930130924544,
+    "water per unit of energy": 0.0002955930130924544
+   },
+   "groundwater": {
+    "population": 1.0,
+    "use per person": 1.0,
+    "sourcing": 1.0,
+    "land per ton": 1.0,
+    "water per hectare": 1.0,
+    "source share": 1.0
+   },
+   "energy": {
+    "population": 1.0,
+    "use per person": 1.0,
+    "sourcing": 1.0,
+    "land per ton": 1.0,
+    "water per hectare": 0.23776004768076173,
+    "source share": 0.23776004768076173,
+    "energy per cubic meter": 0.23776004768076173,
+    "carrier share": 0.23776004768076173,
+    "field energy per hectare": 0.7622399523192382
+   },
+   "carbon": {
+    "population": 1.0000000000000002,
+    "use per person": 1.0000000000000002,
+    "sourcing": 1.0000000000000002,
+    "land per ton": 1.0000000000000002,
+    "water per hectare": 0.06521501015912372,
+    "source share": 0.06521501015912372,
+    "energy per cubic meter": 0.06521501015912372,
+    "carrier share": 0.06521501015912372,
+    "carbon per unit of energy": 0.06521501015912372,
+    "field energy per hectare": 0.24375663635523803,
+    "carbon per unit of field energy": 0.24375663635523803,
+    "nutrient rate": 0.6910283534856383,
+    "carbon per kilogram of nutrient": 0.6910283534856383
+   },
+   "carbon_branch_share": {
+    "pumping": 0.06521501015912372,
+    "field operations": 0.24375663635523803,
+    "fertilizer N": 0.561599226718444,
+    "fertilizer P": 0.0927810342452981,
+    "fertilizer K": 0.03664809252189618
+   }
+  },
+  "numerical_check_BAU": {
+   "water per hectare": {
+    "land": 5.867624603972388e-05,
+    "water": 1.000000000000023,
+    "groundwater": 0.9999999999999787,
+    "energy": 0.285266719200683,
+    "carbon": 0.10109218375260465
+   },
+   "land per ton": {
+    "land": 1.0000000000000009,
+    "water": 1.000000000000023,
+    "groundwater": 0.9999999999999787,
+    "energy": 1.0000000000000009,
+    "carbon": 1.0000000000000009
+   },
+   "nitrogen rate": {
+    "land": 0.0,
+    "water": 0.0,
+    "groundwater": 0.0,
+    "energy": 0.0,
+    "carbon": 0.5654989976180191
+   }
+  }
+ },
+ "crops_bau": {
+  "Corn": {
+   "production_t": 389679391.00000006,
+   "use_t": 321985266.0,
+   "land_ha": 35005307.0,
+   "irrigation_m3": 14744235308.4,
+   "dietary_energy_gcal": 1422329777.1500003,
+   "energy_gj": 113885953.54646157,
+   "carbon_t": 40393842.97085325,
+   "share_of": {
+    "land": 0.40259895270445156,
+    "irrigation": 0.41750002561547533,
+    "dietary_energy": 0.6646586842925712,
+    "carbon": 0.6321453392639604
+   },
+   "per_gcal": {
+    "land_m2": 246.1124526981502,
+    "water_m3": 10.366256507646087,
+    "energy_mj": 80.07000582850839,
+    "carbon_kg": 28.399773118574927
+   }
+  },
+  "Rice": {
+   "production_t": 9901921.0,
+   "use_t": 7062433.0,
+   "land_ha": 1154973.0,
+   "irrigation_m3": 8612183221.529999,
+   "dietary_energy_gcal": 25299408.155,
+   "energy_gj": 21329607.035248376,
+   "carbon_t": 2967587.3536969516,
+   "share_of": {
+    "land": 0.013283440713772873,
+    "irrigation": 0.24386389937398006,
+    "dietary_energy": 0.011822484214158213,
+    "carbon": 0.04644139741424984
+   },
+   "per_gcal": {
+    "land_m2": 456.52174664478827,
+    "water_m3": 340.41046212489937,
+    "energy_mj": 843.0871941576601,
+    "carbon_kg": 117.29868681178846
+   }
+  },
+  "Sorghum": {
+   "production_t": 8077573.0,
+   "use_t": 1828885.0,
+   "land_ha": 2468583.0,
+   "irrigation_m3": 593373295.71,
+   "dietary_energy_gcal": 26575215.17,
+   "energy_gj": 7048797.65740414,
+   "carbon_t": 1404949.7371648927,
+   "share_of": {
+    "land": 0.028391378783337428,
+    "irrigation": 0.016802049138304707,
+    "dietary_energy": 0.012418672401752984,
+    "carbon": 0.021986826776787684
+   },
+   "per_gcal": {
+    "land_m2": 928.9042381063061,
+    "water_m3": 22.32807117136128,
+    "energy_mj": 265.23953286223343,
+    "carbon_kg": 52.86691859981251
+   }
+  },
+  "Soybeans": {
+   "production_t": 113271087.0,
+   "use_t": 65589457.0,
+   "land_ha": 33305631.000000004,
+   "irrigation_m3": 8023659564.210001,
+   "dietary_energy_gcal": 505189048.02,
+   "energy_gj": 90163532.7671168,
+   "carbon_t": 10234539.21858475,
+   "share_of": {
+    "land": 0.3830508373990526,
+    "irrigation": 0.22719917333922746,
+    "dietary_energy": 0.2360762555704958,
+    "carbon": 0.16016590130359423
+   },
+   "per_gcal": {
+    "land_m2": 659.2706459202866,
+    "water_m3": 15.882489130865624,
+    "energy_mj": 178.47483653989923,
+    "carbon_kg": 20.258830350137703
+   }
+  },
+  "Wheat": {
+   "production_t": 49096838.0,
+   "use_t": 30154821.0,
+   "land_ha": 15013836.999999998,
+   "irrigation_m3": 3342080116.1999993,
+   "dietary_energy_gcal": 160546660.26,
+   "energy_gj": 40039761.405013576,
+   "carbon_t": 8898694.403296867,
+   "share_of": {
+    "land": 0.17267539039938556,
+    "irrigation": 0.09463485253301253,
+    "dietary_energy": 0.07502390352102178,
+    "carbon": 0.13926053524140786
+   },
+   "per_gcal": {
+    "land_m2": 935.1696868490186,
+    "water_m3": 20.816877229259156,
+    "energy_mj": 249.39641435188068,
+    "carbon_kg": 55.42746506769887
+   }
+  }
+ },
+ "notes": {
+  "dietary_energy": "kcal contained in the harvested production: production (t) x 10^4 x kcal per 100 g x edible share",
+  "energy_total": "energy for water plus field-operation energy; the Energy-tab demand repeats the energy for water and is not added"
+ },
+ "attribution_by_crop": {
+  "groundwater": {
+   "Corn": {
+    "Population": 2.0532725436731556,
+    "Use per person": -0.7550875212934204,
+    "Sourcing": 1.448315701985831,
+    "Land per ton": -4.249714544241139,
+    "Water per hectare": -5.746992314326085,
+    "Nitrogen rate": 0.0,
+    "Water source mix": -4.838406831281291,
+    "Generation mix": 0.0,
+    "Other links": 0.0
+   },
+   "Rice": {
+    "Population": 1.163519796372944,
+    "Use per person": 1.6979912243090258,
+    "Sourcing": -4.238773718004577,
+    "Land per ton": -0.7699183412418578,
+    "Water per hectare": -3.256620564359171,
+    "Nitrogen rate": 0.0,
+    "Water source mix": -2.741760780101289,
+    "Generation mix": 0.0,
+    "Other links": 0.0
+   },
+   "Sorghum": {
+    "Population": 0.0816554458626924,
+    "Use per person": 1.1265341065286283,
+    "Sourcing": -0.9068220629152942,
+    "Land per ton": -0.39674623060253816,
+    "Water per hectare": -0.2285110629308336,
+    "Nitrogen rate": 0.0,
+    "Water source mix": -0.19241589154384597,
+    "Generation mix": 0.0,
+    "Other links": 0.0
+   },
+   "Soybeans": {
+    "Population": 1.1394386656248991,
+    "Use per person": 2.48582701428673,
+    "Sourcing": -1.1355702484725112,
+    "Land per ton": -2.513554297987862,
+    "Water per hectare": -3.1886007068361417,
+    "Nitrogen rate": 0.0,
+    "Water source mix": -2.6850151191926397,
+    "Generation mix": 0.0,
+    "Other links": 0.0
+   },
+   "Wheat": {
+    "Population": 0.46692046615728927,
+    "Use per person": -0.16074700960390084,
+    "Sourcing": 0.311382049321975,
+    "Land per ton": -0.904386054925333,
+    "Water per hectare": -1.3068836568608202,
+    "Nitrogen rate": 0.0,
+    "Water source mix": -1.1002685347747434,
+    "Generation mix": 0.0,
+    "Other links": 0.0
+   }
+  },
+  "carbon": {
+   "Corn": {
+    "Population": 3.4136968924731526,
+    "Use per person": -1.255381285318019,
+    "Sourcing": 2.407917461529217,
+    "Land per ton": -7.065422161454291,
+    "Water per hectare": -0.5169165948732712,
+    "Nitrogen rate": -4.2505056153060625,
+    "Water source mix": -0.20621850040611545,
+    "Generation mix": -0.9844887961155288,
+    "Other links": 0.0
+   },
+   "Rice": {
+    "Population": 0.22017648139624157,
+    "Use per person": 0.3213161773228864,
+    "Sourcing": -0.8021163761668976,
+    "Land per ton": -0.14569404995557753,
+    "Water per hectare": -0.29328449071189905,
+    "Nitrogen rate": -0.15794457164462858,
+    "Water source mix": -0.11731004296051914,
+    "Generation mix": -0.5593829148800114,
+    "Other links": 0.0
+   },
+   "Sorghum": {
+    "Population": 0.11757576922796623,
+    "Use per person": 1.6220977393151401,
+    "Sourcing": -1.305734118204977,
+    "Land per ton": -0.5712753480010379,
+    "Water per hectare": -0.020563605678861882,
+    "Nitrogen rate": -0.12566403445040625,
+    "Water source mix": -0.008213431202020546,
+    "Generation mix": -0.03919295662797038,
+    "Other links": 0.0
+   },
+   "Soybeans": {
+    "Population": 0.8929054707547375,
+    "Use per person": 1.947984220097746,
+    "Sourcing": -0.8898740387498966,
+    "Land per ton": -1.969712325394517,
+    "Water per hectare": -0.2865714429649623,
+    "Nitrogen rate": -0.19119365755018436,
+    "Water source mix": -0.1141544643240529,
+    "Generation mix": -0.5453861362224066,
+    "Other links": 0.0
+   },
+   "Wheat": {
+    "Population": 0.7579020321870926,
+    "Use per person": -0.26092342074753716,
+    "Sourcing": 0.5054331627609728,
+    "Land per ton": -1.4679931135823845,
+    "Water per hectare": -0.11753287579402319,
+    "Nitrogen rate": -0.8132202717250332,
+    "Water source mix": -0.04687546398524029,
+    "Generation mix": -0.22381175605437836,
+    "Other links": 0.0
+   }
+  }
+ },
+ "prediction": {
+  "S1_to_S2": {
+   "land": {
+    "share_through_water_per_hectare": 5.744880976427767e-05,
+    "share_through_nitrogen_rate": 0.0,
+    "predicted_pct": -0.0008617321464641652,
+    "tool_pct": -0.0008616928130149186
+   },
+   "water": {
+    "share_through_water_per_hectare": 1.0,
+    "share_through_nitrogen_rate": 0.0,
+    "predicted_pct": -15.000000000000002,
+    "tool_pct": -14.99931533034516
+   },
+   "groundwater": {
+    "share_through_water_per_hectare": 1.0,
+    "share_through_nitrogen_rate": 0.0,
+    "predicted_pct": -15.000000000000002,
+    "tool_pct": -14.99931533034516
+   },
+   "energy": {
+    "share_through_water_per_hectare": 0.2810643582907518,
+    "share_through_nitrogen_rate": 0.0,
+    "predicted_pct": -4.215965374361278,
+    "tool_pct": -4.215772938124096
+   },
+   "carbon": {
+    "share_through_water_per_hectare": 0.10011482427401995,
+    "share_through_nitrogen_rate": 0.5631129495761736,
+    "predicted_pct": -7.1328518598720345,
+    "tool_pct": -7.132820948243495
+   }
+  },
+  "factors": {
+   "water_per_hectare": 0.85,
+   "nitrogen_rate": 0.9
+  },
+  "S2_to_S3_source_mix": {
+   "groundwater_share_change": -0.1,
+   "branch_difference_mj_m3": 1.3499999999999999,
+   "energy_for_water_predicted_pct": -6.133854332318598,
+   "energy_for_water_tool_pct": -6.1338543323185775,
+   "energy_predicted_pct": -1.5299162562637636,
+   "energy_tool_pct": -1.5299162562637525,
+   "groundwater_predicted_pct": -12.78772378516624,
+   "groundwater_tool_pct": -12.787723785166227
+  },
+  "generation_mix": {
+   "carbon_t_per_mwh_2023": 0.37786389999999986,
+   "carbon_t_per_mwh_2035": 0.21082629999999997,
+   "water_m3_per_mwh_2023": 1.3418045,
+   "water_m3_per_mwh_2035": 0.8795763000000001,
+   "land_m2_per_mwh_2023": 5.0119162,
+   "land_m2_per_mwh_2035": 5.7759123
+  }
+ },
+ "context": {
+  "basket_share_of_irrigated_acres_pct": 46.43936586633674,
+  "basket_share_of_applied_water_pct": 32.98196995270698,
+  "basket_survey_acres_million": 24.675636,
+  "survey_total_acres_million": 53.13517,
+  "basket_survey_af_million": 26.7173195,
+  "survey_total_af_million": 81.005833,
+  "basket_survey_volume_km3": 32.95532835120419,
+  "basket_account_volume_km3": 35.31553150604999,
+  "national_irrigation_groundwater_km3": 54.14902870246864,
+  "national_irrigation_surface_km3": 45.68580267807756,
+  "national_pumping_energy_pj": 164.5674753315847,
+  "national_pumping_energy_pj_commercial_price": 140.79246060389698,
+  "depletion_km3_yr": 23.9,
+  "depletion_free_share": 0.5586255086619789,
+  "e_gw_kj_m3": 2495.2212147540367,
+  "e_sw_kj_m3": 1145.2196522567444,
+  "e_gw_kj_m3_commercial_price": 2205.958935439675,
+  "e_sw_kj_m3_commercial_price": 997.1581633275559,
+  "carrier_share": {
+   "electricity": 0.471475835696185,
+   "gas": 0.3078789087183983,
+   "oil": 0.2206452555854166
+  },
+  "tillage_share": {
+   "conventional_till": 0.2663845401313815,
+   "reduced_till": 0.3520328728409274,
+   "no_till": 0.3815825870276911
+  },
+  "generation_percent": {
+   "2023": {
+    "coal": 15.87,
+    "oil": 0.38,
+    "gas": 42.76,
+    "nuclear": 18.22,
+    "hydro": 5.76,
+    "solar": 5.62,
+    "wind": 9.9,
+    "bio": 1.11,
+    "geothermal": 0.38
+   },
+   "2035": {
+    "coal": 2.39,
+    "oil": 0.16,
+    "gas": 35.25,
+    "nuclear": 15.63,
+    "hydro": 5.44,
+    "solar": 17.07,
+    "wind": 22.23,
+    "bio": 1.08,
+    "geothermal": 0.75
+   }
+  }
+ },
+ "exchange": {
+  "BAU": {
+   "per_m3_irrigation": {
+    "groundwater_m3": 0.782,
+    "energy_mj": 2.2009,
+    "carbon_kg": 0.18291531268943467,
+    "water_for_energy_l": 0.4482425947215486
+   },
+   "per_m3_by_source": {
+    "groundwater": {
+     "energy_mj": 2.4951999999999996,
+     "carbon_kg": 0.20737438694292215
+    },
+    "surface": {
+     "energy_mj": 1.1452,
+     "carbon_kg": 0.09517679862417219
+    }
+   },
+   "per_hectare": {
+    "water_m3": 406.1668705987007,
+    "groundwater_m3": 317.62249280818395,
+    "energy_gj": 3.133673174373461,
+    "carbon_t": 0.7349147815568388,
+    "dietary_energy_gcal": 24.6116295062064
+   },
+   "per_kg_nitrogen": {
+    "carbon_kg": 4.96,
+    "embodied_energy_mj": 66.14
+   }
+  },
+  "S3": {
+   "per_m3_irrigation": {
+    "groundwater_m3": 0.682,
+    "energy_mj": 2.0659,
+    "carbon_kg": 0.12649926939879302,
+    "water_for_energy_l": 0.29568041415698754
+   },
+   "per_m3_by_source": {
+    "groundwater": {
+     "energy_mj": 2.4951999999999996,
+     "carbon_kg": 0.1527861837474555
+    },
+    "surface": {
+     "energy_mj": 1.1452,
+     "carbon_kg": 0.07012293107870554
+    }
+   },
+   "per_hectare": {
+    "water_m3": 338.02210505123423,
+    "groundwater_m3": 230.53107564494178,
+    "energy_gj": 2.9370782586777264,
+    "carbon_t": 0.6556703621649447,
+    "dietary_energy_gcal": 27.652175592527954
+   },
+   "per_kg_nitrogen": {
+    "carbon_kg": 4.96,
+    "embodied_energy_mj": 66.14
+   }
+  }
+ },
+ "headroom": {
+  "BAU": {
+   "headroom": 0.5586273789234013,
+   "gap_m3": 12189275407.731098,
+   "single_link_reduction_pct": 44.13726210765987,
+   "groundwater_share_pct": 78.2,
+   "groundwater_share_that_closes_pct": 43.68466103180998,
+   "gap_closed_since_bau_pct": 0.0,
+   "ln_h": -0.5822726132038655
+  },
+  "S1": {
+   "headroom": 0.5860849159177636,
+   "gap_m3": 10895456381.823437,
+   "single_link_reduction_pct": 41.39150840822364,
+   "groundwater_share_pct": 78.2,
+   "groundwater_share_that_closes_pct": 45.83184042476911,
+   "gap_closed_since_bau_pct": 10.61440473391102,
+   "ln_h": -0.5342905921937383
+  },
+  "S2": {
+   "headroom": 0.6895061118572322,
+   "gap_m3": 6947197615.140701,
+   "single_link_reduction_pct": 31.049388814276778,
+   "groundwater_share_pct": 78.2,
+   "groundwater_share_that_closes_pct": 53.91937794723556,
+   "gap_closed_since_bau_pct": 43.005655522932784,
+   "ln_h": -0.3717797176006384
+  },
+  "S3": {
+   "headroom": 0.7906067147688497,
+   "gap_m3": 4085986893.255703,
+   "single_link_reduction_pct": 20.93932852311503,
+   "groundwater_share_pct": 68.2,
+   "groundwater_share_that_closes_pct": 53.91937794723555,
+   "gap_closed_since_bau_pct": 66.47883687438755,
+   "ln_h": -0.23495463489878954
+  },
+  "log_budget": {
+   "budget_bau": 0.5822726132038655,
+   "closed_by_outlook": 0.04798202101012716,
+   "closed_by_efficiency": 0.16251087459309993,
+   "closed_by_mix": 0.13682508270184884,
+   "remaining_s3": 0.23495463489878954,
+   "share_closed_pct": 59.64868867763026
+  }
+ },
+ "mix_shift": {
+  "groundwater_m3": -2861210721.8849983,
+  "surface_water_m3": 2861210721.885,
+  "energy_for_water_gj": -3862634.474544741,
+  "carbon_pumping_t": -1614181.8794951215,
+  "water_for_energy_m3": -4365125.467854772,
+  "land_energy_ha": 337.91383330397,
+  "energy_tab_cost_usd": -131945979.50899005
+ },
+ "mix_shift_pct": {
+  "groundwater_m3": -12.787723785166232,
+  "surface_water_m3": 45.871559633027516,
+  "energy_for_water_gj": -6.133854332318583,
+  "carbon_pumping_t": -30.842712106027122,
+  "water_for_energy_m3": -34.035627662590535,
+  "land_energy_ha": 8.174718746405382,
+  "energy_tab_cost_usd": -13.538809467656566
+ }
+}

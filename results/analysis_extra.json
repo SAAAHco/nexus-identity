@@ -1,0 +1,7518 @@
+{
+ "paths": {
+  "BAU": {
+   "land": {
+    "total": 86953433.10103457,
+    "paths_defined": 35,
+    "paths_nonzero": 15,
+    "paths_for_share": {
+     "50": 2,
+     "80": 3,
+     "90": 3,
+     "99": 5
+    },
+    "share_top": {
+     "1": 0.40257532970924764,
+     "3": 0.9582689495788131,
+     "5": 0.999941323753961,
+     "10": 0.9999952489502201
+    },
+    "ranked": [
+     {
+      "key": [
+       "Corn",
+       "cropland"
+      ],
+      "value": 35005307.0,
+      "share": 0.40257532970924764
+     },
+     {
+      "key": [
+       "Soybeans",
+       "cropland"
+      ],
+      "value": 33305631.000000004,
+      "share": 0.3830283614138719
+     },
+     {
+      "key": [
+       "Wheat",
+       "cropland"
+      ],
+      "value": 15013836.999999998,
+      "share": 0.1726652584556936
+     },
+     {
+      "key": [
+       "Sorghum",
+       "cropland"
+      ],
+      "value": 2468582.9999999995,
+      "share": 0.028389712883810547
+     },
+     {
+      "key": [
+       "Rice",
+       "cropland"
+      ],
+      "value": 1154973.0,
+      "share": 0.013282661291337308
+     },
+     {
+      "key": [
+       "Corn",
+       "land for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 1888.5016358294808,
+      "share": 2.1718540240212914e-05
+     },
+     {
+      "key": [
+       "Rice",
+       "land for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 1103.083460195234,
+      "share": 1.268591038738538e-05
+     },
+     {
+      "key": [
+       "Soybeans",
+       "land for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 1027.7029561320649,
+      "share": 1.1819003798710707e-05
+     },
+     {
+      "key": [
+       "Wheat",
+       "land for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 428.0672164070195,
+      "share": 4.922947848529817e-06
+     },
+     {
+      "key": [
+       "Corn",
+       "land for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 241.62567679341723,
+      "share": 2.7787939840473345e-06
+     },
+     {
+      "key": [
+       "Rice",
+       "land for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 141.13479309337706,
+      "share": 1.6231077722875768e-06
+     },
+     {
+      "key": [
+       "Soybeans",
+       "land for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 131.49018121392157,
+      "share": 1.512190795976256e-06
+     },
+     {
+      "key": [
+       "Sorghum",
+       "land for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 76.00166547582506,
+      "share": 8.740501986565129e-07
+     },
+     {
+      "key": [
+       "Wheat",
+       "land for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 54.769362607403906,
+      "share": 6.29870042552147e-07
+     },
+     {
+      "key": [
+       "Sorghum",
+       "land for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 9.724086815501845,
+      "share": 1.1183097054032417e-07
+     }
+    ],
+    "crop_by_branch": {
+     "Corn": {
+      "cropland": 35005307.0,
+      "land for energy": 2130.127312622898
+     },
+     "Rice": {
+      "cropland": 1154973.0,
+      "land for energy": 1244.218253288611
+     },
+     "Sorghum": {
+      "cropland": 2468582.9999999995,
+      "land for energy": 85.72575229132691
+     },
+     "Soybeans": {
+      "cropland": 33305631.000000004,
+      "land for energy": 1159.1931373459865
+     },
+     "Wheat": {
+      "cropland": 15013836.999999998,
+      "land for energy": 482.83657901442336
+     }
+    }
+   },
+   "water": {
+    "total": 35331361431.52624,
+    "paths_defined": 35,
+    "paths_nonzero": 35,
+    "paths_for_share": {
+     "50": 2,
+     "80": 3,
+     "90": 4,
+     "99": 5
+    },
+    "share_top": {
+     "1": 0.4173129681678129,
+     "3": 0.8881649849512875,
+     "5": 0.999551958236681,
+     "10": 0.9999106911653353
+    },
+    "ranked": [
+     {
+      "key": [
+       "Corn",
+       "irrigation"
+      ],
+      "value": 14744235308.4,
+      "share": 0.4173129681678129
+     },
+     {
+      "key": [
+       "Rice",
+       "irrigation"
+      ],
+      "value": 8612183221.529999,
+      "share": 0.2437546381624947
+     },
+     {
+      "key": [
+       "Soybeans",
+       "irrigation"
+      ],
+      "value": 8023659564.210001,
+      "share": 0.22709737862097992
+     },
+     {
+      "key": [
+       "Wheat",
+       "irrigation"
+      ],
+      "value": 3342080116.1999993,
+      "share": 0.09459245216681221
+     },
+     {
+      "key": [
+       "Sorghum",
+       "irrigation"
+      ],
+      "value": 593373295.7099999,
+      "share": 0.016794521118581405
+     },
+     {
+      "key": [
+       "Corn",
+       "water for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 5055950.4430927215,
+      "share": 0.00014310092332250996
+     },
+     {
+      "key": [
+       "Rice",
+       "water for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 2953206.501668036,
+      "share": 8.358598089664568e-05
+     },
+     {
+      "key": [
+       "Soybeans",
+       "water for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 2751395.666195112,
+      "share": 7.787403470221321e-05
+     },
+     {
+      "key": [
+       "Wheat",
+       "water for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 1146033.7610541305,
+      "share": 3.243672801217115e-05
+     },
+     {
+      "key": [
+       "Corn",
+       "water for energy",
+       "groundwater",
+       "oil"
+      ],
+      "value": 767936.3876624755,
+      "share": 2.1735261720688874e-05
+     },
+     {
+      "key": [
+       "Corn",
+       "water for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 646887.1535341169,
+      "share": 1.8309148793708762e-05
+     },
+     {
+      "key": [
+       "Rice",
+       "water for energy",
+       "groundwater",
+       "oil"
+      ],
+      "value": 448555.5700037738,
+      "share": 1.2695677489617676e-05
+     },
+     {
+      "key": [
+       "Soybeans",
+       "water for energy",
+       "groundwater",
+       "oil"
+      ],
+      "value": 417902.9982017796,
+      "share": 1.182810345453838e-05
+     },
+     {
+      "key": [
+       "Rice",
+       "water for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 377850.0935016875,
+      "share": 1.0694467413433189e-05
+     },
+     {
+      "key": [
+       "Soybeans",
+       "water for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 352029.26349537814,
+      "share": 9.96364841976516e-06
+     },
+     {
+      "key": [
+       "Sorghum",
+       "water for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 203473.82652358932,
+      "share": 5.759014605704643e-06
+     },
+     {
+      "key": [
+       "Wheat",
+       "water for energy",
+       "groundwater",
+       "oil"
+      ],
+      "value": 174068.36489180554,
+      "share": 4.926738111384636e-06
+     },
+     {
+      "key": [
+       "Wheat",
+       "water for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 146630.09969868668,
+      "share": 4.150140095304915e-06
+     },
+     {
+      "key": [
+       "Corn",
+       "water for energy",
+       "surface",
+       "oil"
+      ],
+      "value": 98254.16397997331,
+      "share": 2.780933425687382e-06
+     },
+     {
+      "key": [
+       "Rice",
+       "water for energy",
+       "surface",
+       "oil"
+      ],
+      "value": 57390.75949172495,
+      "share": 1.6243574310871325e-06
+     },
+     {
+      "key": [
+       "Soybeans",
+       "water for energy",
+       "surface",
+       "oil"
+      ],
+      "value": 53468.894523965726,
+      "share": 1.513355057873749e-06
+     },
+     {
+      "key": [
+       "Corn",
+       "water for energy",
+       "groundwater",
+       "gas"
+      ],
+      "value": 35432.683779216146,
+      "share": 1.0028677736601312e-06
+     },
+     {
+      "key": [
+       "Sorghum",
+       "water for energy",
+       "groundwater",
+       "oil"
+      ],
+      "value": 30905.159590291663,
+      "share": 8.74723145050248e-07
+     },
+     {
+      "key": [
+       "Sorghum",
+       "water for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 26033.602571868712,
+      "share": 7.368411948212922e-07
+     },
+     {
+      "key": [
+       "Wheat",
+       "water for energy",
+       "surface",
+       "oil"
+      ],
+      "value": 22271.299996429392,
+      "share": 6.303549904124745e-07
+     },
+     {
+      "key": [
+       "Rice",
+       "water for energy",
+       "groundwater",
+       "gas"
+      ],
+      "value": 20696.411740206942,
+      "share": 5.857801936196973e-07
+     },
+     {
+      "key": [
+       "Soybeans",
+       "water for energy",
+       "groundwater",
+       "gas"
+      ],
+      "value": 19282.098131516297,
+      "share": 5.457502159628314e-07
+     },
+     {
+      "key": [
+       "Wheat",
+       "water for energy",
+       "groundwater",
+       "gas"
+      ],
+      "value": 8031.536763025996,
+      "share": 2.273203306527396e-07
+     },
+     {
+      "key": [
+       "Corn",
+       "water for energy",
+       "surface",
+       "gas"
+      ],
+      "value": 4533.459773785063,
+      "share": 1.2831262623635693e-07
+     },
+     {
+      "key": [
+       "Sorghum",
+       "water for energy",
+       "surface",
+       "oil"
+      ],
+      "value": 3954.1824908893313,
+      "share": 1.1191707114238194e-07
+     },
+     {
+      "key": [
+       "Rice",
+       "water for energy",
+       "surface",
+       "gas"
+      ],
+      "value": 2648.0170305630945,
+      "share": 7.49480609654703e-08
+     },
+     {
+      "key": [
+       "Soybeans",
+       "water for energy",
+       "surface",
+       "gas"
+      ],
+      "value": 2467.061676109341,
+      "share": 6.982639717664481e-08
+     },
+     {
+      "key": [
+       "Sorghum",
+       "water for energy",
+       "groundwater",
+       "gas"
+      ],
+      "value": 1425.968041757012,
+      "share": 4.0359838511193575e-08
+     },
+     {
+      "key": [
+       "Wheat",
+       "water for energy",
+       "surface",
+       "gas"
+      ],
+      "value": 1027.6006487042268,
+      "share": 2.908466039996118e-08
+     },
+     {
+      "key": [
+       "Sorghum",
+       "water for energy",
+       "surface",
+       "gas"
+      ],
+      "value": 182.44648913104385,
+      "share": 5.1638680690137945e-09
+     }
+    ],
+    "crop_by_branch": {
+     "Corn": {
+      "irrigation": 14744235308.4,
+      "water for energy": 6608994.291822289
+     },
+     "Rice": {
+      "irrigation": 8612183221.529999,
+      "water for energy": 3860347.3534359923
+     },
+     "Sorghum": {
+      "irrigation": 593373295.7099999,
+      "water for energy": 265975.1857075271
+     },
+     "Soybeans": {
+      "irrigation": 8023659564.210001,
+      "water for energy": 3596545.982223861
+     },
+     "Wheat": {
+      "irrigation": 3342080116.1999993,
+      "water for energy": 1498062.6630527824
+     }
+    }
+   },
+   "groundwater": {
+    "total": 27616745637.731102,
+    "paths_defined": 5,
+    "paths_nonzero": 5,
+    "paths_for_share": {
+     "50": 2,
+     "80": 3,
+     "90": 4,
+     "99": 5
+    },
+    "share_top": {
+     "1": 0.4175000256154753,
+     "3": 0.8885630983286827,
+     "5": 1.0,
+     "10": 1.0
+    },
+    "ranked": [
+     {
+      "key": [
+       "Corn",
+       "groundwater"
+      ],
+      "value": 11529992011.1688,
+      "share": 0.4175000256154753
+     },
+     {
+      "key": [
+       "Rice",
+       "groundwater"
+      ],
+      "value": 6734727279.23646,
+      "share": 0.24386389937398004
+     },
+     {
+      "key": [
+       "Soybeans",
+       "groundwater"
+      ],
+      "value": 6274501779.212221,
+      "share": 0.2271991733392274
+     },
+     {
+      "key": [
+       "Wheat",
+       "groundwater"
+      ],
+      "value": 2613506650.8683996,
+      "share": 0.09463485253301251
+     },
+     {
+      "key": [
+       "Sorghum",
+       "groundwater"
+      ],
+      "value": 464017917.24521995,
+      "share": 0.0168020491383047
+     }
+    ],
+    "crop_by_branch": {
+     "Corn": {
+      "irrigation": 11529992011.1688
+     },
+     "Rice": {
+      "irrigation": 6734727279.23646
+     },
+     "Sorghum": {
+      "irrigation": 464017917.24521995
+     },
+     "Soybeans": {
+      "irrigation": 6274501779.212221
+     },
+     "Wheat": {
+      "irrigation": 2613506650.8683996
+     }
+    }
+   },
+   "energy": {
+    "total": 272467652.41124445,
+    "paths_defined": 35,
+    "paths_nonzero": 35,
+    "paths_for_share": {
+     "50": 2,
+     "80": 7,
+     "90": 11,
+     "99": 25
+    },
+    "share_top": {
+     "1": 0.2988808591975201,
+     "3": 0.6849393023875088,
+     "5": 0.7672355094844369,
+     "10": 0.886767912686674
+    },
+    "ranked": [
+     {
+      "key": [
+       "Corn",
+       "field operations"
+      ],
+      "value": 81435366.056204,
+      "share": 0.2988808591975201
+     },
+     {
+      "key": [
+       "Soybeans",
+       "field operations"
+      ],
+      "value": 72504260.43224701,
+      "share": 0.26610226862018077
+     },
+     {
+      "key": [
+       "Wheat",
+       "field operations"
+      ],
+      "value": 32684177.277269,
+      "share": 0.11995617456980796
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 13564883.405245544,
+      "share": 0.049785298493971744
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 8858170.944804037,
+      "share": 0.03251090860295631
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 7923317.745621609,
+      "share": 0.029079847370882334
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 7381868.519819692,
+      "share": 0.027092641840206384
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 6346581.716218806,
+      "share": 0.023292973166002474
+     },
+     {
+      "key": [
+       "Sorghum",
+       "field operations"
+      ],
+      "value": 5742842.370875999,
+      "share": 0.02107715290256965
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 5174102.9350517355,
+      "share": 0.018989787922576183
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 4820524.532879074,
+      "share": 0.017692098457263092
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 3707070.8264774694,
+      "share": 0.013605544708412815
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 3453743.786791567,
+      "share": 0.012675793828100803
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 3074756.07645888,
+      "share": 0.0112848481250833
+     },
+     {
+      "key": [
+       "Rice",
+       "field operations"
+      ],
+      "value": 2375052.982983,
+      "share": 0.008716825509247073
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 2007884.190756499,
+      "share": 0.007369257131947292
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 1735568.5964108936,
+      "share": 0.0063698152094449085
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 1438581.5280314507,
+      "share": 0.005279825018861879
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 1133364.9434462655,
+      "share": 0.004159631183431787
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 1013754.4900215159,
+      "share": 0.0037206416286489036
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 944478.3860714145,
+      "share": 0.0034663872122547667
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 812017.8841320109,
+      "share": 0.0029802359177169605
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 662004.2576407737,
+      "share": 0.0024296618397900266
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 616765.4190273352,
+      "share": 0.0022636280438032724
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 545910.9546024936,
+      "share": 0.002003580791229236
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 474303.7974522723,
+      "share": 0.001740771035588437
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 441891.6902807085,
+      "share": 0.001621813401958434
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 393401.8397726882,
+      "share": 0.0014438478707149934
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 356492.010439253,
+      "share": 0.0013083828751208522
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 256900.16217605668,
+      "share": 0.0009428648131349874
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 255414.54206852615,
+      "share": 0.0009374123489823317
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 184060.33054900324,
+      "share": 0.000675530944389666
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 69846.96299552383,
+      "share": 0.00025634956068143277
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 45611.62228276096,
+      "share": 0.00016740197186386672
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 32679.19413958125,
+      "share": 0.00011993788565498212
+     }
+    ],
+    "crop_by_branch": {
+     "Corn": {
+      "pumping": 32450587.490257554,
+      "field operations": 81435366.056204
+     },
+     "Rice": {
+      "pumping": 18954554.052265376,
+      "field operations": 2375052.982983
+     },
+     "Sorghum": {
+      "pumping": 1305955.2865281384,
+      "field operations": 5742842.370875999
+     },
+     "Soybeans": {
+      "pumping": 17659272.33486979,
+      "field operations": 72504260.43224701
+     },
+     "Wheat": {
+      "pumping": 7355584.127744579,
+      "field operations": 32684177.277269
+     }
+    }
+   },
+   "carbon": {
+    "total": 63899613.68359671,
+    "paths_defined": 50,
+    "paths_nonzero": 50,
+    "paths_for_share": {
+     "50": 2,
+     "80": 8,
+     "90": 14,
+     "99": 31
+    },
+    "share_top": {
+     "1": 0.43398963299648213,
+     "3": 0.6077243129787299,
+     "5": 0.7361788316099328,
+     "10": 0.8552084004955672
+    },
+    "ranked": [
+     {
+      "key": [
+       "Corn",
+       "fertilizer",
+       "N"
+      ],
+      "value": 27731769.89116112,
+      "share": 0.43398963299648213
+     },
+     {
+      "key": [
+       "Corn",
+       "field operations"
+      ],
+      "value": 5813635.878705255,
+      "share": 0.09098076723111143
+     },
+     {
+      "key": [
+       "Wheat",
+       "fertilizer",
+       "N"
+      ],
+      "value": 5287943.055603679,
+      "share": 0.08275391275113633
+     },
+     {
+      "key": [
+       "Soybeans",
+       "field operations"
+      ],
+      "value": 5176048.076175974,
+      "share": 0.0810028070248676
+     },
+     {
+      "key": [
+       "Corn",
+       "fertilizer",
+       "P"
+      ],
+      "value": 3032146.0402702703,
+      "share": 0.04745171160633534
+     },
+     {
+      "key": [
+       "Wheat",
+       "field operations"
+      ],
+      "value": 2333309.407045002,
+      "share": 0.036515234952726676
+     },
+     {
+      "key": [
+       "Soybeans",
+       "fertilizer",
+       "P"
+      ],
+      "value": 1507369.8947960103,
+      "share": 0.023589655835164435
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 1423799.9295976,
+      "share": 0.02228182374697353
+     },
+     {
+      "key": [
+       "Soybeans",
+       "fertilizer",
+       "N"
+      ],
+      "value": 1222119.48836448,
+      "share": 0.019125616226975766
+     },
+     {
+      "key": [
+       "Corn",
+       "fertilizer",
+       "K"
+      ],
+      "value": 1119344.74891401,
+      "share": 0.017517238123794014
+     },
+     {
+      "key": [
+       "Rice",
+       "fertilizer",
+       "N"
+      ],
+      "value": 1063314.89710704,
+      "share": 0.016640396331222225
+     },
+     {
+      "key": [
+       "Soybeans",
+       "fertilizer",
+       "K"
+      ],
+      "value": 861351.56114724,
+      "share": 0.013479761636936977
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 831648.8178610522,
+      "share": 0.013014927163394415
+     },
+     {
+      "key": [
+       "Sorghum",
+       "fertilizer",
+       "N"
+      ],
+      "value": 830020.1540155198,
+      "share": 0.012989439312190855
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 774817.1189406376,
+      "share": 0.012125536826829616
+     },
+     {
+      "key": [
+       "Wheat",
+       "fertilizer",
+       "P"
+      ],
+      "value": 591157.2202519199,
+      "share": 0.009251342632196107
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 496943.39000350644,
+      "share": 0.0077769388789133455
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 470281.7051718135,
+      "share": 0.007359695592221346
+     },
+     {
+      "key": [
+       "Sorghum",
+       "field operations"
+      ],
+      "value": 409979.0554147076,
+      "share": 0.0064159864478171465
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 322733.145166514,
+      "share": 0.005050627485238786
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 290267.1746564023,
+      "share": 0.004542549757713404
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 274693.94824198046,
+      "share": 0.0042988358208571695
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 270431.426294516,
+      "share": 0.004232129283810316
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 255922.41460125512,
+      "share": 0.00400506982512402
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 182169.08848815167,
+      "share": 0.0028508636905095284
+     },
+     {
+      "key": [
+       "Rice",
+       "field operations"
+      ],
+      "value": 169554.01448267937,
+      "share": 0.0026534434984574026
+     },
+     {
+      "key": [
+       "Rice",
+       "fertilizer",
+       "P"
+      ],
+      "value": 129555.53895815999,
+      "share": 0.0020274854805799464
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 112642.3031014396,
+      "share": 0.0017628010031358818
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 106598.8912271305,
+      "share": 0.0016682243456895088
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 106405.89590056693,
+      "share": 0.0016652040562786963
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 99134.52400740284,
+      "share": 0.0015514103809496282
+     },
+     {
+      "key": [
+       "Wheat",
+       "fertilizer",
+       "K"
+      ],
+      "value": 74967.09090839999,
+      "share": 0.001173201003680627
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 63581.77332733549,
+      "share": 0.000995025942444112
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 60170.525214182,
+      "share": 0.0009416414551756206
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 57300.011766339194,
+      "share": 0.0008967192204019278
+     },
+     {
+      "key": [
+       "Sorghum",
+       "fertilizer",
+       "P"
+      ],
+      "value": 54568.7677899,
+      "share": 0.0008539764897500158
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 41292.32040102306,
+      "share": 0.0006462061039286529
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 37138.4388536474,
+      "share": 0.0005811997399161271
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 35145.911391213376,
+      "share": 0.0005500175879816857
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 34600.540007433505,
+      "share": 0.0005414827729438308
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 32744.174249800497,
+      "share": 0.0005124314899920289
+     },
+     {
+      "key": [
+       "Rice",
+       "fertilizer",
+       "K"
+      ],
+      "value": 29862.716244209998,
+      "share": 0.000467337977848775
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 19999.201785642093,
+      "share": 0.0003129784459209645
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 18926.21756727779,
+      "share": 0.0002961867290934221
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 14412.099098076778,
+      "share": 0.00022554282048463186
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 13638.87049368114,
+      "share": 0.00021344214319064488
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 7331.290511290086,
+      "share": 0.00011473137455245772
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 2558.81201006289,
+      "share": 4.004424851037476e-05
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 2421.5282857429706,
+      "share": 3.789582043067323e-05
+     },
+     {
+      "key": [
+       "Sorghum",
+       "fertilizer",
+       "K"
+      ],
+      "value": 1844.6980184099993,
+      "share": 2.8868688119839774e-05
+     }
+    ],
+    "crop_by_branch": {
+     "Corn": {
+      "pumping": 2696946.4118025894,
+      "field operations": 5813635.878705255,
+      "fertilizer N": 27731769.89116112,
+      "fertilizer P": 3032146.0402702703,
+      "fertilizer K": 1119344.74891401
+     },
+     "Rice": {
+      "pumping": 1575300.1869048625,
+      "field operations": 169554.01448267937,
+      "fertilizer N": 1063314.89710704,
+      "fertilizer P": 129555.53895815999,
+      "fertilizer K": 29862.716244209998
+     },
+     "Sorghum": {
+      "pumping": 108537.06192635502,
+      "field operations": 409979.0554147076,
+      "fertilizer N": 830020.1540155198,
+      "fertilizer P": 54568.7677899,
+      "fertilizer K": 1844.6980184099993
+     },
+     "Soybeans": {
+      "pumping": 1467650.1981010456,
+      "field operations": 5176048.076175974,
+      "fertilizer N": 1222119.48836448,
+      "fertilizer P": 1507369.8947960103,
+      "fertilizer K": 861351.56114724
+     },
+     "Wheat": {
+      "pumping": 611317.629487865,
+      "field operations": 2333309.407045002,
+      "fertilizer N": 5287943.055603679,
+      "fertilizer P": 591157.2202519199,
+      "fertilizer K": 74967.09090839999
+     }
+    }
+   },
+   "water_by_crop_source": {
+    "Corn": {
+     "groundwater": 11529992011.1688,
+     "surface": 3214243297.2311997
+    },
+    "Rice": {
+     "groundwater": 6734727279.23646,
+     "surface": 1877455942.2935398
+    },
+    "Sorghum": {
+     "groundwater": 464017917.24521995,
+     "surface": 129355378.46477999
+    },
+    "Soybeans": {
+     "groundwater": 6274501779.212221,
+     "surface": 1749157784.9977803
+    },
+    "Wheat": {
+     "groundwater": 2613506650.8683996,
+     "surface": 728573465.3315998
+    }
+   },
+   "pumping_energy_by_source_carrier": {
+    "groundwater": {
+     "oil": 15201392.399587817,
+     "gas": 21217174.613930598,
+     "electricity": 32490736.70174822
+    },
+    "surface": {
+     "oil": 1944952.8965535762,
+     "gas": 2714646.404573192,
+     "electricity": 4157050.275272036
+    }
+   },
+   "pumping_carbon_by_source_carrier": {
+    "groundwater": {
+     "oil": 1126423.1768094574,
+     "gas": 1190283.4958415064,
+     "electricity": 3410299.0233321427
+    },
+    "surface": {
+     "oil": 144121.00963462,
+     "gas": 152291.66329655607,
+     "electricity": 436333.1193084346
+    }
+   }
+  },
+  "S1": {
+   "land": {
+    "total": 84650532.07231347,
+    "paths_defined": 35,
+    "paths_nonzero": 15,
+    "paths_for_share": {
+     "50": 2,
+     "80": 3,
+     "90": 3,
+     "99": 5
+    },
+    "share_top": {
+     "1": 0.396316941886921,
+     "3": 0.9604351562793202,
+     "5": 0.9999425511902357,
+     "10": 0.9999953800784902
+    },
+    "ranked": [
+     {
+      "key": [
+       "Corn",
+       "cropland"
+      ],
+      "value": 33548440.0,
+      "share": 0.396316941886921
+     },
+     {
+      "key": [
+       "Soybeans",
+       "cropland"
+      ],
+      "value": 33265162.0,
+      "share": 0.39297050101921316
+     },
+     {
+      "key": [
+       "Wheat",
+       "cropland"
+      ],
+      "value": 14487745.0,
+      "share": 0.17114771337318607
+     },
+     {
+      "key": [
+       "Sorghum",
+       "cropland"
+      ],
+      "value": 2306708.0,
+      "share": 0.02724977555993947
+     },
+     {
+      "key": [
+       "Rice",
+       "cropland"
+      ],
+      "value": 1037613.9999999999,
+      "share": 0.01225761935097595
+     },
+     {
+      "key": [
+       "Corn",
+       "land for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 1809.9051043753793,
+      "share": 2.1380906416858097e-05
+     },
+     {
+      "key": [
+       "Soybeans",
+       "land for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 1026.4542150128316,
+      "share": 1.2125785743862471e-05
+     },
+     {
+      "key": [
+       "Rice",
+       "land for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 990.9970548809516,
+      "share": 1.1706920566481301e-05
+     },
+     {
+      "key": [
+       "Wheat",
+       "land for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 413.0675372434585,
+      "share": 4.8796803414134704e-06
+     },
+     {
+      "key": [
+       "Corn",
+       "land for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 231.56958801599285,
+      "share": 2.735595185842098e-06
+     },
+     {
+      "key": [
+       "Soybeans",
+       "land for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 131.33041014867598,
+      "share": 1.5514422288153583e-06
+     },
+     {
+      "key": [
+       "Rice",
+       "land for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 126.7938187306468,
+      "share": 1.497850227596113e-06
+     },
+     {
+      "key": [
+       "Sorghum",
+       "land for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 71.01792800420708,
+      "share": 8.389543014749084e-07
+     },
+     {
+      "key": [
+       "Wheat",
+       "land for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 52.850218053426524,
+      "share": 6.243341507679923e-07
+     },
+     {
+      "key": [
+       "Sorghum",
+       "land for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 9.086439001651003,
+      "share": 1.0734060116584774e-07
+     }
+    ],
+    "crop_by_branch": {
+     "Corn": {
+      "cropland": 33548440.0,
+      "land for energy": 2041.4746923913722
+     },
+     "Rice": {
+      "cropland": 1037613.9999999999,
+      "land for energy": 1117.7908736115985
+     },
+     "Sorghum": {
+      "cropland": 2306708.0,
+      "land for energy": 80.10436700585808
+     },
+     "Soybeans": {
+      "cropland": 33265162.0,
+      "land for energy": 1157.7846251615076
+     },
+     "Wheat": {
+      "cropland": 14487745.0,
+      "land for energy": 465.91775529688505
+     }
+    }
+   },
+   "water": {
+    "total": 33676119781.008423,
+    "paths_defined": 35,
+    "paths_nonzero": 35,
+    "paths_for_share": {
+     "50": 2,
+     "80": 3,
+     "90": 4,
+     "99": 5
+    },
+    "share_top": {
+     "1": 0.4196030605630796,
+     "3": 0.8873230119228779,
+     "5": 0.999551958236681,
+     "10": 0.9999109235799748
+    },
+    "ranked": [
+     {
+      "key": [
+       "Corn",
+       "irrigation"
+      ],
+      "value": 14130602928.0,
+      "share": 0.4196030605630796
+     },
+     {
+      "key": [
+       "Soybeans",
+       "irrigation"
+      ],
+      "value": 8013910177.42,
+      "share": 0.2379701173868442
+     },
+     {
+      "key": [
+       "Rice",
+       "irrigation"
+      ],
+      "value": 7737082928.539999,
+      "share": 0.22974983397295407
+     },
+     {
+      "key": [
+       "Wheat",
+       "irrigation"
+      ],
+      "value": 3224972037.0,
+      "share": 0.09576435937309845
+     },
+     {
+      "key": [
+       "Sorghum",
+       "irrigation"
+      ],
+      "value": 554463401.96,
+      "share": 0.016464586940704747
+     },
+     {
+      "key": [
+       "Corn",
+       "water for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 4845529.567361589,
+      "share": 0.0001438862196378757
+     },
+     {
+      "key": [
+       "Soybeans",
+       "water for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 2748052.5008542337,
+      "share": 8.16024090282513e-05
+     },
+     {
+      "key": [
+       "Rice",
+       "water for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 2653125.580443679,
+      "share": 7.878358901490496e-05
+     },
+     {
+      "key": [
+       "Wheat",
+       "water for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 1105876.1921781339,
+      "share": 3.28385870869182e-05
+     },
+     {
+      "key": [
+       "Corn",
+       "water for energy",
+       "groundwater",
+       "oil"
+      ],
+      "value": 735976.0571535997,
+      "share": 2.185453852580284e-05
+     },
+     {
+      "key": [
+       "Corn",
+       "water for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 619964.7058404633,
+      "share": 1.8409624085910608e-05
+     },
+     {
+      "key": [
+       "Soybeans",
+       "water for energy",
+       "groundwater",
+       "oil"
+      ],
+      "value": 417395.2127034586,
+      "share": 1.2394397437048189e-05
+     },
+     {
+      "key": [
+       "Rice",
+       "water for energy",
+       "groundwater",
+       "oil"
+      ],
+      "value": 402976.98666020395,
+      "share": 1.1966253513787e-05
+     },
+     {
+      "key": [
+       "Soybeans",
+       "water for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 351601.51984252874,
+      "share": 1.0440677908528336e-05
+     },
+     {
+      "key": [
+       "Rice",
+       "water for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 339456.0279059857,
+      "share": 1.0080021989273871e-05
+     },
+     {
+      "key": [
+       "Sorghum",
+       "water for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 190131.22241892447,
+      "share": 5.645876771294435e-06
+     },
+     {
+      "key": [
+       "Wheat",
+       "water for energy",
+       "groundwater",
+       "oil"
+      ],
+      "value": 167968.92647225567,
+      "share": 4.987775538409309e-06
+     },
+     {
+      "key": [
+       "Wheat",
+       "water for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 141492.11116113423,
+      "share": 4.2015562387008855e-06
+     },
+     {
+      "key": [
+       "Corn",
+       "water for energy",
+       "surface",
+       "oil"
+      ],
+      "value": 94164.97689999681,
+      "share": 2.7961943808354353e-06
+     },
+     {
+      "key": [
+       "Soybeans",
+       "water for energy",
+       "surface",
+       "oil"
+      ],
+      "value": 53403.92554942534,
+      "share": 1.5858099417838029e-06
+     },
+     {
+      "key": [
+       "Rice",
+       "water for energy",
+       "surface",
+       "oil"
+      ],
+      "value": 51559.175425959475,
+      "share": 1.531030764863717e-06
+     },
+     {
+      "key": [
+       "Corn",
+       "water for energy",
+       "groundwater",
+       "gas"
+      ],
+      "value": 33958.03001544898,
+      "share": 1.0083712208019743e-06
+     },
+     {
+      "key": [
+       "Sorghum",
+       "water for energy",
+       "groundwater",
+       "oil"
+      ],
+      "value": 28878.58292315977,
+      "share": 8.575389062324748e-07
+     },
+     {
+      "key": [
+       "Sorghum",
+       "water for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 24326.473657701667,
+      "share": 7.223656946196198e-07
+     },
+     {
+      "key": [
+       "Wheat",
+       "water for energy",
+       "surface",
+       "oil"
+      ],
+      "value": 21490.903036097305,
+      "share": 6.381644671610015e-07
+     },
+     {
+      "key": [
+       "Soybeans",
+       "water for energy",
+       "groundwater",
+       "gas"
+      ],
+      "value": 19258.668843259173,
+      "share": 5.718790932119222e-07
+     },
+     {
+      "key": [
+       "Rice",
+       "water for energy",
+       "groundwater",
+       "gas"
+      ],
+      "value": 18593.410037639915,
+      "share": 5.521244774799034e-07
+     },
+     {
+      "key": [
+       "Wheat",
+       "water for energy",
+       "groundwater",
+       "gas"
+      ],
+      "value": 7750.107889198883,
+      "share": 2.3013660539268957e-07
+     },
+     {
+      "key": [
+       "Corn",
+       "water for energy",
+       "surface",
+       "gas"
+      ],
+      "value": 4344.784155535094,
+      "share": 1.2901676867135167e-07
+     },
+     {
+      "key": [
+       "Sorghum",
+       "water for energy",
+       "surface",
+       "oil"
+      ],
+      "value": 3694.8907066095608,
+      "share": 1.0971842155916332e-07
+     },
+     {
+      "key": [
+       "Soybeans",
+       "water for energy",
+       "surface",
+       "gas"
+      ],
+      "value": 2464.063999260928,
+      "share": 7.316947484699623e-08
+     },
+     {
+      "key": [
+       "Rice",
+       "water for energy",
+       "surface",
+       "gas"
+      ],
+      "value": 2378.9469910990947,
+      "share": 7.064195657246406e-08
+     },
+     {
+      "key": [
+       "Sorghum",
+       "water for energy",
+       "groundwater",
+       "gas"
+      ],
+      "value": 1332.4615334648397,
+      "share": 3.9566955520103556e-08
+     },
+     {
+      "key": [
+       "Wheat",
+       "water for energy",
+       "surface",
+       "gas"
+      ],
+      "value": 991.5930324980496,
+      "share": 2.944499066241166e-08
+     },
+     {
+      "key": [
+       "Sorghum",
+       "water for energy",
+       "surface",
+       "gas"
+      ],
+      "value": 170.48273282708823,
+      "share": 5.062422094223326e-09
+     }
+    ],
+    "crop_by_branch": {
+     "Corn": {
+      "irrigation": 14130602928.0,
+      "water for energy": 6333938.121426633
+     },
+     "Rice": {
+      "irrigation": 7737082928.539999,
+      "water for energy": 3468090.127464567
+     },
+     "Sorghum": {
+      "irrigation": 554463401.96,
+      "water for energy": 248534.11397268737
+     },
+     "Soybeans": {
+      "irrigation": 8013910177.42,
+      "water for energy": 3592175.891792166
+     },
+     "Wheat": {
+      "irrigation": 3224972037.0,
+      "water for energy": 1445569.8337693182
+     }
+    }
+   },
+   "groundwater": {
+    "total": 26322926611.82344,
+    "paths_defined": 5,
+    "paths_nonzero": 5,
+    "paths_for_share": {
+     "50": 2,
+     "80": 3,
+     "90": 4,
+     "99": 5
+    },
+    "share_top": {
+     "1": 0.4197911445276995,
+     "3": 0.8877207478920983,
+     "5": 1.0,
+     "10": 1.0
+    },
+    "ranked": [
+     {
+      "key": [
+       "Corn",
+       "groundwater"
+      ],
+      "value": 11050131489.696001,
+      "share": 0.4197911445276995
+     },
+     {
+      "key": [
+       "Soybeans",
+       "groundwater"
+      ],
+      "value": 6266877758.74244,
+      "share": 0.23807678572972785
+     },
+     {
+      "key": [
+       "Rice",
+       "groundwater"
+      ],
+      "value": 6050398850.118279,
+      "share": 0.22985281763467091
+     },
+     {
+      "key": [
+       "Wheat",
+       "groundwater"
+      ],
+      "value": 2521928132.934,
+      "share": 0.09580728503802569
+     },
+     {
+      "key": [
+       "Sorghum",
+       "groundwater"
+      ],
+      "value": 433590380.33272004,
+      "share": 0.016471967069876064
+     }
+    ],
+    "crop_by_branch": {
+     "Corn": {
+      "irrigation": 11050131489.696001
+     },
+     "Rice": {
+      "irrigation": 6050398850.118279
+     },
+     "Sorghum": {
+      "irrigation": 433590380.33272004
+     },
+     "Soybeans": {
+      "irrigation": 6266877758.74244
+     },
+     "Wheat": {
+      "irrigation": 2521928132.934
+     }
+    }
+   },
+   "energy": {
+    "total": 263585765.97645864,
+    "paths_defined": 35,
+    "paths_nonzero": 35,
+    "paths_for_share": {
+     "50": 2,
+     "80": 7,
+     "90": 11,
+     "99": 25
+    },
+    "share_top": {
+     "1": 0.29609395321692167,
+     "3": 0.6904819799024879,
+     "5": 0.7720108183818511,
+     "10": 0.8886881666288975
+    },
+    "ranked": [
+     {
+      "key": [
+       "Corn",
+       "field operations"
+      ],
+      "value": 78046151.45968,
+      "share": 0.29609395321692167
+     },
+     {
+      "key": [
+       "Soybeans",
+       "field operations"
+      ],
+      "value": 72416161.968794,
+      "share": 0.27473472135540744
+     },
+     {
+      "key": [
+       "Wheat",
+       "field operations"
+      ],
+      "value": 31538908.137065,
+      "share": 0.11965330533015885
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 13000333.83589168,
+      "share": 0.04932107690918623
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 8489507.503862245,
+      "share": 0.03220776157017697
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 7372898.960374065,
+      "share": 0.02797153682810229
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 7118214.381899334,
+      "share": 0.02700530643424454
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 6082446.753335535,
+      "share": 0.023075778507245986
+     },
+     {
+      "key": [
+       "Sorghum",
+       "field operations"
+      ],
+      "value": 5366260.903376,
+      "share": 0.020358690020671567
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 4814667.210814793,
+      "share": 0.018266036456781966
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 4648352.509409979,
+      "share": 0.01763506649226701
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 3449547.212425278,
+      "share": 0.013087001111939268
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 3330388.3195058177,
+      "share": 0.012634932342299779
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 2967015.1589454957,
+      "share": 0.011256355774577318
+     },
+     {
+      "key": [
+       "Rice",
+       "field operations"
+      ],
+      "value": 2133719.3387939995,
+      "share": 0.008094971786088655
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 1937526.9722997206,
+      "share": 0.007350650992560672
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 1663336.9026752168,
+      "share": 0.0063104200506175
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 1388172.9460516998,
+      "share": 0.005266494345433206
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 1086196.0388837736,
+      "share": 0.004120844822025723
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 943330.7694474891,
+      "share": 0.0035788380527791465
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 910744.971015933,
+      "share": 0.0034552130220008672
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 778222.9495867505,
+      "share": 0.0029524467935656854
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 616015.999815232,
+      "share": 0.002337060946873169
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 594736.7477747736,
+      "share": 0.0022563310487254866
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 510113.3590684247,
+      "share": 0.0019352841652078585
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 441354.75660682097,
+      "share": 0.0016744256085749305
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 426108.8878178469,
+      "share": 0.0016165853502723038
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 379616.8519185047,
+      "share": 0.0014402023967880306
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 333115.3833662099,
+      "share": 0.0012637836574072104
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 247898.25812451242,
+      "share": 0.0009404842374783344
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 238665.97457156837,
+      "share": 0.0009054585086847372
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 177610.76889336616,
+      "share": 0.0006738253419542728
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 65266.814329305045,
+      "share": 0.0002476113005856855
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 42620.68320677205,
+      "share": 0.00016169569342594392
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 30536.286831483972,
+      "share": 0.00011584952896967596
+     }
+    ],
+    "crop_by_branch": {
+     "Corn": {
+      "pumping": 31100043.9842352,
+      "field operations": 78046151.45968
+     },
+     "Rice": {
+      "pumping": 17028545.817423686,
+      "field operations": 2133719.3387939995
+     },
+     "Sorghum": {
+      "pumping": 1220318.501373764,
+      "field operations": 5366260.903376
+     },
+     "Soybeans": {
+      "pumping": 17637814.90948368,
+      "field operations": 72416161.968794
+     },
+     "Wheat": {
+      "pumping": 7097840.956233299,
+      "field operations": 31538908.137065
+     }
+    }
+   },
+   "carbon": {
+    "total": 61500563.397741,
+    "paths_defined": 50,
+    "paths_nonzero": 50,
+    "paths_for_share": {
+     "50": 2,
+     "80": 8,
+     "90": 14,
+     "99": 31
+    },
+    "share_top": {
+     "1": 0.43215240385532194,
+     "3": 0.6068083658905682,
+     "5": 0.7370283729700378,
+     "10": 0.8575967787087279
+    },
+    "ranked": [
+     {
+      "key": [
+       "Corn",
+       "fertilizer",
+       "N"
+      ],
+      "value": 26577616.310790397,
+      "share": 0.43215240385532194
+     },
+     {
+      "key": [
+       "Corn",
+       "field operations"
+      ],
+      "value": 5571681.301312127,
+      "share": 0.0905956139828921
+     },
+     {
+      "key": [
+       "Soybeans",
+       "field operations"
+      ],
+      "value": 5169758.764629984,
+      "share": 0.08406034805235421
+     },
+     {
+      "key": [
+       "Wheat",
+       "fertilizer",
+       "N"
+      ],
+      "value": 5102651.0121368,
+      "share": 0.08296917508115426
+     },
+     {
+      "key": [
+       "Corn",
+       "fertilizer",
+       "P"
+      ],
+      "value": 2905952.7889084,
+      "share": 0.04725083199831532
+     },
+     {
+      "key": [
+       "Wheat",
+       "field operations"
+      ],
+      "value": 2251549.134000136,
+      "share": 0.03661021964040802
+     },
+     {
+      "key": [
+       "Soybeans",
+       "fertilizer",
+       "P"
+      ],
+      "value": 1505538.32006102,
+      "share": 0.024480073626712836
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 1364543.5679255524,
+      "share": 0.02218749703316822
+     },
+     {
+      "key": [
+       "Soybeans",
+       "fertilizer",
+       "N"
+      ],
+      "value": 1220634.5156409598,
+      "share": 0.019847533879434272
+     },
+     {
+      "key": [
+       "Corn",
+       "fertilizer",
+       "K"
+      ],
+      "value": 1072759.3432691998,
+      "share": 0.017443081558966723
+     },
+     {
+      "key": [
+       "Rice",
+       "fertilizer",
+       "N"
+      ],
+      "value": 955269.4510147199,
+      "share": 0.0155326943078022
+     },
+     {
+      "key": [
+       "Soybeans",
+       "fertilizer",
+       "K"
+      ],
+      "value": 860304.95025048,
+      "share": 0.013988570229619721
+     },
+     {
+      "key": [
+       "Sorghum",
+       "fertilizer",
+       "N"
+      ],
+      "value": 775592.36591552,
+      "share": 0.01261114245246099
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 773875.6542980246,
+      "share": 0.012583228698136611
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 747143.4020501585,
+      "share": 0.012148561911834487
+     },
+     {
+      "key": [
+       "Wheat",
+       "fertilizer",
+       "P"
+      ],
+      "value": 570442.7896692,
+      "share": 0.009275407543504767
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 476261.3709666719,
+      "share": 0.007744016390330591
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 450709.3044221631,
+      "share": 0.00732853943966826
+     },
+     {
+      "key": [
+       "Sorghum",
+       "field operations"
+      ],
+      "value": 383095.0658566268,
+      "share": 0.006229130998021043
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 311424.42203285126,
+      "share": 0.0050637653515266876
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 270102.83052670985,
+      "share": 0.0043918757098188
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 260772.5757778998,
+      "share": 0.004240165640295229
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 255611.4484407131,
+      "share": 0.004156245639370876
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 246781.7744753811,
+      "share": 0.0040126750202169
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 174587.49140521602,
+      "share": 0.002838794992431384
+     },
+     {
+      "key": [
+       "Rice",
+       "field operations"
+      ],
+      "value": 152325.3090621433,
+      "share": 0.0024768116037736723
+     },
+     {
+      "key": [
+       "Rice",
+       "fertilizer",
+       "P"
+      ],
+      "value": 116391.15459888,
+      "share": 0.0018925217618925947
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 108695.26314601432,
+      "share": 0.0017673864618613696
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 102863.61530243096,
+      "share": 0.0016725637883539988
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 99014.0676481747,
+      "share": 0.00160997009097012
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 95593.79073707425,
+      "share": 0.001554356341727197
+     },
+     {
+      "key": [
+       "Wheat",
+       "fertilizer",
+       "K"
+      ],
+      "value": 72340.208334,
+      "share": 0.0011762527745665685
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 60935.5977813797,
+      "share": 0.0009908136513692158
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 57666.32056437821,
+      "share": 0.0009376551592126777
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 53542.61758324868,
+      "share": 0.00087060369247309
+     },
+     {
+      "key": [
+       "Sorghum",
+       "fertilizer",
+       "P"
+      ],
+      "value": 50990.4723524,
+      "share": 0.0008291057761964007
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 39845.417825457946,
+      "share": 0.0006478870375181234
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 34558.49758963451,
+      "share": 0.0005619216423455381
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 33364.7315501648,
+      "share": 0.0005425109902552589
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 32704.387464565432,
+      "share": 0.0005317737864132593
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 31574.668587302454,
+      "share": 0.0005134045420543616
+     },
+     {
+      "key": [
+       "Rice",
+       "fertilizer",
+       "K"
+      ],
+      "value": 26828.308932779993,
+      "share": 0.00043622866930948206
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 18687.773006844374,
+      "share": 0.0003038634440791286
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 17685.148715753217,
+      "share": 0.000287560759425544
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 13907.092280785146,
+      "share": 0.00022612951024276264
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 13160.957974998431,
+      "share": 0.0002139973562499405
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 6850.548056401966,
+      "share": 0.0001113900048703228
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 2391.020327899912,
+      "share": 3.887802315625189e-05
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 2262.7388542129625,
+      "share": 3.679216464374822e-05
+     },
+     {
+      "key": [
+       "Sorghum",
+       "fertilizer",
+       "K"
+      ],
+      "value": 1723.73368716,
+      "share": 2.8027933272938363e-05
+     }
+    ],
+    "crop_by_branch": {
+     "Corn": {
+      "pumping": 2584703.653065361,
+      "field operations": 5571681.301312127,
+      "fertilizer N": 26577616.310790397,
+      "fertilizer P": 2905952.7889084,
+      "fertilizer K": 1072759.3432691998
+     },
+     "Rice": {
+      "pumping": 1415230.943177981,
+      "field operations": 152325.3090621433,
+      "fertilizer N": 955269.4510147199,
+      "fertilizer P": 116391.15459888,
+      "fertilizer K": 26828.308932779993
+     },
+     "Sorghum": {
+      "pumping": 101419.8465443611,
+      "field operations": 383095.0658566268,
+      "fertilizer N": 775592.36591552,
+      "fertilizer P": 50990.4723524,
+      "fertilizer K": 1723.73368716
+     },
+     "Soybeans": {
+      "pumping": 1465866.8859678223,
+      "field operations": 5169758.764629984,
+      "fertilizer N": 1220634.5156409598,
+      "fertilizer P": 1505538.32006102,
+      "fertilizer K": 860304.95025048
+     },
+     "Wheat": {
+      "pumping": 589896.7685625382,
+      "field operations": 2251549.134000136,
+      "fertilizer N": 5102651.0121368,
+      "fertilizer P": 570442.7896692,
+      "fertilizer K": 72340.208334
+     }
+    }
+   },
+   "water_by_crop_source": {
+    "Corn": {
+     "groundwater": 11050131489.696001,
+     "surface": 3080471438.304
+    },
+    "Rice": {
+     "groundwater": 6050398850.118279,
+     "surface": 1686684078.4217198
+    },
+    "Sorghum": {
+     "groundwater": 433590380.33272004,
+     "surface": 120873021.62728001
+    },
+    "Soybeans": {
+     "groundwater": 6266877758.74244,
+     "surface": 1747032418.67756
+    },
+    "Wheat": {
+     "groundwater": 2521928132.934,
+     "surface": 703043904.066
+    }
+   },
+   "pumping_energy_by_source_carrier": {
+    "groundwater": {
+     "oil": 14489221.2058899,
+     "gas": 20223169.579752948,
+     "electricity": 30968575.696179
+    },
+    "surface": {
+     "oil": 1853833.6497362684,
+     "gas": 2587467.727805064,
+     "electricity": 3962296.309386449
+    }
+   },
+   "pumping_carbon_by_source_carrier": {
+    "groundwater": {
+     "oil": 1073651.2913564416,
+     "gas": 1134519.8134241402,
+     "electricity": 3250529.6638898356
+    },
+    "surface": {
+     "oil": 137369.0734454575,
+     "gas": 145156.93952986406,
+     "electricity": 415891.31567232485
+    }
+   }
+  },
+  "S2": {
+   "land": {
+    "total": 84649802.64476243,
+    "paths_defined": 35,
+    "paths_nonzero": 15,
+    "paths_for_share": {
+     "50": 2,
+     "80": 3,
+     "90": 3,
+     "99": 5
+    },
+    "share_top": {
+     "1": 0.39632035695095336,
+     "3": 0.9604434323513499,
+     "5": 0.9999511676975814,
+     "10": 0.9999960729690643
+    },
+    "ranked": [
+     {
+      "key": [
+       "Corn",
+       "cropland"
+      ],
+      "value": 33548440.0,
+      "share": 0.39632035695095336
+     },
+     {
+      "key": [
+       "Soybeans",
+       "cropland"
+      ],
+      "value": 33265162.0,
+      "share": 0.39297388724695664
+     },
+     {
+      "key": [
+       "Wheat",
+       "cropland"
+      ],
+      "value": 14487745.0,
+      "share": 0.1711491881534399
+     },
+     {
+      "key": [
+       "Sorghum",
+       "cropland"
+      ],
+      "value": 2306708.0,
+      "share": 0.027250010371320386
+     },
+     {
+      "key": [
+       "Rice",
+       "cropland"
+      ],
+      "value": 1037613.9999999999,
+      "share": 0.012257724974911097
+     },
+     {
+      "key": [
+       "Corn",
+       "land for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 1538.4193387190721,
+      "share": 1.8173927057752678e-05
+     },
+     {
+      "key": [
+       "Soybeans",
+       "land for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 872.5137775531429,
+      "share": 1.0307333866030321e-05
+     },
+     {
+      "key": [
+       "Rice",
+       "land for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 842.347696001542,
+      "share": 9.950970583316073e-06
+     },
+     {
+      "key": [
+       "Wheat",
+       "land for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 351.10740665693976,
+      "share": 4.1477640311860076e-06
+     },
+     {
+      "key": [
+       "Corn",
+       "land for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 196.8341498135939,
+      "share": 2.3252759447014813e-06
+     },
+     {
+      "key": [
+       "Soybeans",
+       "land for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 111.63439205614488,
+      "share": 1.3187791178276549e-06
+     },
+     {
+      "key": [
+       "Rice",
+       "land for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 107.77477142737614,
+      "share": 1.2731839657046682e-06
+     },
+     {
+      "key": [
+       "Sorghum",
+       "land for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 60.36686379256808,
+      "share": 7.131364977411815e-07
+     },
+     {
+      "key": [
+       "Wheat",
+       "land for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 44.922685345412546,
+      "share": 5.306886010583283e-07
+     },
+     {
+      "key": [
+       "Sorghum",
+       "land for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 7.7236810617686595,
+      "share": 9.124275332550406e-08
+     }
+    ],
+    "crop_by_branch": {
+     "Corn": {
+      "cropland": 33548440.0,
+      "land for energy": 1735.253488532666
+     },
+     "Rice": {
+      "cropland": 1037613.9999999999,
+      "land for energy": 950.1224674289181
+     },
+     "Sorghum": {
+      "cropland": 2306708.0,
+      "land for energy": 68.09054485433674
+     },
+     "Soybeans": {
+      "cropland": 33265162.0,
+      "land for energy": 984.1481696092877
+     },
+     "Wheat": {
+      "cropland": 14487745.0,
+      "land for energy": 396.0300920023523
+     }
+    }
+   },
+   "water": {
+    "total": 28624932384.030228,
+    "paths_defined": 35,
+    "paths_nonzero": 35,
+    "paths_for_share": {
+     "50": 2,
+     "80": 3,
+     "90": 4,
+     "99": 5
+    },
+    "share_top": {
+     "1": 0.41959968071403764,
+     "3": 0.8873234727013836,
+     "5": 0.999551958236681,
+     "10": 0.9999109232974343
+    },
+    "ranked": [
+     {
+      "key": [
+       "Corn",
+       "irrigation"
+      ],
+      "value": 12011012488.8,
+      "share": 0.41959968071403764
+     },
+     {
+      "key": [
+       "Soybeans",
+       "irrigation"
+      ],
+      "value": 6812039874.36,
+      "share": 0.237975754247036
+     },
+     {
+      "key": [
+       "Rice",
+       "irrigation"
+      ],
+      "value": 6576522045.679999,
+      "share": 0.22974803774031002
+     },
+     {
+      "key": [
+       "Wheat",
+       "irrigation"
+      ],
+      "value": 2741226231.4500003,
+      "share": 0.09576358800341911
+     },
+     {
+      "key": [
+       "Sorghum",
+       "irrigation"
+      ],
+      "value": 471306578.56,
+      "share": 0.01646489753187821
+     },
+     {
+      "key": [
+       "Corn",
+       "water for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 4118700.13225735,
+      "share": 0.00014388506065276022
+     },
+     {
+      "key": [
+       "Soybeans",
+       "water for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 2335918.7710137814,
+      "share": 8.16043419657817e-05
+     },
+     {
+      "key": [
+       "Rice",
+       "water for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 2255157.27708995,
+      "share": 7.878297306819478e-05
+     },
+     {
+      "key": [
+       "Wheat",
+       "water for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 939994.7633514139,
+      "share": 3.2838322576294865e-05
+     },
+     {
+      "key": [
+       "Corn",
+       "water for energy",
+       "groundwater",
+       "oil"
+      ],
+      "value": 625579.6485805596,
+      "share": 2.1854362490287273e-05
+     },
+     {
+      "key": [
+       "Corn",
+       "water for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 526969.9999643938,
+      "share": 1.8409475798740714e-05
+     },
+     {
+      "key": [
+       "Soybeans",
+       "water for energy",
+       "groundwater",
+       "oil"
+      ],
+      "value": 354797.1925508043,
+      "share": 1.2394691026370587e-05
+     },
+     {
+      "key": [
+       "Rice",
+       "water for energy",
+       "groundwater",
+       "oil"
+      ],
+      "value": 342530.5197255552,
+      "share": 1.1966159959093983e-05
+     },
+     {
+      "key": [
+       "Soybeans",
+       "water for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 298870.77843739575,
+      "share": 1.0440925219587068e-05
+     },
+     {
+      "key": [
+       "Rice",
+       "water for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 288537.69200635224,
+      "share": 1.0079943181536619e-05
+     },
+     {
+      "key": [
+       "Sorghum",
+       "water for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 161615.88952296315,
+      "share": 5.645983276213019e-06
+     },
+     {
+      "key": [
+       "Wheat",
+       "water for energy",
+       "groundwater",
+       "oil"
+      ],
+      "value": 142773.58750141732,
+      "share": 4.987735362514614e-06
+     },
+     {
+      "key": [
+       "Wheat",
+       "water for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 120268.2944869641,
+      "share": 4.2015223957021975e-06
+     },
+     {
+      "key": [
+       "Corn",
+       "water for energy",
+       "surface",
+       "oil"
+      ],
+      "value": 80040.23036499727,
+      "share": 2.7961718578469553e-06
+     },
+     {
+      "key": [
+       "Soybeans",
+       "water for energy",
+       "surface",
+       "oil"
+      ],
+      "value": 45394.77760994279,
+      "share": 1.585847505277197e-06
+     },
+     {
+      "key": [
+       "Rice",
+       "water for energy",
+       "surface",
+       "oil"
+      ],
+      "value": 43825.30948390519,
+      "share": 1.5310187949423843e-06
+     },
+     {
+      "key": [
+       "Corn",
+       "water for energy",
+       "groundwater",
+       "gas"
+      ],
+      "value": 28864.32551313163,
+      "share": 1.0083630985006258e-06
+     },
+     {
+      "key": [
+       "Sorghum",
+       "water for energy",
+       "groundwater",
+       "oil"
+      ],
+      "value": 24547.456266838646,
+      "share": 8.575550830133526e-07
+     },
+     {
+      "key": [
+       "Sorghum",
+       "water for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 20678.059232606414,
+      "share": 7.223793214667172e-07
+     },
+     {
+      "key": [
+       "Wheat",
+       "water for energy",
+       "surface",
+       "oil"
+      ],
+      "value": 18267.26758068271,
+      "share": 6.381593268277542e-07
+     },
+     {
+      "key": [
+       "Soybeans",
+       "water for energy",
+       "groundwater",
+       "gas"
+      ],
+      "value": 16370.388135497129,
+      "share": 5.718926394610498e-07
+     },
+     {
+      "key": [
+       "Rice",
+       "water for energy",
+       "groundwater",
+       "gas"
+      ],
+      "value": 15804.402272314941,
+      "share": 5.521201608543248e-07
+     },
+     {
+      "key": [
+       "Wheat",
+       "water for energy",
+       "groundwater",
+       "gas"
+      ],
+      "value": 6587.591705819051,
+      "share": 2.301347516717367e-07
+     },
+     {
+      "key": [
+       "Corn",
+       "water for energy",
+       "surface",
+       "gas"
+      ],
+      "value": 3693.0665322048303,
+      "share": 1.2901572945776397e-07
+     },
+     {
+      "key": [
+       "Sorghum",
+       "water for energy",
+       "surface",
+       "oil"
+      ],
+      "value": 3140.7416448577833,
+      "share": 1.097204913088282e-07
+     },
+     {
+      "key": [
+       "Soybeans",
+       "water for energy",
+       "surface",
+       "gas"
+      ],
+      "value": 2094.5208823571156,
+      "share": 7.317120803141681e-08
+     },
+     {
+      "key": [
+       "Rice",
+       "water for energy",
+       "surface",
+       "gas"
+      ],
+      "value": 2022.1054209922463,
+      "share": 7.064140427875293e-08
+     },
+     {
+      "key": [
+       "Sorghum",
+       "water for energy",
+       "groundwater",
+       "gas"
+      ],
+      "value": 1132.6227920187046,
+      "share": 3.95677019188556e-08
+     },
+     {
+      "key": [
+       "Wheat",
+       "water for energy",
+       "surface",
+       "gas"
+      ],
+      "value": 842.8540776233423,
+      "share": 2.9444753486773937e-08
+     },
+     {
+      "key": [
+       "Sorghum",
+       "water for energy",
+       "surface",
+       "gas"
+      ],
+      "value": 144.9142237851257,
+      "share": 5.062517592739292e-09
+     }
+    ],
+    "crop_by_branch": {
+     "Corn": {
+      "irrigation": 12011012488.8,
+      "water for energy": 5383847.403212637
+     },
+     "Rice": {
+      "irrigation": 6576522045.679999,
+      "water for energy": 2947877.3059990704
+     },
+     "Sorghum": {
+      "irrigation": 471306578.56,
+      "water for energy": 211259.6836830698
+     },
+     "Soybeans": {
+      "irrigation": 6812039874.36,
+      "water for energy": 3053446.4286297783
+     },
+     "Wheat": {
+      "irrigation": 2741226231.4500003,
+      "water for energy": 1228734.3587039204
+     }
+    }
+   },
+   "groundwater": {
+    "total": 22374667845.1407,
+    "paths_defined": 5,
+    "paths_nonzero": 5,
+    "paths_for_share": {
+     "50": 2,
+     "80": 3,
+     "90": 4,
+     "99": 5
+    },
+    "share_top": {
+     "1": 0.41978776316366523,
+     "3": 0.8877212088771446,
+     "5": 1.0,
+     "10": 1.0
+    },
+    "ranked": [
+     {
+      "key": [
+       "Corn",
+       "groundwater"
+      ],
+      "value": 9392611766.2416,
+      "share": 0.41978776316366523
+     },
+     {
+      "key": [
+       "Soybeans",
+       "groundwater"
+      ],
+      "value": 5327015181.74952,
+      "share": 0.23808242511660052
+     },
+     {
+      "key": [
+       "Rice",
+       "groundwater"
+      ],
+      "value": 5142840239.72176,
+      "share": 0.22985102059687892
+     },
+     {
+      "key": [
+       "Wheat",
+       "groundwater"
+      ],
+      "value": 2143638912.9939003,
+      "share": 0.0958065133225856
+     },
+     {
+      "key": [
+       "Sorghum",
+       "groundwater"
+      ],
+      "value": 368561744.43392,
+      "share": 0.016472277800269726
+     }
+    ],
+    "crop_by_branch": {
+     "Corn": {
+      "irrigation": 9392611766.2416
+     },
+     "Rice": {
+      "irrigation": 5142840239.72176
+     },
+     "Sorghum": {
+      "irrigation": 368561744.43392
+     },
+     "Soybeans": {
+      "irrigation": 5327015181.74952
+     },
+     "Wheat": {
+      "irrigation": 2143638912.9939003
+     }
+    }
+   },
+   "energy": {
+    "total": 252473588.58567598,
+    "paths_defined": 35,
+    "paths_nonzero": 35,
+    "paths_for_share": {
+     "50": 2,
+     "80": 6,
+     "90": 11,
+     "99": 24
+    },
+    "share_top": {
+     "1": 0.30912600362233666,
+     "3": 0.7208723200913253,
+     "5": 0.7932219279893896,
+     "10": 0.8999522379984726
+    },
+    "ranked": [
+     {
+      "key": [
+       "Corn",
+       "field operations"
+      ],
+      "value": 78046151.45968,
+      "share": 0.30912600362233666
+     },
+     {
+      "key": [
+       "Soybeans",
+       "field operations"
+      ],
+      "value": 72416161.968794,
+      "share": 0.2868266830382531
+     },
+     {
+      "key": [
+       "Wheat",
+       "field operations"
+      ],
+      "value": 31538908.137065,
+      "share": 0.12491963343073562
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 11050283.760507926,
+      "share": 0.04376807816774091
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 7216081.378282907,
+      "share": 0.028581529730323282
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 6267163.044727911,
+      "share": 0.024823044183891627
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 6050483.656541486,
+      "share": 0.023964818222909984
+     },
+     {
+      "key": [
+       "Sorghum",
+       "field operations"
+      ],
+      "value": 5366260.903376,
+      "share": 0.02125474166797839
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 5170079.740335204,
+      "share": 0.020477705289085144
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 4092597.033874282,
+      "share": 0.016210000645217885
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 3951100.5680787354,
+      "share": 0.015649559980559884
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 2932208.202899209,
+      "share": 0.01161392056620677
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 2830830.741533514,
+      "share": 0.011212383669085776
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 2521962.885103672,
+      "share": 0.009989016669947054
+     },
+     {
+      "key": [
+       "Rice",
+       "field operations"
+      ],
+      "value": 2133719.3387939995,
+      "share": 0.008451257617665341
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 1646897.9264547627,
+      "share": 0.0065230503344150545
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 1413836.3672739342,
+      "share": 0.005599937701183164
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 1179947.004143945,
+      "share": 0.004673546293510754
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 923266.6330512075,
+      "share": 0.0036568840258627703
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 801856.6060664013,
+      "share": 0.0031760019357204732
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 774133.4085724619,
+      "share": 0.003066195608455744
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 661489.5071487378,
+      "share": 0.0026200344790689415
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 523630.2205892789,
+      "share": 0.002073999991534112
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 505526.3552480616,
+      "share": 0.0020022940145143662
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 433608.0273114804,
+      "share": 0.001717439157658018
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 375163.4513218412,
+      "share": 0.001485951276818529
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 362192.64036285284,
+      "share": 0.0014345763546666748
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 322674.324130729,
+      "share": 0.0012780517991537585
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 283155.69800467615,
+      "share": 0.001121526016209764
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 210713.51940583557,
+      "share": 0.000834596286234236
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 202871.5393953607,
+      "share": 0.0008035356907303475
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 150969.15355936124,
+      "share": 0.0005979601842912389
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 55478.285575419584,
+      "share": 0.0002197389670983079
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 36228.55594628143,
+      "share": 0.00014349443895984946
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 25956.542519485814,
+      "share": 0.00010280894197642997
+     }
+    ],
+    "crop_by_branch": {
+     "Corn": {
+      "pumping": 26435037.38659992,
+      "field operations": 78046151.45968
+     },
+     "Rice": {
+      "pumping": 14474267.370337114,
+      "field operations": 2133719.3387939995
+     },
+     "Sorghum": {
+      "pumping": 1037298.648752704,
+      "field operations": 5366260.903376
+     },
+     "Soybeans": {
+      "pumping": 14992618.559478922,
+      "field operations": 72416161.968794
+     },
+     "Wheat": {
+      "pumping": 6033164.812798305,
+      "field operations": 31538908.137065
+     }
+    }
+   },
+   "carbon": {
+    "total": 57113838.32841916,
+    "paths_defined": 50,
+    "paths_nonzero": 50,
+    "paths_for_share": {
+     "50": 2,
+     "80": 7,
+     "90": 13,
+     "99": 31
+    },
+    "share_top": {
+     "1": 0.4188104322842431,
+     "3": 0.60688114124581,
+     "5": 0.7381686143585903,
+     "10": 0.8622759603636688
+    },
+    "ranked": [
+     {
+      "key": [
+       "Corn",
+       "fertilizer",
+       "N"
+      ],
+      "value": 23919871.3197376,
+      "share": 0.4188104322842431
+     },
+     {
+      "key": [
+       "Corn",
+       "field operations"
+      ],
+      "value": 5571681.301312127,
+      "share": 0.09755396352935582
+     },
+     {
+      "key": [
+       "Soybeans",
+       "field operations"
+      ],
+      "value": 5169758.764629984,
+      "share": 0.09051674543221121
+     },
+     {
+      "key": [
+       "Wheat",
+       "fertilizer",
+       "N"
+      ],
+      "value": 4592378.725001601,
+      "share": 0.08040746094833007
+     },
+     {
+      "key": [
+       "Corn",
+       "fertilizer",
+       "P"
+      ],
+      "value": 2905952.7889084,
+      "share": 0.050880012164450046
+     },
+     {
+      "key": [
+       "Wheat",
+       "field operations"
+      ],
+      "value": 2251549.134000136,
+      "share": 0.03942212955559305
+     },
+     {
+      "key": [
+       "Soybeans",
+       "fertilizer",
+       "P"
+      ],
+      "value": 1505538.32006102,
+      "share": 0.02636030713614081
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 1159862.0327367194,
+      "share": 0.020307898517820087
+     },
+     {
+      "key": [
+       "Soybeans",
+       "fertilizer",
+       "N"
+      ],
+      "value": 1098538.0650361602,
+      "share": 0.01923418381932739
+     },
+     {
+      "key": [
+       "Corn",
+       "fertilizer",
+       "K"
+      ],
+      "value": 1072759.3432691998,
+      "share": 0.01878282697619725
+     },
+     {
+      "key": [
+       "Soybeans",
+       "fertilizer",
+       "K"
+      ],
+      "value": 860304.95025048,
+      "share": 0.015062986054334272
+     },
+     {
+      "key": [
+       "Rice",
+       "fertilizer",
+       "N"
+      ],
+      "value": 859744.0498828798,
+      "share": 0.015053165310640338
+     },
+     {
+      "key": [
+       "Sorghum",
+       "fertilizer",
+       "N"
+      ],
+      "value": 698031.9851968,
+      "share": 0.012221766311396159
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 657815.1861157672,
+      "share": 0.011517614738711168
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 635072.0420408405,
+      "share": 0.011119407496113535
+     },
+     {
+      "key": [
+       "Wheat",
+       "fertilizer",
+       "P"
+      ],
+      "value": 570442.7896692,
+      "share": 0.00998782092684803
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 404822.1653216711,
+      "share": 0.007087987380463562
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 383102.9087588386,
+      "share": 0.0067077072732513445
+     },
+     {
+      "key": [
+       "Sorghum",
+       "field operations"
+      ],
+      "value": 383095.0658566268,
+      "share": 0.006707569952727259
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 264710.7587279236,
+      "share": 0.00463479196067631
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 229594.6936003472,
+      "share": 0.0040199485854919975
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 221656.74186921705,
+      "share": 0.0038809638496827017
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 217276.6278348314,
+      "share": 0.003804272908177442
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 209764.55794763338,
+      "share": 0.0036727448913770003
+     },
+     {
+      "key": [
+       "Rice",
+       "field operations"
+      ],
+      "value": 152325.3090621433,
+      "share": 0.0026670473132314075
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 148399.3676944336,
+      "share": 0.0025983084316816415
+     },
+     {
+      "key": [
+       "Rice",
+       "fertilizer",
+       "P"
+      ],
+      "value": 116391.15459888,
+      "share": 0.002037880100608913
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 92390.97367411219,
+      "share": 0.0016176635361615952
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 87434.07300706631,
+      "share": 0.0015308737000706916
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 84164.62900250388,
+      "share": 0.0014736293596402288
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 81254.74135652327,
+      "share": 0.001422680452490126
+     },
+     {
+      "key": [
+       "Wheat",
+       "fertilizer",
+       "K"
+      ],
+      "value": 72340.208334,
+      "share": 0.0012665968607822385
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 51795.25811417274,
+      "share": 0.0009068775559495193
+     },
+     {
+      "key": [
+       "Sorghum",
+       "fertilizer",
+       "P"
+      ],
+      "value": 50990.4723524,
+      "share": 0.0008927866493439254
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 49016.37247972147,
+      "share": 0.0008582223488091416
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 45512.45007533956,
+      "share": 0.0007968725515107451
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 33868.60515163926,
+      "share": 0.000593001733780982
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 29375.655375058544,
+      "share": 0.0005143351635052266
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 28360.028529416253,
+      "share": 0.0004965526632326626
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 27799.611742948433,
+      "share": 0.00048674038650831986
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 26838.474650887394,
+      "share": 0.00046991194142055923
+     },
+     {
+      "key": [
+       "Rice",
+       "fertilizer",
+       "K"
+      ],
+      "value": 26828.308932779993,
+      "share": 0.00046973395096491967
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 15885.034658062332,
+      "share": 0.00027812934873540325
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 15032.78106919623,
+      "share": 0.00026320733309419513
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 11821.028438667376,
+      "share": 0.00020697310467374726
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 11186.814278748667,
+      "share": 0.00019586871774265332
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 5823.122598011606,
+      "share": 0.00010195642191875048
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 2032.421988586388,
+      "share": 3.5585456135856996e-05
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 1923.379800693899,
+      "share": 3.367624829614802e-05
+     },
+     {
+      "key": [
+       "Sorghum",
+       "fertilizer",
+       "K"
+      ],
+      "value": 1723.73368716,
+      "share": 3.01806661504361e-05
+     }
+    ],
+    "crop_by_branch": {
+     "Corn": {
+      "pumping": 2196998.105105557,
+      "field operations": 5571681.301312127,
+      "fertilizer N": 23919871.3197376,
+      "fertilizer P": 2905952.7889084,
+      "fertilizer K": 1072759.3432691998
+     },
+     "Rice": {
+      "pumping": 1202946.5863945177,
+      "field operations": 152325.3090621433,
+      "fertilizer N": 859744.0498828798,
+      "fertilizer P": 116391.15459888,
+      "fertilizer K": 26828.308932779993
+     },
+     "Sorghum": {
+      "pumping": 86209.19018989001,
+      "field operations": 383095.0658566268,
+      "fertilizer N": 698031.9851968,
+      "fertilizer P": 50990.4723524,
+      "fertilizer K": 1723.73368716
+     },
+     "Soybeans": {
+      "pumping": 1246026.4036714567,
+      "field operations": 5169758.764629984,
+      "fertilizer N": 1098538.0650361602,
+      "fertilizer P": 1505538.32006102,
+      "fertilizer K": 860304.95025048
+     },
+     "Wheat": {
+      "pumping": 501412.2532781574,
+      "field operations": 2251549.134000136,
+      "fertilizer N": 4592378.725001601,
+      "fertilizer P": 570442.7896692,
+      "fertilizer K": 72340.208334
+     }
+    }
+   },
+   "water_by_crop_source": {
+    "Corn": {
+     "groundwater": 9392611766.2416,
+     "surface": 2618400722.5583997
+    },
+    "Rice": {
+     "groundwater": 5142840239.72176,
+     "surface": 1433681805.9582398
+    },
+    "Sorghum": {
+     "groundwater": 368561744.43392,
+     "surface": 102744834.12608
+    },
+    "Soybeans": {
+     "groundwater": 5327015181.74952,
+     "surface": 1485024692.6104798
+    },
+    "Wheat": {
+     "groundwater": 2143638912.9939003,
+     "surface": 597587318.4561001
+    }
+   },
+   "pumping_energy_by_source_carrier": {
+    "groundwater": {
+     "oil": 12315937.228307232,
+     "gas": 17189832.604695365,
+     "electricity": 26323501.374192476
+    },
+    "surface": {
+     "oil": 1575771.2949122791,
+     "gas": 2199365.2842406654,
+     "electricity": 3367978.991618946
+    }
+   },
+   "pumping_carbon_by_source_carrier": {
+    "groundwater": {
+     "oil": 912610.9486175658,
+     "gas": 964349.60912341,
+     "electricity": 2762972.46969659
+    },
+    "surface": {
+     "oil": 116764.65295299987,
+     "gas": 123384.3924459013,
+     "electricity": 353510.4658031116
+    }
+   }
+  },
+  "S3": {
+   "land": {
+    "total": 84650140.55859573,
+    "paths_defined": 35,
+    "paths_nonzero": 15,
+    "paths_for_share": {
+     "50": 2,
+     "80": 3,
+     "90": 3,
+     "99": 5
+    },
+    "share_top": {
+     "1": 0.3963187748846963,
+     "3": 0.9604395983692707,
+     "5": 0.9999471760050695,
+     "10": 0.999993880473812
+    },
+    "ranked": [
+     {
+      "key": [
+       "Corn",
+       "cropland"
+      ],
+      "value": 33548440.0,
+      "share": 0.3963187748846963
+     },
+     {
+      "key": [
+       "Soybeans",
+       "cropland"
+      ],
+      "value": 33265162.0,
+      "share": 0.39297231853942993
+     },
+     {
+      "key": [
+       "Wheat",
+       "cropland"
+      ],
+      "value": 14487745.0,
+      "share": 0.17114850494514453
+     },
+     {
+      "key": [
+       "Sorghum",
+       "cropland"
+      ],
+      "value": 2306708.0,
+      "share": 0.027249901592346113
+     },
+     {
+      "key": [
+       "Rice",
+       "cropland"
+      ],
+      "value": 1037613.9999999999,
+      "share": 0.012257676043452667
+     },
+     {
+      "key": [
+       "Corn",
+       "land for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 1546.2123637940838,
+      "share": 1.8265916082251264e-05
+     },
+     {
+      "key": [
+       "Soybeans",
+       "land for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 876.9335879231986,
+      "share": 1.0359505396404816e-05
+     },
+     {
+      "key": [
+       "Rice",
+       "land for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 846.6146969105944,
+      "share": 1.0001338347743895e-05
+     },
+     {
+      "key": [
+       "Wheat",
+       "land for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 352.8859781785238,
+      "share": 4.168758325147167e-06
+     },
+     {
+      "key": [
+       "Corn",
+       "land for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 330.8932169633151,
+      "share": 3.90895059098298e-06
+     },
+     {
+      "key": [
+       "Soybeans",
+       "land for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 187.66592659954486,
+      "share": 2.216959420990453e-06
+     },
+     {
+      "key": [
+       "Rice",
+       "land for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 181.17760997704454,
+      "share": 2.1403107990308824e-06
+     },
+     {
+      "key": [
+       "Wheat",
+       "land for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 75.51845999615124,
+      "share": 8.921244489118899e-07
+     },
+     {
+      "key": [
+       "Sorghum",
+       "land for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 60.6726584945685,
+      "share": 7.167461045450981e-07
+     },
+     {
+      "key": [
+       "Sorghum",
+       "land for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 12.984096894505248,
+      "share": 1.533854144697789e-07
+     }
+    ],
+    "crop_by_branch": {
+     "Corn": {
+      "cropland": 33548440.0,
+      "land for energy": 1877.105580757399
+     },
+     "Rice": {
+      "cropland": 1037613.9999999999,
+      "land for energy": 1027.792306887639
+     },
+     "Sorghum": {
+      "cropland": 2306708.0,
+      "land for energy": 73.65675538907375
+     },
+     "Soybeans": {
+      "cropland": 33265162.0,
+      "land for energy": 1064.5995145227434
+     },
+     "Wheat": {
+      "cropland": 14487745.0,
+      "land for energy": 428.4044381746751
+     }
+    }
+   },
+   "water": {
+    "total": 28620567258.562374,
+    "paths_defined": 35,
+    "paths_nonzero": 35,
+    "paths_for_share": {
+     "50": 2,
+     "80": 3,
+     "90": 4,
+     "99": 5
+    },
+    "share_top": {
+     "1": 0.41966367683389233,
+     "3": 0.8874588046902264,
+     "5": 0.9997044069869074,
+     "10": 0.9999162223667749
+    },
+    "ranked": [
+     {
+      "key": [
+       "Corn",
+       "irrigation"
+      ],
+      "value": 12011012488.8,
+      "share": 0.41966367683389233
+     },
+     {
+      "key": [
+       "Soybeans",
+       "irrigation"
+      ],
+      "value": 6812039874.36,
+      "share": 0.23801204961519593
+     },
+     {
+      "key": [
+       "Rice",
+       "irrigation"
+      ],
+      "value": 6576522045.679999,
+      "share": 0.2297830782411383
+     },
+     {
+      "key": [
+       "Wheat",
+       "irrigation"
+      ],
+      "value": 2741226231.4500003,
+      "share": 0.0957781935866387
+     },
+     {
+      "key": [
+       "Sorghum",
+       "irrigation"
+      ],
+      "value": 471306578.56,
+      "share": 0.016467408710042247
+     },
+     {
+      "key": [
+       "Corn",
+       "water for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 2354626.7313654576,
+      "share": 8.227044244418416e-05
+     },
+     {
+      "key": [
+       "Soybeans",
+       "water for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 1335425.4021675705,
+      "share": 4.665964130281356e-05
+     },
+     {
+      "key": [
+       "Rice",
+       "water for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 1289254.7254123683,
+      "share": 4.504644208359161e-05
+     },
+     {
+      "key": [
+       "Corn",
+       "water for energy",
+       "groundwater",
+       "oil"
+      ],
+      "value": 545582.2510638641,
+      "share": 1.906259390790527e-05
+     },
+     {
+      "key": [
+       "Wheat",
+       "water for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 537387.215883016,
+      "share": 1.8776260128884993e-05
+     },
+     {
+      "key": [
+       "Corn",
+       "water for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 503895.863293648,
+      "share": 1.7606075335313217e-05
+     },
+     {
+      "key": [
+       "Soybeans",
+       "water for energy",
+       "groundwater",
+       "oil"
+      ],
+      "value": 309426.70756988303,
+      "share": 1.0811340836625532e-05
+     },
+     {
+      "key": [
+       "Rice",
+       "water for energy",
+       "groundwater",
+       "oil"
+      ],
+      "value": 298728.6629831568,
+      "share": 1.0437552138097003e-05
+     },
+     {
+      "key": [
+       "Soybeans",
+       "water for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 285784.2930795526,
+      "share": 9.985277038632242e-06
+     },
+     {
+      "key": [
+       "Rice",
+       "water for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 275903.655646662,
+      "share": 9.640048471230782e-06
+     },
+     {
+      "key": [
+       "Wheat",
+       "water for energy",
+       "groundwater",
+       "oil"
+      ],
+      "value": 124516.09549356345,
+      "share": 4.3505809779613e-06
+     },
+     {
+      "key": [
+       "Corn",
+       "water for energy",
+       "surface",
+       "oil"
+      ],
+      "value": 116755.93236728961,
+      "share": 4.079441588718334e-06
+     },
+     {
+      "key": [
+       "Wheat",
+       "water for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 115002.17485143036,
+      "share": 4.018165461658532e-06
+     },
+     {
+      "key": [
+       "Sorghum",
+       "water for energy",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 92394.46462823915,
+      "share": 3.228254136039097e-06
+     },
+     {
+      "key": [
+       "Soybeans",
+       "water for energy",
+       "surface",
+       "oil"
+      ],
+      "value": 66218.07009156792,
+      "share": 2.3136533071949354e-06
+     },
+     {
+      "key": [
+       "Rice",
+       "water for energy",
+       "surface",
+       "oil"
+      ],
+      "value": 63928.662458173625,
+      "share": 2.233661614063508e-06
+     },
+     {
+      "key": [
+       "Wheat",
+       "water for energy",
+       "surface",
+       "oil"
+      ],
+      "value": 26646.74812228028,
+      "share": 9.310349400677379e-07
+     },
+     {
+      "key": [
+       "Corn",
+       "water for energy",
+       "groundwater",
+       "gas"
+      ],
+      "value": 25173.23529406109,
+      "share": 8.795505367396256e-07
+     },
+     {
+      "key": [
+       "Sorghum",
+       "water for energy",
+       "groundwater",
+       "oil"
+      ],
+      "value": 21408.395363150838,
+      "share": 7.48007374198571e-07
+     },
+     {
+      "key": [
+       "Sorghum",
+       "water for energy",
+       "surface",
+       "electricity"
+      ],
+      "value": 19772.640774532567,
+      "share": 6.908542586142214e-07
+     },
+     {
+      "key": [
+       "Soybeans",
+       "water for energy",
+       "groundwater",
+       "gas"
+      ],
+      "value": 14276.988118170131,
+      "share": 4.988366578897525e-07
+     },
+     {
+      "key": [
+       "Rice",
+       "water for energy",
+       "groundwater",
+       "gas"
+      ],
+      "value": 13783.378963834768,
+      "share": 4.81589999223765e-07
+     },
+     {
+      "key": [
+       "Wheat",
+       "water for energy",
+       "groundwater",
+       "gas"
+      ],
+      "value": 5745.18867438439,
+      "share": 2.0073636635086644e-07
+     },
+     {
+      "key": [
+       "Corn",
+       "water for energy",
+       "surface",
+       "gas"
+      ],
+      "value": 5387.133748812552,
+      "share": 1.8822596002882826e-07
+     },
+     {
+      "key": [
+       "Sorghum",
+       "water for energy",
+       "surface",
+       "oil"
+      ],
+      "value": 4581.44882139805,
+      "share": 1.6007540241982538e-07
+     },
+     {
+      "key": [
+       "Soybeans",
+       "water for energy",
+       "surface",
+       "gas"
+      ],
+      "value": 3055.3102779337746,
+      "share": 1.0675226141856855e-07
+     },
+     {
+      "key": [
+       "Rice",
+       "water for energy",
+       "surface",
+       "gas"
+      ],
+      "value": 2949.6767150253872,
+      "share": 1.0306143440056859e-07
+     },
+     {
+      "key": [
+       "Wheat",
+       "water for energy",
+       "surface",
+       "gas"
+      ],
+      "value": 1229.4843884597378,
+      "share": 4.295807198202596e-08
+     },
+     {
+      "key": [
+       "Sorghum",
+       "water for energy",
+       "groundwater",
+       "gas"
+      ],
+      "value": 987.7861178475148,
+      "share": 3.451315653263302e-08
+     },
+     {
+      "key": [
+       "Sorghum",
+       "water for energy",
+       "surface",
+       "gas"
+      ],
+      "value": 211.38863836545858,
+      "share": 7.385899673327325e-09
+     }
+    ],
+    "crop_by_branch": {
+     "Corn": {
+      "irrigation": 12011012488.8,
+      "water for energy": 3551421.1471331324
+     },
+     "Rice": {
+      "irrigation": 6576522045.679999,
+      "water for energy": 1944548.762179221
+     },
+     "Sorghum": {
+      "irrigation": 471306578.56,
+      "water for energy": 139356.12434353356
+     },
+     "Soybeans": {
+      "irrigation": 6812039874.36,
+      "water for energy": 2014186.7713046782
+     },
+     "Wheat": {
+      "irrigation": 2741226231.4500003,
+      "water for energy": 810526.9074131341
+     }
+    }
+   },
+   "groundwater": {
+    "total": 19513457123.2557,
+    "paths_defined": 5,
+    "paths_nonzero": 5,
+    "paths_for_share": {
+     "50": 2,
+     "80": 3,
+     "90": 4,
+     "99": 5
+    },
+    "share_top": {
+     "1": 0.41978776316366523,
+     "3": 0.8877212088771448,
+     "5": 1.0,
+     "10": 1.0
+    },
+    "ranked": [
+     {
+      "key": [
+       "Corn",
+       "groundwater"
+      ],
+      "value": 8191510517.3616,
+      "share": 0.41978776316366523
+     },
+     {
+      "key": [
+       "Soybeans",
+       "groundwater"
+      ],
+      "value": 4645811194.31352,
+      "share": 0.23808242511660055
+     },
+     {
+      "key": [
+       "Rice",
+       "groundwater"
+      ],
+      "value": 4485188035.15376,
+      "share": 0.22985102059687895
+     },
+     {
+      "key": [
+       "Wheat",
+       "groundwater"
+      ],
+      "value": 1869516289.8489003,
+      "share": 0.09580651332258562
+     },
+     {
+      "key": [
+       "Sorghum",
+       "groundwater"
+      ],
+      "value": 321431086.57792,
+      "share": 0.016472277800269726
+     }
+    ],
+    "crop_by_branch": {
+     "Corn": {
+      "irrigation": 8191510517.3616
+     },
+     "Rice": {
+      "irrigation": 4485188035.15376
+     },
+     "Sorghum": {
+      "irrigation": 321431086.57792
+     },
+     "Soybeans": {
+      "irrigation": 4645811194.31352
+     },
+     "Wheat": {
+      "irrigation": 1869516289.8489003
+     }
+    }
+   },
+   "energy": {
+    "total": 248610954.11113122,
+    "paths_defined": 35,
+    "paths_nonzero": 35,
+    "paths_for_share": {
+     "50": 2,
+     "80": 6,
+     "90": 11,
+     "99": 26
+    },
+    "share_top": {
+     "1": 0.31392885216470673,
+     "3": 0.7320724149756608,
+     "5": 0.7961504958317894,
+     "10": 0.8934388567060793
+    },
+    "ranked": [
+     {
+      "key": [
+       "Corn",
+       "field operations"
+      ],
+      "value": 78046151.45968,
+      "share": 0.31392885216470673
+     },
+     {
+      "key": [
+       "Soybeans",
+       "field operations"
+      ],
+      "value": 72416161.968794,
+      "share": 0.291283070079138
+     },
+     {
+      "key": [
+       "Wheat",
+       "field operations"
+      ],
+      "value": 31538908.137065,
+      "share": 0.126860492731816
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 9637203.995737093,
+      "share": 0.03876419697673168
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 6293308.823515273,
+      "share": 0.025313883879397002
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 5465735.545402092,
+      "share": 0.021985095407175265
+     },
+     {
+      "key": [
+       "Sorghum",
+       "field operations"
+      ],
+      "value": 5366260.903376,
+      "share": 0.021584973689362196
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 5276764.518876334,
+      "share": 0.02122498800482289
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 4508944.223668299,
+      "share": 0.018136546878190902
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 3569247.0295425327,
+      "share": 0.014356756894738632
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 3445844.740958692,
+      "share": 0.013860389833902372
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 2557245.5171064716,
+      "share": 0.010286133715424948
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 2468831.925480635,
+      "share": 0.009930503401620211
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 2199461.2373922053,
+      "share": 0.008847000508308365
+     },
+     {
+      "key": [
+       "Rice",
+       "field operations"
+      ],
+      "value": 2133719.3387939995,
+      "share": 0.008582563654215367
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 2062385.1596014271,
+      "share": 0.008295632696375572
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 1436297.1685960975,
+      "share": 0.005777288348903807
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 1346783.437203138,
+      "share": 0.005417232889107188
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 1169680.7372895214,
+      "share": 0.004704864037353173
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 1129240.4767249676,
+      "share": 0.004542199199397253
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 1029058.6404426732,
+      "share": 0.004139232899539396
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 964925.0608866911,
+      "share": 0.003881265265790989
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 763827.5694834436,
+      "share": 0.003072380990670291
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 737419.1787563468,
+      "share": 0.0029661572290443573
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 547256.7776162638,
+      "share": 0.0022012577023120044
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 528336.0533733357,
+      "share": 0.0021251519477985875
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 470690.0691448249,
+      "share": 0.0018932796860367724
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 378159.43046858005,
+      "share": 0.001521089172521093
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 307371.09711493447,
+      "share": 0.0012363537970959113
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 246946.5294618787,
+      "share": 0.0009933051033281964
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 220221.05886182052,
+      "share": 0.0008858059358212342
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 176928.88729876725,
+      "share": 0.000711669716772329
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 80927.0404265295,
+      "share": 0.0003255167927570658
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 52847.159591364645,
+      "share": 0.00021256971471877105
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 37863.21339998389,
+      "share": 0.00015229905510542673
+     }
+    ],
+    "crop_by_branch": {
+     "Corn": {
+      "pumping": 24813550.700611923,
+      "field operations": 78046151.45968
+     },
+     "Rice": {
+      "pumping": 13586436.89417031,
+      "field operations": 2133719.3387939995
+     },
+     "Sorghum": {
+      "pumping": 973672.2606471041,
+      "field operations": 5366260.903376
+     },
+     "Soybeans": {
+      "pumping": 14072993.176440326,
+      "field operations": 72416161.968794
+     },
+     "Wheat": {
+      "pumping": 5663099.271552556,
+      "field operations": 31538908.137065
+     }
+    }
+   },
+   "carbon": {
+    "total": 55499656.448924035,
+    "paths_defined": 50,
+    "paths_nonzero": 50,
+    "paths_for_share": {
+     "50": 2,
+     "80": 6,
+     "90": 12,
+     "99": 32
+    },
+    "share_top": {
+     "1": 0.43099134031128455,
+     "3": 0.6245319989967556,
+     "5": 0.7596379076398239,
+     "10": 0.8819574001733422
+    },
+    "ranked": [
+     {
+      "key": [
+       "Corn",
+       "fertilizer",
+       "N"
+      ],
+      "value": 23919871.3197376,
+      "share": 0.43099134031128455
+     },
+     {
+      "key": [
+       "Corn",
+       "field operations"
+      ],
+      "value": 5571681.301312127,
+      "share": 0.10039127551068192
+     },
+     {
+      "key": [
+       "Soybeans",
+       "field operations"
+      ],
+      "value": 5169758.764629984,
+      "share": 0.09314938317478919
+     },
+     {
+      "key": [
+       "Wheat",
+       "fertilizer",
+       "N"
+      ],
+      "value": 4592378.725001601,
+      "share": 0.08274607481990337
+     },
+     {
+      "key": [
+       "Corn",
+       "fertilizer",
+       "P"
+      ],
+      "value": 2905952.7889084,
+      "share": 0.052359833823164816
+     },
+     {
+      "key": [
+       "Wheat",
+       "field operations"
+      ],
+      "value": 2251549.134000136,
+      "share": 0.04056870398958635
+     },
+     {
+      "key": [
+       "Soybeans",
+       "fertilizer",
+       "P"
+      ],
+      "value": 1505538.32006102,
+      "share": 0.02712698449667985
+     },
+     {
+      "key": [
+       "Soybeans",
+       "fertilizer",
+       "N"
+      ],
+      "value": 1098538.0650361602,
+      "share": 0.01979360117385839
+     },
+     {
+      "key": [
+       "Corn",
+       "fertilizer",
+       "K"
+      ],
+      "value": 1072759.3432691998,
+      "share": 0.01932911682537086
+     },
+     {
+      "key": [
+       "Soybeans",
+       "fertilizer",
+       "K"
+      ],
+      "value": 860304.95025048,
+      "share": 0.01550108604802289
+     },
+     {
+      "key": [
+       "Rice",
+       "fertilizer",
+       "N"
+      ],
+      "value": 859744.0498828798,
+      "share": 0.015490979672533586
+     },
+     {
+      "key": [
+       "Sorghum",
+       "fertilizer",
+       "N"
+      ],
+      "value": 698031.9851968,
+      "share": 0.01257723074086403
+     },
+     {
+      "key": [
+       "Wheat",
+       "fertilizer",
+       "P"
+      ],
+      "value": 570442.7896692,
+      "share": 0.010278312086385159
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 564382.2391017963,
+      "share": 0.010169112301103945
+     },
+     {
+      "key": [
+       "Sorghum",
+       "field operations"
+      ],
+      "value": 383095.0658566268,
+      "share": 0.006902656527418087
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 353054.6249992068,
+      "share": 0.006361383972243515
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 334112.7669738209,
+      "share": 0.006020087120382496
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 320089.1116154458,
+      "share": 0.005767407081339714
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 309022.42763499374,
+      "share": 0.005568006135666534
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 200234.75835733608,
+      "share": 0.003607855816938449
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 193311.88996778263,
+      "share": 0.003483118677422558
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 189491.89281758954,
+      "share": 0.0034142894738812962
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 182940.44567811504,
+      "share": 0.0032962446505677727
+     },
+     {
+      "key": [
+       "Rice",
+       "field operations"
+      ],
+      "value": 152325.3090621433,
+      "share": 0.0027446171527625088
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 128806.74296467227,
+      "share": 0.002320856581936003
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 120779.17565935508,
+      "share": 0.002176214834239692
+     },
+     {
+      "key": [
+       "Rice",
+       "fertilizer",
+       "P"
+      ],
+      "value": 116391.15459888,
+      "share": 0.0020971509022942154
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 80576.27115824107,
+      "share": 0.0014518336925633923
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 76253.24525680208,
+      "share": 0.0013739408518136944
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 75554.55082709603,
+      "share": 0.0013613516850618415
+     },
+     {
+      "key": [
+       "Wheat",
+       "fertilizer",
+       "K"
+      ],
+      "value": 72340.208334,
+      "share": 0.0013034352455960554
+     },
+     {
+      "key": [
+       "Corn",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 71500.94701170381,
+      "share": 0.0012883133263627616
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 68499.85056222827,
+      "share": 0.0012342391817374261
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 66131.55319948916,
+      "share": 0.0011915668930374298
+     },
+     {
+      "key": [
+       "Sorghum",
+       "fertilizer",
+       "P"
+      ],
+      "value": 50990.4723524,
+      "share": 0.0009187529367740536
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 42850.726648021184,
+      "share": 0.0007720899441504908
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 41369.21592823105,
+      "share": 0.0007453958920683206
+     },
+     {
+      "key": [
+       "Soybeans",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 40551.72722136515,
+      "share": 0.0007306662746405402
+     },
+     {
+      "key": [
+       "Rice",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 39149.70155496418,
+      "share": 0.0007054043945478003
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 27564.957145707664,
+      "share": 0.0004966689689525468
+     },
+     {
+      "key": [
+       "Rice",
+       "fertilizer",
+       "K"
+      ],
+      "value": 26828.308932779993,
+      "share": 0.0004833959460176102
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "groundwater",
+       "electricity"
+      ],
+      "value": 22146.098204388327,
+      "share": 0.0003990312665226898
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 17243.518548147822,
+      "share": 0.0003106959511365069
+     },
+     {
+      "key": [
+       "Wheat",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 16318.380461660901,
+      "share": 0.0002940266932404996
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "groundwater",
+       "gas"
+      ],
+      "value": 13853.700302811394,
+      "share": 0.00024961776683358143
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "groundwater",
+       "oil"
+      ],
+      "value": 13110.430548838653,
+      "share": 0.00023622543611425946
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "surface",
+       "electricity"
+      ],
+      "value": 4739.31902863212,
+      "share": 8.53936642471595e-05
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "surface",
+       "gas"
+      ],
+      "value": 2964.7256530755562,
+      "share": 5.341881090388323e-05
+     },
+     {
+      "key": [
+       "Sorghum",
+       "pumping",
+       "surface",
+       "oil"
+      ],
+      "value": 2805.6641129388063,
+      "share": 5.055281946692481e-05
+     },
+     {
+      "key": [
+       "Sorghum",
+       "fertilizer",
+       "K"
+      ],
+      "value": 1723.73368716,
+      "share": 3.1058456888761836e-05
+     }
+    ],
+    "crop_by_branch": {
+     "Corn": {
+      "pumping": 1519384.3045729788,
+      "field operations": 5571681.301312127,
+      "fertilizer N": 23919871.3197376,
+      "fertilizer P": 2905952.7889084,
+      "fertilizer K": 1072759.3432691998
+     },
+     "Rice": {
+      "pumping": 831925.2339635757,
+      "field operations": 152325.3090621433,
+      "fertilizer N": 859744.0498828798,
+      "fertilizer P": 116391.15459888,
+      "fertilizer K": 26828.308932779993
+     },
+     "Sorghum": {
+      "pumping": 59619.93785068485,
+      "field operations": 383095.0658566268,
+      "fertilizer N": 698031.9851968,
+      "fertilizer P": 50990.4723524,
+      "fertilizer K": 1723.73368716
+     },
+     "Soybeans": {
+      "pumping": 861718.067221986,
+      "field operations": 5169758.764629984,
+      "fertilizer N": 1098538.0650361602,
+      "fertilizer P": 1505538.32006102,
+      "fertilizer K": 860304.95025048
+     },
+     "Wheat": {
+      "pumping": 346763.11553523183,
+      "field operations": 2251549.134000136,
+      "fertilizer N": 4592378.725001601,
+      "fertilizer P": 570442.7896692,
+      "fertilizer K": 72340.208334
+     }
+    }
+   },
+   "water_by_crop_source": {
+    "Corn": {
+     "groundwater": 8191510517.3616,
+     "surface": 3819501971.4384
+    },
+    "Rice": {
+     "groundwater": 4485188035.15376,
+     "surface": 2091334010.5262399
+    },
+    "Sorghum": {
+     "groundwater": 321431086.57792,
+     "surface": 149875491.98208
+    },
+    "Soybeans": {
+     "groundwater": 4645811194.31352,
+     "surface": 2166228680.0464797
+    },
+    "Wheat": {
+     "groundwater": 1869516289.8489003,
+     "surface": 871709941.6011001
+    }
+   },
+   "pumping_energy_by_source_carrier": {
+    "groundwater": {
+     "oil": 10741009.193996847,
+     "gas": 14991644.292074474,
+     "electricity": 22957324.727876306
+    },
+    "surface": {
+     "oil": 2298602.164138095,
+     "gas": 3208248.4421492275,
+     "electricity": 4912923.48318727
+    }
+   },
+   "pumping_carbon_by_source_carrier": {
+    "groundwater": {
+     "oil": 795908.7812751663,
+     "gas": 841031.2447853779,
+     "electricity": 1344446.6195212966
+    },
+    "surface": {
+     "oil": 170326.42036263287,
+     "gas": 179982.73760457162,
+     "electricity": 287714.8555954123
+    }
+   }
+  }
+ },
+ "crops": {
+  "BAU": {
+   "Corn": {
+    "land": 35007437.12731262,
+    "water": 14750844302.691822,
+    "groundwater": 11529992011.1688,
+    "energy": 113885953.54646157,
+    "carbon": 40393842.97085325,
+    "surface_water": 3214243297.2311997,
+    "dietary_energy_gcal": 1422329777.1500003,
+    "production_t": 389679391.00000006,
+    "use_t": 321985266.0
+   },
+   "Sorghum": {
+    "land": 2468668.725752291,
+    "water": 593639270.8957075,
+    "groundwater": 464017917.24521995,
+    "energy": 7048797.657404138,
+    "carbon": 1404949.7371648923,
+    "surface_water": 129355378.46477999,
+    "dietary_energy_gcal": 26575215.169999994,
+    "production_t": 8077572.999999999,
+    "use_t": 1828885.0
+   },
+   "Wheat": {
+    "land": 15014319.836579012,
+    "water": 3343578178.863052,
+    "groundwater": 2613506650.8683996,
+    "energy": 40039761.405013576,
+    "carbon": 8898694.403296866,
+    "surface_water": 728573465.3315998,
+    "dietary_energy_gcal": 160546660.26,
+    "production_t": 49096838.0,
+    "use_t": 30154821.0
+   },
+   "Rice": {
+    "land": 1156217.2182532887,
+    "water": 8616043568.883434,
+    "groundwater": 6734727279.23646,
+    "energy": 21329607.035248376,
+    "carbon": 2967587.353696952,
+    "surface_water": 1877455942.2935398,
+    "dietary_energy_gcal": 25299408.155,
+    "production_t": 9901921.0,
+    "use_t": 7062433.0
+   },
+   "Soybeans": {
+    "land": 33306790.19313735,
+    "water": 8027256110.1922245,
+    "groundwater": 6274501779.212221,
+    "energy": 90163532.7671168,
+    "carbon": 10234539.21858475,
+    "surface_water": 1749157784.9977803,
+    "dietary_energy_gcal": 505189048.02,
+    "production_t": 113271087.0,
+    "use_t": 65589457.0
+   }
+  },
+  "S1": {
+   "Corn": {
+    "land": 33550481.474692393,
+    "water": 14136936866.121428,
+    "groundwater": 11050131489.696001,
+    "energy": 109146195.4439152,
+    "carbon": 38712713.39734548,
+    "surface_water": 3080471438.304,
+    "dietary_energy_gcal": 1537202770.6,
+    "production_t": 421151444.0,
+    "use_t": 334025421.0
+   },
+   "Sorghum": {
+    "land": 2306788.1043670056,
+    "water": 554711936.0739727,
+    "groundwater": 433590380.33272004,
+    "energy": 6586579.404749764,
+    "carbon": 1312821.4843560678,
+    "surface_water": 120873021.62728001,
+    "dietary_energy_gcal": 32926523.98,
+    "production_t": 10008062.0,
+    "use_t": 4318199.0
+   },
+   "Wheat": {
+    "land": 14488210.917755296,
+    "water": 3226417606.8337693,
+    "groundwater": 2521928132.934,
+    "energy": 38636749.0932983,
+    "carbon": 8586879.912702674,
+    "surface_water": 703043904.066,
+    "dietary_energy_gcal": 173361914.52,
+    "production_t": 53015876.0,
+    "use_t": 31325089.0
+   },
+   "Rice": {
+    "land": 1038731.7908736115,
+    "water": 7740551018.667463,
+    "groundwater": 6050398850.118279,
+    "energy": 19162265.156217683,
+    "carbon": 2666045.166786504,
+    "surface_water": 1686684078.4217198,
+    "dietary_energy_gcal": 23618964.214999996,
+    "production_t": 9244212.999999998,
+    "use_t": 8146518.999999999
+   },
+   "Soybeans": {
+    "land": 33266319.78462516,
+    "water": 8017502353.311792,
+    "groundwater": 6266877758.74244,
+    "energy": 90053976.87827767,
+    "carbon": 10222103.436550267,
+    "surface_water": 1747032418.67756,
+    "dietary_energy_gcal": 573526729.0199999,
+    "production_t": 128593436.99999999,
+    "use_t": 78897857.0
+   }
+  },
+  "S2": {
+   "Corn": {
+    "land": 33550175.253488533,
+    "water": 12016396336.203213,
+    "groundwater": 9392611766.2416,
+    "energy": 104481188.84627992,
+    "carbon": 35667262.85833288,
+    "surface_water": 2618400722.5583997,
+    "dietary_energy_gcal": 1537202770.6,
+    "production_t": 421151444.0,
+    "use_t": 334025421.0
+   },
+   "Sorghum": {
+    "land": 2306776.0905448543,
+    "water": 471517838.2436831,
+    "groundwater": 368561744.43392,
+    "energy": 6403559.552128704,
+    "carbon": 1220050.4472828768,
+    "surface_water": 102744834.12608,
+    "dietary_energy_gcal": 32926523.98,
+    "production_t": 10008062.0,
+    "use_t": 4318199.0
+   },
+   "Wheat": {
+    "land": 14488141.030092003,
+    "water": 2742454965.8087044,
+    "groundwater": 2143638912.9939003,
+    "energy": 37572072.94986331,
+    "carbon": 7988123.110283094,
+    "surface_water": 597587318.4561001,
+    "dietary_energy_gcal": 173361914.52,
+    "production_t": 53015876.0,
+    "use_t": 31325089.0
+   },
+   "Rice": {
+    "land": 1038564.1224674288,
+    "water": 6579469922.985998,
+    "groundwater": 5142840239.72176,
+    "energy": 16607986.709131112,
+    "carbon": 2358235.408871201,
+    "surface_water": 1433681805.9582398,
+    "dietary_energy_gcal": 23618964.214999996,
+    "production_t": 9244212.999999998,
+    "use_t": 8146518.999999999
+   },
+   "Soybeans": {
+    "land": 33266146.14816961,
+    "water": 6815093320.78863,
+    "groundwater": 5327015181.74952,
+    "energy": 87408780.52827293,
+    "carbon": 9880166.5036491,
+    "surface_water": 1485024692.6104798,
+    "dietary_energy_gcal": 573526729.0199999,
+    "production_t": 128593436.99999999,
+    "use_t": 78897857.0
+   }
+  },
+  "S3": {
+   "Corn": {
+    "land": 33550317.10558076,
+    "water": 12014563909.947132,
+    "groundwater": 8191510517.3616,
+    "energy": 102859702.16029193,
+    "carbon": 34989649.05780031,
+    "surface_water": 3819501971.4384,
+    "dietary_energy_gcal": 1537202770.6,
+    "production_t": 421151444.0,
+    "use_t": 334025421.0
+   },
+   "Sorghum": {
+    "land": 2306781.656755389,
+    "water": 471445934.6843435,
+    "groundwater": 321431086.57792,
+    "energy": 6339933.164023104,
+    "carbon": 1193461.1949436716,
+    "surface_water": 149875491.98208,
+    "dietary_energy_gcal": 32926523.98,
+    "production_t": 10008062.0,
+    "use_t": 4318199.0
+   },
+   "Wheat": {
+    "land": 14488173.404438175,
+    "water": 2742036758.3574133,
+    "groundwater": 1869516289.8489003,
+    "energy": 37202007.408617556,
+    "carbon": 7833473.972540168,
+    "surface_water": 871709941.6011001,
+    "dietary_energy_gcal": 173361914.52,
+    "production_t": 53015876.0,
+    "use_t": 31325089.0
+   },
+   "Rice": {
+    "land": 1038641.7923068876,
+    "water": 6578466594.442179,
+    "groundwater": 4485188035.15376,
+    "energy": 15720156.23296431,
+    "carbon": 1987214.0564402589,
+    "surface_water": 2091334010.5262399,
+    "dietary_energy_gcal": 23618964.214999996,
+    "production_t": 9244212.999999998,
+    "use_t": 8146518.999999999
+   },
+   "Soybeans": {
+    "land": 33266226.59951452,
+    "water": 6814054061.131305,
+    "groundwater": 4645811194.31352,
+    "energy": 86489155.14523433,
+    "carbon": 9495858.16719963,
+    "surface_water": 2166228680.0464797,
+    "dietary_energy_gcal": 573526729.0199999,
+    "production_t": 128593436.99999999,
+    "use_t": 78897857.0
+   }
+  }
+ },
+ "intensity": {
+  "levers": [
+   "Composition of the harvest",
+   "Land per ton",
+   "Water per hectare",
+   "Nitrogen rate",
+   "Water source mix",
+   "Generation mix"
+  ],
+  "steps": {
+   "BAU_to_S3": {
+    "land": {
+     "unit": "m2 per Gcal",
+     "intensity_0": 406.33582568637104,
+     "intensity_1": 361.65430218650937,
+     "change_pct": -10.996205767578315,
+     "lmdi_pct": {
+      "Composition of the harvest": 0.8391484866705571,
+      "Land per ton": -11.834910615262793,
+      "Water per hectare": -0.0008529165621471842,
+      "Nitrogen rate": 0.0,
+      "Water source mix": -0.00033534879346678724,
+      "Generation mix": 0.0007446263695526796
+     },
+     "other_links_pct": 0.0,
+     "residual": 1.2807559902304168e-16,
+     "by_class_pct": {
+      "structure": 0.8391484866705571,
+      "efficiency": -11.83576353182494,
+      "mix": 0.00040927757608589236
+     }
+    },
+    "water": {
+     "unit": "m3 per Gcal",
+     "intensity_0": 16.510444047932605,
+     "intensity_1": 12.227683512128998,
+     "change_pct": -25.93970533663438,
+     "lmdi_pct": {
+      "Composition of the harvest": -2.8566344678627917,
+      "Land per ton": -9.033388541757292,
+      "Water per hectare": -14.036328649460025,
+      "Nitrogen rate": 0.0,
+      "Water source mix": -0.0020761287342222867,
+      "Generation mix": -0.011277548820051064
+     },
+     "other_links_pct": 0.0,
+     "residual": 0.0,
+     "by_class_pct": {
+      "structure": -2.8566344678627917,
+      "efficiency": -23.06971719121731,
+      "mix": -0.013353677554273347
+     }
+    },
+    "groundwater": {
+     "unit": "m3 per Gcal",
+     "intensity_0": 12.905382503344125,
+     "intensity_1": 8.336815122323857,
+     "change_pct": -35.40048022471578,
+     "lmdi_pct": {
+      "Composition of the harvest": -2.6814901487971183,
+      "Land per ton": -8.471101489949415,
+      "Water per hectare": -13.164297406597084,
+      "Nitrogen rate": 0.0,
+      "Water source mix": -11.083591179372156,
+      "Generation mix": 0.0
+     },
+     "other_links_pct": 0.0,
+     "residual": 1.376446485751158e-16,
+     "by_class_pct": {
+      "structure": -2.6814901487971183,
+      "efficiency": -21.635398896546498,
+      "mix": -11.083591179372156
+     }
+    },
+    "energy": {
+     "unit": "MJ per Gcal",
+     "intensity_0": 127.32489628869284,
+     "intensity_1": 106.21508780927063,
+     "change_pct": -16.57948217099541,
+     "lmdi_pct": {
+      "Composition of the harvest": -0.20463579098494106,
+      "Land per ton": -10.965773153981088,
+      "Water per hectare": -3.876049173881818,
+      "Nitrogen rate": 0.0,
+      "Water source mix": -1.5330240521475458,
+      "Generation mix": 0.0
+     },
+     "other_links_pct": 0.0,
+     "residual": 1.0899508432622915e-16,
+     "by_class_pct": {
+      "structure": -0.20463579098494106,
+      "efficiency": -14.841822327862905,
+      "mix": -1.5330240521475458
+     }
+    },
+    "carbon": {
+     "unit": "kg per Gcal",
+     "intensity_0": 29.860468254306884,
+     "intensity_1": 23.711348135013182,
+     "change_pct": -20.59284558743245,
+     "lmdi_pct": {
+      "Composition of the harvest": -0.6213522626415918,
+      "Land per ton": -10.742594837810211,
+      "Water per hectare": -1.186246670361332,
+      "Nitrogen rate": -5.303381511670395,
+      "Water source mix": -0.47508949889275937,
+      "Generation mix": -2.2641808060561863
+     },
+     "other_links_pct": 0.0,
+     "residual": -2.0333010568389547e-16,
+     "by_class_pct": {
+      "structure": -0.6213522626415918,
+      "efficiency": -17.232223019841935,
+      "mix": -2.739270304948946
+     }
+    }
+   },
+   "BAU_to_S1": {
+    "land": {
+     "unit": "m2 per Gcal",
+     "intensity_0": 406.33582568637104,
+     "intensity_1": 361.6559748667843,
+     "change_pct": -10.995794117861701,
+     "lmdi_pct": {
+      "Composition of the harvest": 0.8391408882105966,
+      "Land per ton": -11.834935006072275,
+      "Water per hectare": 0.0,
+      "Nitrogen rate": 0.0,
+      "Water source mix": 0.0,
+      "Generation mix": 0.0
+     },
+     "other_links_pct": 0.0,
+     "residual": 2.348052648755764e-16,
+     "by_class_pct": {
+      "structure": 0.8391408882105966,
+      "efficiency": -11.834935006072275,
+      "mix": 0.0
+     }
+    },
+    "water": {
+     "unit": "m3 per Gcal",
+     "intensity_0": 16.510444047932605,
+     "intensity_1": 14.387588159194365,
+     "change_pct": -12.857654721915601,
+     "lmdi_pct": {
+      "Composition of the harvest": -3.0863416697185873,
+      "Land per ton": -9.771313052197026,
+      "Water per hectare": 0.0,
+      "Nitrogen rate": 0.0,
+      "Water source mix": 0.0,
+      "Generation mix": 0.0
+     },
+     "other_links_pct": 0.0,
+     "residual": -1.0758988881481241e-16,
+     "by_class_pct": {
+      "structure": -3.0863416697185873,
+      "efficiency": -9.771313052197026,
+      "mix": 0.0
+     }
+    },
+    "groundwater": {
+     "unit": "m3 per Gcal",
+     "intensity_0": 12.905382503344125,
+     "intensity_1": 11.246052980521629,
+     "change_pct": -12.857654721915601,
+     "lmdi_pct": {
+      "Composition of the harvest": -3.0863416697185904,
+      "Land per ton": -9.771313052197016,
+      "Water per hectare": 0.0,
+      "Nitrogen rate": 0.0,
+      "Water source mix": 0.0,
+      "Generation mix": 0.0
+     },
+     "other_links_pct": 0.0,
+     "residual": -1.7205581071889476e-17,
+     "by_class_pct": {
+      "structure": -3.0863416697185904,
+      "efficiency": -9.771313052197016,
+      "mix": 0.0
+     }
+    },
+    "energy": {
+     "unit": "MJ per Gcal",
+     "intensity_0": 127.32489628869284,
+     "intensity_1": 112.61283871646543,
+     "change_pct": -11.554737526641844,
+     "lmdi_pct": {
+      "Composition of the harvest": -0.29590335030470527,
+      "Land per ton": -11.258834176337128,
+      "Water per hectare": 0.0,
+      "Nitrogen rate": 0.0,
+      "Water source mix": 0.0,
+      "Generation mix": 0.0
+     },
+     "other_links_pct": 0.0,
+     "residual": 1.4986824094856508e-16,
+     "by_class_pct": {
+      "structure": -0.29590335030470527,
+      "efficiency": -11.258834176337128,
+      "mix": 0.0
+     }
+    },
+    "carbon": {
+     "unit": "kg per Gcal",
+     "intensity_0": 29.860468254306884,
+     "intensity_1": 26.275140469839016,
+     "change_pct": -12.006937580259624,
+     "lmdi_pct": {
+      "Composition of the harvest": -0.7215263846118862,
+      "Land per ton": -11.285411195647727,
+      "Water per hectare": 0.0,
+      "Nitrogen rate": 0.0,
+      "Water source mix": 0.0,
+      "Generation mix": 0.0
+     },
+     "other_links_pct": 0.0,
+     "residual": 1.0166505284194773e-16,
+     "by_class_pct": {
+      "structure": -0.7215263846118862,
+      "efficiency": -11.285411195647727,
+      "mix": 0.0
+     }
+    }
+   },
+   "S1_to_S2": {
+    "land": {
+     "unit": "m2 per Gcal",
+     "intensity_0": 361.6559748667843,
+     "intensity_1": 361.6528585032411,
+     "change_pct": -0.0008616928129923096,
+     "lmdi_pct": {
+      "Composition of the harvest": 0.0,
+      "Land per ton": 0.0,
+      "Water per hectare": -0.0008616928130074105,
+      "Nitrogen rate": 0.0,
+      "Water source mix": 0.0,
+      "Generation mix": 0.0
+     },
+     "other_links_pct": 0.0,
+     "residual": -1.2709675732820387e-16,
+     "by_class_pct": {
+      "structure": 0.0,
+      "efficiency": -0.0008616928130074105,
+      "mix": 0.0
+     }
+    },
+    "water": {
+     "unit": "m3 per Gcal",
+     "intensity_0": 14.387588159194365,
+     "intensity_1": 12.229548442765399,
+     "change_pct": -14.999315330345164,
+     "lmdi_pct": {
+      "Composition of the harvest": 0.0,
+      "Land per ton": 0.0,
+      "Water per hectare": -14.999315330345162,
+      "Nitrogen rate": 0.0,
+      "Water source mix": 0.0,
+      "Generation mix": 0.0
+     },
+     "other_links_pct": 0.0,
+     "residual": 3.08661330124513e-17,
+     "by_class_pct": {
+      "structure": 0.0,
+      "efficiency": -14.999315330345162,
+      "mix": 0.0
+     }
+    },
+    "groundwater": {
+     "unit": "m3 per Gcal",
+     "intensity_0": 11.246052980521629,
+     "intensity_1": 9.559222031755509,
+     "change_pct": -14.999315330345164,
+     "lmdi_pct": {
+      "Composition of the harvest": 0.0,
+      "Land per ton": 0.0,
+      "Water per hectare": -14.99931533034516,
+      "Nitrogen rate": 0.0,
+      "Water source mix": 0.0,
+      "Generation mix": 0.0
+     },
+     "other_links_pct": 0.0,
+     "residual": 7.897690160614276e-17,
+     "by_class_pct": {
+      "structure": 0.0,
+      "efficiency": -14.99931533034516,
+      "mix": 0.0
+     }
+    },
+    "energy": {
+     "unit": "MJ per Gcal",
+     "intensity_0": 112.61283871646543,
+     "intensity_1": 107.86533713700337,
+     "change_pct": -4.2157729381240845,
+     "lmdi_pct": {
+      "Composition of the harvest": 0.0,
+      "Land per ton": 0.0,
+      "Water per hectare": -4.215772938124099,
+      "Nitrogen rate": 0.0,
+      "Water source mix": 0.0,
+      "Generation mix": 0.0
+     },
+     "other_links_pct": 0.0,
+     "residual": -1.0012803799608502e-16,
+     "by_class_pct": {
+      "structure": 0.0,
+      "efficiency": -4.215772938124099,
+      "mix": 0.0
+     }
+    },
+    "carbon": {
+     "unit": "kg per Gcal",
+     "intensity_0": 26.275140469839016,
+     "intensity_1": 24.400981746225934,
+     "change_pct": -7.132820948243501,
+     "lmdi_pct": {
+      "Composition of the harvest": 0.0,
+      "Land per ton": 0.0,
+      "Water per hectare": -1.5016538185281196,
+      "Nitrogen rate": -5.631167129715405,
+      "Water source mix": 0.0,
+      "Generation mix": 0.0
+     },
+     "other_links_pct": 0.0,
+     "residual": -2.228224712306398e-16,
+     "by_class_pct": {
+      "structure": 0.0,
+      "efficiency": -7.132820948243524,
+      "mix": 0.0
+     }
+    }
+   },
+   "S2_to_S3": {
+    "land": {
+     "unit": "m2 per Gcal",
+     "intensity_0": 361.6528585032411,
+     "intensity_1": 361.65430218650937,
+     "change_pct": 0.00039919033800739356,
+     "lmdi_pct": {
+      "Composition of the harvest": 0.0,
+      "Land per ton": 0.0,
+      "Water per hectare": 0.0,
+      "Nitrogen rate": 0.0,
+      "Water source mix": -0.00031964241889917595,
+      "Generation mix": 0.0007188327569109996
+     },
+     "other_links_pct": 0.0,
+     "residual": 2.6189248375578092e-17,
+     "by_class_pct": {
+      "structure": 0.0,
+      "efficiency": 0.0,
+      "mix": 0.00039919033801182367
+     }
+    },
+    "water": {
+     "unit": "m3 per Gcal",
+     "intensity_0": 12.229548442765399,
+     "intensity_1": 12.227683512128998,
+     "change_pct": -0.015249382633619746,
+     "lmdi_pct": {
+      "Composition of the harvest": 0.0,
+      "Land per ton": 0.0,
+      "Water per hectare": 0.0,
+      "Nitrogen rate": 0.0,
+      "Water source mix": -0.002349907978293255,
+      "Generation mix": -0.012899474655323253
+     },
+     "other_links_pct": 0.0,
+     "residual": 2.9114075234304206e-17,
+     "by_class_pct": {
+      "structure": 0.0,
+      "efficiency": 0.0,
+      "mix": -0.015249382633616507
+     }
+    },
+    "groundwater": {
+     "unit": "m3 per Gcal",
+     "intensity_0": 9.559222031755509,
+     "intensity_1": 8.336815122323857,
+     "change_pct": -12.78772378516625,
+     "lmdi_pct": {
+      "Composition of the harvest": 0.0,
+      "Land per ton": 0.0,
+      "Water per hectare": 0.0,
+      "Nitrogen rate": 0.0,
+      "Water source mix": -12.787723785166238,
+      "Generation mix": 0.0
+     },
+     "other_links_pct": 0.0,
+     "residual": 6.96849401093743e-17,
+     "by_class_pct": {
+      "structure": 0.0,
+      "efficiency": 0.0,
+      "mix": -12.787723785166238
+     }
+    },
+    "energy": {
+     "unit": "MJ per Gcal",
+     "intensity_0": 107.86533713700337,
+     "intensity_1": 106.21508780927063,
+     "change_pct": -1.5299162562637747,
+     "lmdi_pct": {
+      "Composition of the harvest": 0.0,
+      "Land per ton": 0.0,
+      "Water per hectare": 0.0,
+      "Nitrogen rate": 0.0,
+      "Water source mix": -1.5299162562637645,
+      "Generation mix": 0.0
+     },
+     "other_links_pct": 0.0,
+     "residual": 6.0308651579613e-17,
+     "by_class_pct": {
+      "structure": 0.0,
+      "efficiency": 0.0,
+      "mix": -1.5299162562637645
+     }
+    },
+    "carbon": {
+     "unit": "kg per Gcal",
+     "intensity_0": 24.400981746225934,
+     "intensity_1": 23.711348135013182,
+     "change_pct": -2.826253543341206,
+     "lmdi_pct": {
+      "Composition of the harvest": 0.0,
+      "Land per ton": 0.0,
+      "Water per hectare": 0.0,
+      "Nitrogen rate": 0.0,
+      "Water source mix": -0.48794648685731123,
+      "Generation mix": -2.3383070564839064
+     },
+     "other_links_pct": 0.0,
+     "residual": -6.664909123911765e-17,
+     "by_class_pct": {
+      "structure": 0.0,
+      "efficiency": 0.0,
+      "mix": -2.8262535433412177
+     }
+    }
+   }
+  },
+  "structure": {
+   "BAU": {
+    "dietary_energy_gcal": 2139940108.755,
+    "share_of_dietary_energy": {
+     "Corn": 0.6646586842925712,
+     "Rice": 0.011822484214158215,
+     "Sorghum": 0.012418672401752984,
+     "Soybeans": 0.2360762555704958,
+     "Wheat": 0.07502390352102178
+    }
+   },
+   "S1": {
+    "dietary_energy_gcal": 2340636902.335,
+    "share_of_dietary_energy": {
+     "Corn": 0.6567455076293547,
+     "Rice": 0.010090827924415749,
+     "Sorghum": 0.014067335239888243,
+     "Soybeans": 0.24503020030482064,
+     "Wheat": 0.0740661289015206
+    }
+   },
+   "S2": {
+    "dietary_energy_gcal": 2340636902.335,
+    "share_of_dietary_energy": {
+     "Corn": 0.6567455076293547,
+     "Rice": 0.010090827924415749,
+     "Sorghum": 0.014067335239888243,
+     "Soybeans": 0.24503020030482064,
+     "Wheat": 0.0740661289015206
+    }
+   },
+   "S3": {
+    "dietary_energy_gcal": 2340636902.335,
+    "share_of_dietary_energy": {
+     "Corn": 0.6567455076293547,
+     "Rice": 0.010090827924415749,
+     "Sorghum": 0.014067335239888243,
+     "Soybeans": 0.24503020030482064,
+     "Wheat": 0.0740661289015206
+    }
+   }
+  },
+  "crops": {
+   "BAU": {
+    "Corn": {
+     "land": 246.12742902323913,
+     "water": 10.370903105360624,
+     "groundwater": 8.106412588979241,
+     "energy": 80.07000582850839,
+     "carbon": 28.399773118574927
+    },
+    "Sorghum": {
+     "land": 928.9364958892603,
+     "water": 22.338079563918264,
+     "groundwater": 17.460551656004522,
+     "energy": 265.23953286223343,
+     "carbon": 52.86691859981251
+    },
+    "Wheat": {
+     "land": 935.1997613817579,
+     "water": 20.826208240322394,
+     "groundwater": 16.27879799328066,
+     "energy": 249.39641435188068,
+     "carbon": 55.427465067698854
+    },
+    "Rice": {
+     "land": 457.0135440203101,
+     "water": 340.5630485937126,
+     "groundwater": 266.20098138167134,
+     "energy": 843.0871941576601,
+     "carbon": 117.29868681178847
+    },
+    "Soybeans": {
+     "land": 659.2935916500463,
+     "water": 15.889608339004278,
+     "groundwater": 12.420106500336917,
+     "energy": 178.47483653989923,
+     "carbon": 20.258830350137703
+    }
+   },
+   "S1": {
+    "Corn": {
+     "land": 218.2567070289432,
+     "water": 9.19653355855162,
+     "groundwater": 7.188467065657787,
+     "energy": 71.00312172955122,
+     "carbon": 25.183869127581108
+    },
+    "Sorghum": {
+     "land": 700.5865865975342,
+     "water": 16.846963147731962,
+     "groundwater": 13.168422533641525,
+     "energy": 200.03871069872235,
+     "carbon": 39.87124438502809
+    },
+    "Wheat": {
+     "land": 835.7205190003746,
+     "water": 18.610878956701598,
+     "groundwater": 14.547186675439352,
+     "energy": 222.86757273230822,
+     "carbon": 49.531524478590384
+    },
+    "Rice": {
+     "land": 439.7871902502527,
+     "water": 327.72609959549254,
+     "groundwater": 256.16698492966833,
+     "energy": 811.3084461192442,
+     "carbon": 112.87731089805135
+    },
+    "Soybeans": {
+     "land": 580.0308529903774,
+     "water": 13.97930026210201,
+     "groundwater": 10.926914896278362,
+     "energy": 157.0179249224448,
+     "carbon": 17.823238079970643
+    }
+   },
+   "S2": {
+    "Corn": {
+     "land": 218.25471496121003,
+     "water": 7.817053524768877,
+     "groundwater": 6.110197005809118,
+     "energy": 67.96838442172394,
+     "carbon": 23.202705290734844
+    },
+    "Sorghum": {
+     "land": 700.5829379214217,
+     "water": 14.32030415752629,
+     "groundwater": 11.193460465422625,
+     "energy": 194.48027845327098,
+     "carbon": 37.0537275062485
+    },
+    "Wheat": {
+     "land": 835.7164876845293,
+     "water": 15.81924711319636,
+     "groundwater": 12.36510867412345,
+     "energy": 216.72622302246654,
+     "carbon": 46.07772781236527
+    },
+    "Rice": {
+     "land": 439.7162013598609,
+     "water": 278.56725058279613,
+     "groundwater": 217.7419887217421,
+     "energy": 703.1632106281642,
+     "carbon": 99.84499690183392
+    },
+    "Soybeans": {
+     "land": 580.0278254687859,
+     "water": 11.882782398710097,
+     "groundwater": 9.288172481258076,
+     "energy": 152.4057661229331,
+     "carbon": 17.227037562018428
+    }
+   },
+   "S3": {
+    "Corn": {
+     "land": 218.2556377548384,
+     "water": 7.81586147236621,
+     "groundwater": 5.32884188997675,
+     "energy": 66.91355501535025,
+     "carbon": 22.761895650333216
+    },
+    "Sorghum": {
+     "land": 700.5846284158505,
+     "water": 14.31812039955101,
+     "groundwater": 9.762071659102595,
+     "energy": 192.54790356473893,
+     "carbon": 36.24619457761759
+    },
+    "Wheat": {
+     "land": 835.7183551273447,
+     "water": 15.81683477567431,
+     "groundwater": 10.783892731140913,
+     "energy": 214.5915814994401,
+     "carbon": 45.185668341453706
+    },
+    "Rice": {
+     "land": 439.7490858838188,
+     "water": 278.5247707968628,
+     "groundwater": 189.8977446396779,
+     "energy": 665.5734811173774,
+     "carbon": 84.13637610654466
+    },
+    "Soybeans": {
+     "land": 580.0292282167458,
+     "water": 11.880970347754598,
+     "groundwater": 8.100426639664972,
+     "energy": 150.8023092367824,
+     "carbon": 16.556958353842465
+    }
+   }
+  }
+ },
+ "lever_space": {
+  "supply_m3": 15427470230,
+  "points": {
+   "BAU": {
+    "irrigation_m3": 35315531506.049995,
+    "groundwater_share": 0.782,
+    "groundwater_m3": 27616745637.7311,
+    "headroom": 0.5586273789234013
+   },
+   "S1": {
+    "irrigation_m3": 33661031472.92,
+    "groundwater_share": 0.7819999999999999,
+    "groundwater_m3": 26322926611.823437,
+    "headroom": 0.5860849159177636
+   },
+   "S2": {
+    "irrigation_m3": 28612107218.850002,
+    "groundwater_share": 0.782,
+    "groundwater_m3": 22374667845.1407,
+    "headroom": 0.6895061118572322
+   },
+   "S3": {
+    "irrigation_m3": 28612107218.850002,
+    "groundwater_share": 0.682,
+    "groundwater_m3": 19513457123.255703,
+    "headroom": 0.7906067147688497
+   }
+  },
+  "frontier_product_m3": 15427470230,
+  "from_S3": {
+   "irrigation_m3_that_closes": 22620924090.90909,
+   "groundwater_share_that_closes": 0.5391937794723556,
+   "reduction_pct": 20.93932852311503
+  }
+ },
+ "alternatives": [
+  {
+   "key": "pumping_prices",
+   "label": "Pumping energy from commercial electricity prices",
+   "entered": "industrial prices: 2495.2 and 1145.2 kJ/m3",
+   "alternative": "commercial prices: 2206.0 and 997.2 kJ/m3",
+   "low": {
+    "land": -0.0014612985763218234,
+    "water": -0.00962752746537232,
+    "groundwater": 0.0,
+    "energy": -3.349990073047704,
+    "carbon": -1.4991925366323766
+   },
+   "high": null
+  },
+  {
+   "key": "survey_volumes",
+   "label": "Irrigation volumes of the 2023 survey",
+   "entered": "volumes of the account",
+   "alternative": "volumes of the survey by crop",
+   "factor_by_crop": {
+    "Corn": 0.9860638271900553,
+    "Sorghum": 0.988705546447952,
+    "Wheat": 1.017969928819533,
+    "Rice": 0.7949907620879927,
+    "Soybeans": 0.9448502350128739
+   },
+   "low": {
+    "land": -0.00039214434871537307,
+    "water": -6.683187408467795,
+    "groundwater": -6.683187408467806,
+    "energy": -1.9064909458168633,
+    "carbon": -0.6756180095499387
+   },
+   "high": null
+  },
+  {
+   "key": "factor_N",
+   "label": "Nitrogen carbon factor, range of Lal (2004)",
+   "entered": "4.96 kg per kg",
+   "alternative": "3.30 to 6.60 kg per kg",
+   "share_of_carbon": 0.5654989976180074,
+   "low": {
+    "land": 0.0,
+    "water": 0.0,
+    "groundwater": 0.0,
+    "energy": 0.0,
+    "carbon": -18.925974517054275
+   },
+   "high": {
+    "land": 0.0,
+    "water": 0.0,
+    "groundwater": 0.0,
+    "energy": 0.0,
+    "carbon": 18.697950727692188
+   },
+   "range_kg_per_kg": [
+    3.3000000000000003,
+    6.6000000000000005
+   ],
+   "used_kg_per_kg": 4.96
+  },
+  {
+   "key": "factor_P",
+   "label": "Phosphate carbon factor, range of Lal (2004)",
+   "entered": "1.61 kg per kg",
+   "alternative": "0.37 to 1.10 kg per kg",
+   "share_of_carbon": 0.08317417204402584,
+   "low": {
+    "land": 0.0,
+    "water": 0.0,
+    "groundwater": 0.0,
+    "energy": 0.0,
+    "carbon": -6.423181402157689
+   },
+   "high": {
+    "land": 0.0,
+    "water": 0.0,
+    "groundwater": 0.0,
+    "energy": 0.0,
+    "carbon": -2.6347097976679006
+   },
+   "range_kg_per_kg": [
+    0.3666666666666667,
+    1.0999999999999999
+   ],
+   "used_kg_per_kg": 1.61
+  },
+  {
+   "key": "factor_K",
+   "label": "Potash carbon factor, range of Lal (2004)",
+   "entered": "0.57 kg per kg",
+   "alternative": "0.37 to 0.73 kg per kg",
+   "share_of_carbon": 0.03266640743038023,
+   "low": {
+    "land": 0.0,
+    "water": 0.0,
+    "groundwater": 0.0,
+    "energy": 0.0,
+    "carbon": -1.1652928966392946
+   },
+   "high": {
+    "land": 0.0,
+    "water": 0.0,
+    "groundwater": 0.0,
+    "energy": 0.0,
+    "carbon": 0.936054949759434
+   },
+   "range_kg_per_kg": [
+    0.3666666666666667,
+    0.7333333333333334
+   ],
+   "used_kg_per_kg": 0.57
+  },
+  {
+   "key": "diesel_factor",
+   "label": "Diesel factor of the source tabulation",
+   "entered": "10.46 kg per gallon",
+   "alternative": "10.16 kg per gallon",
+   "share_of_carbon": 0.21756823915498025,
+   "low": {
+    "land": 0.0,
+    "water": 0.0,
+    "groundwater": 0.0,
+    "energy": 0.0,
+    "carbon": -0.6230249818004371
+   },
+   "high": null
+  }
+ ],
+ "outlook_links": {
+  "population_pct": 5.978324267376056,
+  "crops": {
+   "Corn": {
+    "use_per_person_pct": -2.11267219702288,
+    "sourcing_pct": 4.180715336924834,
+    "land_per_ton_pct": -11.32369606463669,
+    "production_pct": 8.076396578026856,
+    "use_per_person_t": [
+     0.9604499113130082,
+     0.9401587530703673
+    ],
+    "sourcing": [
+     1.210239821967506,
+     1.260836503818073
+    ],
+    "land_per_ton_ha": [
+     0.08983104523482484,
+     0.07965885070074698
+    ]
+   },
+   "Sorghum": {
+    "use_per_person_pct": 122.79180209188483,
+    "sourcing_pct": -47.524952420517494,
+    "land_per_ton_pct": -24.581864347264037,
+    "production_pct": 23.89936927837113,
+    "use_per_person_t": [
+     0.00545538141503559,
+     0.012154142565543558
+    ],
+    "sourcing": [
+     4.41666534527868,
+     2.317647241361503
+    ],
+    "land_per_ton_ha": [
+     0.3056094943369747,
+     0.2304849830067
+    ]
+   },
+   "Wheat": {
+    "use_per_person_pct": -1.9791395366570819,
+    "sourcing_pct": 3.948172880463674,
+    "land_per_ton_pct": -10.637218537609815,
+    "production_pct": 7.982261505313226,
+    "use_per_person_t": [
+     0.08994882130758627,
+     0.08816860862233081
+    ],
+    "sourcing": [
+     1.628158827406072,
+     1.6924413526805941
+    ],
+    "land_per_ton_ha": [
+     0.3058004875996291,
+     0.2732718214445801
+    ]
+   },
+   "Rice": {
+    "use_per_person_pct": 8.843045674175665,
+    "sourcing_pct": -19.065674327002036,
+    "land_per_ton_pct": -3.7693311271518537,
+    "production_pct": -6.642226291241893,
+    "use_per_person_t": [
+     0.02106653274160707,
+     0.022929455853912553
+    ],
+    "sourcing": [
+     1.4020552124175905,
+     1.1347439317332961
+    ],
+    "land_per_ton_ha": [
+     0.1166413062677434,
+     0.11224470920347682
+    ]
+   },
+   "Soybeans": {
+    "use_per_person_pct": 13.504772757887062,
+    "sourcing_pct": -5.622479299712502,
+    "land_per_ton_pct": -12.02237359251349,
+    "production_pct": 13.527150136733468,
+    "use_per_person_t": [
+     0.19564680378486127,
+     0.22206846004407596
+    ],
+    "sourcing": [
+     1.726970952054078,
+     1.6298723677627895
+    ],
+    "land_per_ton_ha": [
+     0.2940347080804478,
+     0.2586847569833599
+    ]
+   }
+  }
+ }
+}

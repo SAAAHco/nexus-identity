@@ -1,0 +1,11 @@
+Independent recalculation of the recorded tool session (us_case)
+Each line: scenario, quantities compared, largest relative difference between the recalculated and the reported value.
+
+scenario1   49 quantities  largest relative difference 7.40e-16
+scenario2   49 quantities  largest relative difference 3.74e-16
+scenario3   49 quantities  largest relative difference 2.75e-16
+scenario4   49 quantities  largest relative difference 2.75e-16
+
+Quantities compared: 196. Largest relative difference over the run: 7.40e-16
+Entries of the run that differ from the planned entries (tool_runs/us_inputs.json): 0 
+Nexus totals of the extracted results equal to the text of the report page: True

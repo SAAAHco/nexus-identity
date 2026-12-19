@@ -1,0 +1,72 @@
+{
+ "_note": "Values read from published tables that are distributed as PDF pages or summary sheets and typed in here by hand. Every entry names the file in data/sources that holds the page. All other inputs are read by code/build_dataset.py directly from machine-readable source files.",
+ "census_2022_table_35": {
+  "source_file": "USDA_NASS_Census_2022_US_tables/st99_1_035_035.pdf",
+  "title": "2022 Census of Agriculture, United States, Table 35. Specified crops by acres harvested: harvested acres and irrigated acres, 2022",
+  "unit": "acres",
+  "corn": {"label": "Corn for grain", "harvested": 80597963, "irrigated": 11000650},
+  "sorghum": {"label": "Sorghum for grain", "harvested": 4692243, "irrigated": 335283},
+  "wheat": {"label": "Wheat for grain, all", "harvested": 37211994, "irrigated": 2112190},
+  "rice": {"label": "Rice", "harvested": 2279958, "irrigated": 2279958},
+  "soybeans": {"label": "Soybeans for beans", "harvested": 84599236, "irrigated": 8910794}
+ },
+ "census_2022_table_47": {
+  "source_file": "USDA_NASS_Census_2022_US_tables/st99_1_047_047.pdf",
+  "title": "2022 Census of Agriculture, United States, Table 47. Land use practices, 2022",
+  "unit": "acres of cropland",
+  "no_till": 105208515,
+  "reduced_till": 97061179,
+  "conventional_till": 73446543
+ },
+ "nass_chemical_use": {
+  "source_folder": "USDA_NASS_Chemical_Use_highlights",
+  "title": "USDA NASS Agricultural Chemical Use Program, highlight sheets. Fertilizer applied to planted acres: share of planted acres treated (percent) and average rate for the crop year on treated acres (pounds per acre); nutrients as N, P2O5 and K2O",
+  "corn": {"file": "corn_2021.pdf", "year": 2021, "N": [95, 150], "P2O5": [75, 64], "K2O": [65, 77]},
+  "rice": {"file": "rice_2021.pdf", "year": 2021, "N": [92, 180], "P2O5": [74, 84], "K2O": [57, 71]},
+  "soybeans": {"file": "soybeans_2023.pdf", "year": 2023, "N": [30, 22], "P2O5": [44, 57], "K2O": [46, 88]},
+  "sorghum": {"file": "sorghum_2024.pdf", "year": 2024, "N": [84, 72], "P2O5": [49, 25], "K2O": [9, 13]},
+  "wheat": {"file": "wheat_2022.pdf", "year": 2022,
+   "_note": "Reported by class; the third number is the total applied in million pounds, used to weight the classes",
+   "classes": {
+    "winter": {"N": [80, 72, 1732.4], "P2O5": [60, 33, 594.1], "K2O": [19, 52, 305.3]},
+    "other_spring": {"N": [96, 80, 836.7], "P2O5": [82, 34, 299.9], "K2O": [12, 19, 24.5]},
+    "durum": {"N": [97, 82, 130.3], "P2O5": [76, 29, 35.7], "K2O": [23, 8, 3.2]}
+   }}
+ },
+ "machinery_carbon": {
+  "source_file": "FieldToMarket_National_Indicators_Report_2021/National-Indicators-Report_2021.pdf",
+  "title": "Field to Market (2021), Appendix A, Table A.3: carbon emissions from machinery operation by tillage system from West and Marland (2002)",
+  "unit": "kg C per hectare per year",
+  "corn": {"conventional_till": 72.02, "reduced_till": 45.27, "no_till": 23.26},
+  "soybeans": {"conventional_till": 67.45, "reduced_till": 40.70, "no_till": 23.26},
+  "wheat": {"conventional_till": 67.45, "reduced_till": 40.70, "no_till": 23.26},
+  "sorghum_proxy": "corn",
+  "rice_conventional_share_of_corn": 0.54,
+  "diesel_lb_co2_per_gallon": 22.4
+ },
+ "groundwater_depletion": {
+  "source_file": "USGS_SIR_2013_5079_Konikow/SIR2013-5079.pdf",
+  "title": "Konikow (2013), Table 2: average volumetric rate of groundwater depletion in the United States, total of all systems, 2001 to 2008",
+  "km3_per_year": 23.9
+ },
+ "eia_generation_2023": {
+  "source_folder": "EIA_Electric_Power_Annual",
+  "title": "EIA Electric Power Annual 2025 (tables for 2015 to 2025), Tables 3.1.A and 3.1.B: net generation by energy source, total (all sectors), annual totals of 2023",
+  "unit": "thousand megawatthours",
+  "coal": 675115,
+  "petroleum_liquids": 11397,
+  "petroleum_coke": 4836,
+  "natural_gas": 1806063,
+  "other_gas": 11778,
+  "nuclear": 774873,
+  "hydro_conventional": 245002,
+  "wind": 421141,
+  "solar_utility_scale": 165530,
+  "solar_small_scale": 73406,
+  "wood": 31615,
+  "landfill_gas": 7935,
+  "biogenic_municipal_solid_waste": 5568,
+  "other_waste_biomass": 2082,
+  "geothermal": 16367
+ }
+}
